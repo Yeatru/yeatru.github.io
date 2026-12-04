@@ -738,6 +738,12 @@
  const btn = form.querySelector('button[type="submit"]');
  btn.disabled = true;
  btn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i> Sending…';
+ // Backup copy for the inquiry log; the email path below is unchanged.
+ try {
+ const payload = { form: 'quote', page: location.pathname, ts: new Date().toISOString(), fields: {} };
+ new FormData(form).forEach(function(v, k){ if (typeof v === 'string' && k.charAt(0) !== '_') payload.fields[k] = v; });
+ if (navigator.sendBeacon) navigator.sendBeacon('/api/inquiry', new Blob([JSON.stringify(payload)], { type: 'application/json' }));
+ } catch (err) {}
  form.submit();
  }
 
@@ -807,6 +813,12 @@
  if (params.get('success') === '1' && qf) {
  qf.style.display = 'none';
  document.getElementById('quoteSuccess').classList.remove('d-none');
+ try {
+ if (typeof gtag === 'function' && !sessionStorage.getItem('lead_sent_quote')) {
+ sessionStorage.setItem('lead_sent_quote', '1');
+ gtag('event', 'generate_lead', { form_type: 'quote', page_path: location.pathname });
+ }
+ } catch (err) {}
  }
  var product = params.get('product');
  var name = params.get('name');

@@ -826,6 +826,12 @@
  e.preventDefault();
  var btn = form.querySelector('button[type="submit"]');
  btn.disabled = true; btn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i> Sending…';
+ // Backup copy for the inquiry log; the email path below is unchanged.
+ try {
+ var payload = { form: 'contact', page: location.pathname, ts: new Date().toISOString(), fields: {} };
+ new FormData(form).forEach(function(v, k){ if (typeof v === 'string' && k.charAt(0) !== '_') payload.fields[k] = v; });
+ if (navigator.sendBeacon) navigator.sendBeacon('/api/inquiry', new Blob([JSON.stringify(payload)], { type: 'application/json' }));
+ } catch (err) {}
  form.submit();
  });
  // Show success after FormSubmit redirects back via _next
@@ -833,6 +839,12 @@
  form.style.display='none';
  document.getElementById('contactSuccess').classList.remove('d-none');
  document.getElementById('contactSuccess').scrollIntoView({behavior:'smooth',block:'center'});
+ try {
+ if (typeof gtag === 'function' && !sessionStorage.getItem('lead_sent_contact')) {
+ sessionStorage.setItem('lead_sent_contact', '1');
+ gtag('event', 'generate_lead', { form_type: 'contact', page_path: location.pathname });
+ }
+ } catch (err) {}
  }
 })();
 </script>

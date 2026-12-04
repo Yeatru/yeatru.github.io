@@ -4,3 +4,10 @@ name = "yeatru-github-io"
 pages_build_output_dir = "."
 compatibility_date = "2026-08-13"
 compatibility_flags = ["nodejs_compat"]
+
+# Inquiry backup log (optional). Create a KV namespace, then add the binding in
+# the Pages project settings (Settings -> Bindings) or uncomment below with the
+# real namespace id. Without it /api/inquiry still answers, just stored:false.
+# [[kv_namespaces]]
+# binding = "INQUIRIES"
+# id = "<namespace-id>"
