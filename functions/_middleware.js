@@ -34,7 +34,7 @@ function addSecurityHeaders(headers, isHtml) {
       "img-src 'self' data: https: blob:; " +
       "style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://fonts.googleapis.com; " +
       "script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com " +
-      "https://www.googletagmanager.com https://www.google-analytics.com https://www.clarity.ms https://wsrv.nl; " +
+      "https://www.googletagmanager.com https://www.google-analytics.com https://www.clarity.ms https://scripts.clarity.ms https://wsrv.nl; " +
       "font-src 'self' https://cdnjs.cloudflare.com https://fonts.gstatic.com data:; " +
       "connect-src 'self' https:; frame-src 'none'; object-src 'none'; " +
       "frame-ancestors 'self'; base-uri 'self'; form-action 'self' https:; upgrade-insecure-requests;");

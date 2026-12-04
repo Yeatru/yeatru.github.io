@@ -14,6 +14,7 @@ export async function onRequest(context) {
     return json({
       ok: false, isAdmin: false,
       error: 'auth_not_configured',
+      authNotConfigured: true,
     }, 503);
   }
   const r = await verifySessionCookie(request, secretBytes);

@@ -10,11 +10,47 @@ import {
   SESSION_MAX_AGE_SEC,
 } from '../auth.js';
 
+const LOGIN_RATE_LIMIT = { max: 10, windowMs: 5 * 60 * 1000 };
+const loginAttempts = new Map();
+
+function clientIp(request) {
+  return request.headers.get('CF-Connecting-IP')
+    || (request.headers.get('X-Forwarded-For') || '').split(',')[0].trim()
+    || 'unknown';
+}
+
+function checkLoginRateLimit(request) {
+  const now = Date.now();
+  const key = clientIp(request);
+  const entry = loginAttempts.get(key);
+  if (entry && now < entry.reset) {
+    if (entry.count >= LOGIN_RATE_LIMIT.max) {
+      return { ok: false, retryAfter: Math.ceil((entry.reset - now) / 1000) };
+    }
+    entry.count += 1;
+  } else {
+    loginAttempts.set(key, { count: 1, reset: now + LOGIN_RATE_LIMIT.windowMs });
+  }
+  if (loginAttempts.size > 5000) loginAttempts.clear();
+  return { ok: true };
+}
+
+function resetLoginRateLimit(request) {
+  loginAttempts.delete(clientIp(request));
+}
+
 export async function onRequest(context) {
   const { request, env } = context;
 
   if (request.method !== 'POST') {
     return json({ ok: false, error: 'method_not_allowed' }, 405, { Allow: 'POST' });
+  }
+
+  const rate = checkLoginRateLimit(request);
+  if (!rate.ok) {
+    return json({ ok: false, error: 'rate_limited' }, 429, {
+      'Retry-After': String(rate.retryAfter),
+    });
   }
 
   // Basic rate-limit guard: refuse if body is unreasonably large before parsing.
@@ -70,6 +106,7 @@ export async function onRequest(context) {
     return json({ ok: false, error: 'invalid_credentials' }, 401);
   }
 
+  resetLoginRateLimit(request);
   const { value, maxAge } = await signSessionId(secretBytes);
   return json({ ok: true, expiresIn: SESSION_MAX_AGE_SEC }, 200, {
     'Set-Cookie': setCookieHeader(value, maxAge),
