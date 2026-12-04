@@ -21,7 +21,7 @@ TODAY = date.today().isoformat()
 
 
 def localized_path(page, lang):
-    suffix = "" if page == "index.html" else page
+    suffix = "" if page == "index.html" else page[:-5]
     if lang == "en":
         return "/" + suffix
     return f"/{lang}/" + suffix
@@ -29,6 +29,13 @@ def localized_path(page, lang):
 
 def page_url(page, lang):
     return SITE + localized_path(page, lang)
+
+
+def legacy_page_url(page, lang):
+    if page == "index.html":
+        return page_url(page, lang)
+    prefix = SITE if lang == "en" else SITE + "/" + lang
+    return prefix + "/" + page
 
 
 def normalize(text):
@@ -318,8 +325,9 @@ def localize_url(value, lang):
         path = localized_path("index.html", lang)
     else:
         basename = path.rsplit("/", 1)[-1]
-        if path == "/" + basename and basename in PAGES:
-            path = localized_path(basename, lang)
+        core_page = basename if basename in PAGES else basename + ".html"
+        if path == "/" + basename and core_page in PAGES:
+            path = localized_path(core_page, lang)
     return urlunsplit(("", "", path, parts.query, parts.fragment))
 
 
@@ -394,6 +402,8 @@ def build_page(page, lang, dictionaries, reverse_english, supplements):
 def update_english_source(page):
     path = ROOT / page
     text = path.read_text(encoding="utf-8")
+    if page != "index.html":
+        text = text.replace(legacy_page_url(page, "en"), page_url(page, "en"))
     text = re.sub(r'(?m)^[ \t]*<link\s+rel="alternate"\s+hreflang="[^"]+"[^>]*>[ \t]*(?:\n|$)', "", text)
     links = []
     for lang in ALL_LANGS + ("x-default",):
@@ -407,8 +417,9 @@ def update_english_source(page):
     def language_link(match):
         return f'href="{localized_path(page, match.group(1))}"'
 
-    text = re.sub(r'href="#"(?=\s+data-lang="(en|es|fr|ru|ar)")', language_link, text)
-    text = text.replace("app.js?v=20261204a", "app.js?v=20261204b")
+    text = re.sub(r'href="[^"]*"(?=\s+data-lang="(en|es|fr|ru|ar)")', language_link, text)
+    text = text.replace("app.js?v=20261204a", "app.js?v=20261204c")
+    text = text.replace("app.js?v=20261204b", "app.js?v=20261204c")
     path.write_text(text, encoding="utf-8")
 
 
@@ -437,10 +448,13 @@ def update_sitemap():
         )
     for page in PAGES:
         for lang in LANGS:
-            url = re.escape(page_url(page, lang))
-            text = re.sub(r"\n?<url>\s*<loc>" + url + r"</loc>.*?</url>", "", text, flags=re.S)
-        english_url = re.escape(page_url(page, "en"))
-        pattern = r"<url>\s*<loc>" + english_url + r"</loc>.*?</url>"
+            for candidate in (page_url(page, lang), legacy_page_url(page, lang)):
+                url = re.escape(candidate)
+                text = re.sub(r"\n?<url>\s*<loc>" + url + r"</loc>.*?</url>", "", text, flags=re.S)
+        english_urls = "(?:" + "|".join(
+            re.escape(candidate) for candidate in (page_url(page, "en"), legacy_page_url(page, "en"))
+        ) + ")"
+        pattern = r"<url>\s*<loc>" + english_urls + r"</loc>.*?</url>"
         match = re.search(pattern, text, flags=re.S)
         if not match:
             raise ValueError(f"Sitemap URL missing: {page_url(page, 'en')}")
