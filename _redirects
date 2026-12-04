@@ -37,3 +37,23 @@ yeatru.github.io/*          https://www.yeatru.com/:splat        301
 
 # 7) OLD /item.html → /all-products.html (Bing SEO fix: dead page with no meta)
 /item.html                /all-products.html                   301
+
+# 8) Duplicate alias pages → 301 to their canonical target (2026-12)
+/products.html                    /all-products.html                            301
+/quality-inspection.html          /quality-control.html                         301
+/individual-seller-china-sourcing.html /blog-individual-seller-china-sourcing.html 301
+/blog-agent-vs-trading-company.html    /blog-sourcing-agent-vs-trading-company.html 301
+/blog-amazon-fba-prep-requirements.html /blog-amazon-fba-prep-china.html            301
+/blog-amazon-fba-prep-service-china.html /blog-amazon-fba-prep-china.html           301
+/blog-china-sourcing-agent-europe.html  /china-sourcing-agent-europe.html           301
+/blog-china-sourcing-agent-germany.html /china-sourcing-agent-germany.html          301
+/blog-china-sourcing-turkiye.html       /china-sourcing-turkiye.html                301
+/blog-ethical-sourcing-china.html       /blog-ethical-sourcing-practices.html       301
+/blog-how-much-sourcing-agents-charge.html /blog-sourcing-agent-fees-2026.html      301
+/blog-product-certifications.html       /blog-product-certifications-china.html     301
+/blog-sample-order-from-china-guide.html /blog-sample-order-from-china.html         301
+/blog-sourcing-agent-middle-east.html   /sourcing-agent-middle-east-uae-saudi.html  301
+/blog-sourcing-agent-usa.html           /china-sourcing-agent-usa.html              301
+/blog-what-is-a-sourcing-agent-2026.html /blog-what-is-sourcing-agent.html          301
+/blog-yiwu-agent-for-foreigners.html    /blog-yiwu-market-agent-for-foreigners.html 301
+/blog-yiwu-market-guide-2026.html       /blog-yiwu-market-guide.html                301
