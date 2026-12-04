@@ -60,3 +60,36 @@ html[data-admin-unavailable="1"] [data-admin-only] {
 .rtl .pe-5{padding-left:3rem!important;padding-right:0!important}
 .rtl .ms-auto{margin-right:auto!important;margin-left:0!important}
 .rtl .me-auto{margin-left:auto!important;margin-right:0!important}
+/* ============================================================
+   Visual refresh 2026-12 — CSS only, no markup or URL changes
+   ============================================================ */
+:root{
+  --bg-section-alt: oklch(97.3% 0.011 78);
+  --bg-section-band: oklch(94.8% 0.017 78);
+  --shadow-sm: 0 1px 2px color-mix(in oklch,var(--c-neutral-900) 5%,transparent),0 4px 12px -6px color-mix(in oklch,var(--c-brand-900) 10%,transparent);
+  --shadow-md: 0 10px 24px -12px color-mix(in oklch,var(--c-brand-900) 22%,transparent),0 2px 6px color-mix(in oklch,var(--c-neutral-900) 5%,transparent);
+}
+html{scroll-behavior:smooth}
+body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+h1,h2,h3,.hero-title,.section-title{text-wrap:balance}
+p,li,figcaption{text-wrap:pretty}
+h1,.hero-title{letter-spacing:-.022em}
+h2,h3,.section-title{letter-spacing:-.012em}
+::selection{background:color-mix(in oklch,var(--c-accent-400) 40%,transparent);color:var(--c-brand-900)}
+.btn,.btn-primary,.btn-cta,.btn-outline-primary{transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease,color .18s ease,border-color .18s ease!important;will-change:transform}
+.btn-primary:hover,.btn-cta:hover,.btn-outline-primary:hover{transform:translateY(-1px);box-shadow:0 10px 22px -10px color-mix(in oklch,var(--primary) 55%,transparent)!important}
+.btn:active,.btn-primary:active,.btn-cta:active{transform:translateY(0) scale(.99)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--c-accent-500);outline-offset:2px}
+.card,.advantage-card,.product-card,.category-card,.case-study-card{transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease!important}
+.card:hover,.advantage-card:hover,.product-card:hover,.category-card:hover,.case-study-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md)!important;border-color:color-mix(in oklch,var(--c-brand-500) 26%,var(--border))!important}
+.card img,.product-card img,.category-card img{transition:transform .4s cubic-bezier(.22,1,.36,1)}
+.card:hover img,.product-card:hover img,.category-card:hover img{transform:scale(1.035)}
+.tag{background:color-mix(in oklch,var(--c-accent-100) 75%,transparent)!important;color:var(--c-accent-800)!important;border:1px solid color-mix(in oklch,var(--c-accent-300) 45%,transparent)}
+.form-control,.form-select{transition:border-color .16s ease,box-shadow .16s ease}
+.form-control:focus,.form-select:focus{border-color:var(--c-accent-400)!important;box-shadow:0 0 0 3px color-mix(in oklch,var(--c-accent-400) 22%,transparent)!important}
+.navbar{backdrop-filter:blur(12px) saturate(160%);-webkit-backdrop-filter:blur(12px) saturate(160%)}
+.footer a:hover,.footer-link:hover{color:var(--c-accent-300)!important}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .card:hover,.advantage-card:hover,.product-card:hover,.category-card:hover,.case-study-card:hover,.btn-primary:hover,.btn-cta:hover,.btn-outline-primary:hover,.card:hover img,.product-card:hover img,.category-card:hover img{transform:none!important}
+}
