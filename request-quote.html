@@ -755,20 +755,53 @@
  document.getElementById('step' + (current + 1)).classList.remove('d-none');
  document.getElementById('stepDot' + current).classList.remove('active');
  document.getElementById('stepDot' + (current + 1)).classList.add('active');
+ syncQuoteStepRequired();
  window.scrollTo({ top: document.querySelector('.quote-form-card').offsetTop - 80, behavior: 'smooth' });
+ }
+ // Keep required attributes only on the visible step. Hidden required fields
+ // make native validation fail silently ("not focusable") on Enter-submit.
+ function syncQuoteStepRequired() {
+ ['step1','step2','step3'].forEach(function(id) {
+ var el = document.getElementById(id);
+ if (!el) return;
+ var visible = !el.classList.contains('d-none');
+ el.querySelectorAll('input, textarea, select').forEach(function(f) {
+ if (visible) {
+ if (f.dataset.req === '1') f.setAttribute('required', '');
+ } else if (f.hasAttribute('required')) {
+ f.dataset.req = '1';
+ f.removeAttribute('required');
+ }
+ });
+ });
  }
  function prevStep(current) {
  document.getElementById('step' + current).classList.add('d-none');
  document.getElementById('step' + (current - 1)).classList.remove('d-none');
  document.getElementById('stepDot' + current).classList.remove('active');
  document.getElementById('stepDot' + (current - 1)).classList.add('active');
+ syncQuoteStepRequired();
  window.scrollTo({ top: document.querySelector('.quote-form-card').offsetTop - 80, behavior: 'smooth' });
  }
  // Pre-fill product from URL params
  document.addEventListener('DOMContentLoaded', function() {
  // Bind quote form submit (native POST with _next redirect)
  var qf = document.getElementById('quoteForm');
- if (qf) qf.addEventListener('submit', submitQuoteForm);
+ if (qf) {
+ qf.addEventListener('submit', submitQuoteForm);
+ // Enter moves to the next step instead of submitting with hidden steps.
+ qf.addEventListener('keydown', function(e) {
+ if (e.key !== 'Enter') return;
+ var t = e.target;
+ if (!t || t.tagName === 'TEXTAREA' || t.type === 'submit' || t.type === 'checkbox') return;
+ var steps = Array.prototype.slice.call(qf.querySelectorAll('[id^="step"]')).filter(function(s) { return /^step\d+$/.test(s.id); });
+ var current = steps.find(function(s) { return !s.classList.contains('d-none'); });
+ if (!current) return;
+ var nextBtn = current.querySelector('button[onclick*="nextStep"]');
+ if (nextBtn) { e.preventDefault(); nextBtn.click(); }
+ });
+ syncQuoteStepRequired();
+ }
  // Show success if redirected back by FormSubmit's _next param
  var params = new URLSearchParams(window.location.search);
  if (params.get('success') === '1' && qf) {

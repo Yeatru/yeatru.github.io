@@ -229,7 +229,7 @@ export async function onRequest(context) {
         headers.set('X-Yeatru-Img', 'proxy-ok');
         return new Response(imgResp.body, { status: 200, headers });
       }
-      const jsdelivrUrl = `https://cdn.jsdelivr.net/gh/Yeatru/Image@main/Images/${filename}`;
+      const jsdelivrUrl = `https://raw.githubusercontent.com/Yeatru/Image/main/Images/${filename}`;
       const jdResp = await fetch(jsdelivrUrl, {
         headers: { 'User-Agent': 'YeatruSourcing/1.0' },
         cf: { cacheTtl: 86400, polish: 'original' },
