@@ -21,7 +21,7 @@ TODAY = date.today().isoformat()
 
 
 def localized_path(page, lang):
-    suffix = "" if page == "index.html" else page[:-5]
+    suffix = "" if page == "index.html" else page
     if lang == "en":
         return "/" + suffix
     return f"/{lang}/" + suffix
@@ -35,7 +35,7 @@ def legacy_page_url(page, lang):
     if page == "index.html":
         return page_url(page, lang)
     prefix = SITE if lang == "en" else SITE + "/" + lang
-    return prefix + "/" + page
+    return prefix + "/" + page[:-5]
 
 
 def normalize(text):
@@ -403,7 +403,9 @@ def update_english_source(page):
     path = ROOT / page
     text = path.read_text(encoding="utf-8")
     if page != "index.html":
-        text = text.replace(legacy_page_url(page, "en"), page_url(page, "en"))
+        canonical_url = page_url(page, "en")
+        text = re.sub(re.escape(canonical_url) + r"(?:\.html)+", canonical_url, text)
+        text = re.sub(re.escape(legacy_page_url(page, "en")) + r"(?!\.html\b)", canonical_url, text)
     text = re.sub(r'(?m)^[ \t]*<link\s+rel="alternate"\s+hreflang="[^"]+"[^>]*>[ \t]*(?:\n|$)', "", text)
     links = []
     for lang in ALL_LANGS + ("x-default",):
@@ -418,8 +420,9 @@ def update_english_source(page):
         return f'href="{localized_path(page, match.group(1))}"'
 
     text = re.sub(r'href="[^"]*"(?=\s+data-lang="(en|es|fr|ru|ar)")', language_link, text)
-    text = text.replace("app.js?v=20261204a", "app.js?v=20261204c")
-    text = text.replace("app.js?v=20261204b", "app.js?v=20261204c")
+    text = text.replace("app.js?v=20261204a", "app.js?v=20261204d")
+    text = text.replace("app.js?v=20261204b", "app.js?v=20261204d")
+    text = text.replace("app.js?v=20261204c", "app.js?v=20261204d")
     path.write_text(text, encoding="utf-8")
 
 
