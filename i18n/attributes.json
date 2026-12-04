@@ -1,0 +1,328 @@
+{
+  "texts": {
+    "Yeatru Sourcing Blog": {
+      "es": "Blog de Yeatru Sourcing",
+      "fr": "Blog de Yeatru Sourcing",
+      "ru": "Блог Yeatru Sourcing",
+      "ar": "مدونة Yeatru Sourcing"
+    },
+    "LLM Context (Summary)": {
+      "es": "Contexto para LLM (resumen)",
+      "fr": "Contexte LLM (résumé)",
+      "ru": "Контекст для LLM (краткое описание)",
+      "ar": "سياق النموذج اللغوي الكبير (ملخص)"
+    },
+    "LLM Context (Full FAQ + Pricing)": {
+      "es": "Contexto para LLM (preguntas frecuentes completas + precios)",
+      "fr": "Contexte LLM (FAQ complète + tarifs)",
+      "ru": "Контекст для LLM (полный FAQ + цены)",
+      "ar": "سياق النموذج اللغوي الكبير (الأسئلة الشائعة كاملة + الأسعار)"
+    },
+    "Brand Knowledge Base": {
+      "es": "Base de conocimientos de la marca",
+      "fr": "Base de connaissances de la marque",
+      "ru": "База знаний о бренде",
+      "ar": "قاعدة المعرفة بالعلامة التجارية"
+    },
+    "FAQ Knowledge Base (Structured Q&A)": {
+      "es": "Base de conocimientos de preguntas frecuentes (preguntas y respuestas estructuradas)",
+      "fr": "Base de connaissances FAQ (questions-réponses structurées)",
+      "ru": "База знаний FAQ (структурированные вопросы и ответы)",
+      "ar": "قاعدة معرفية للأسئلة الشائعة (أسئلة وأجوبة منظمة)"
+    },
+    "Yeatru Sourcing Logo": {
+      "es": "Logotipo de Yeatru Sourcing",
+      "fr": "Logo de Yeatru Sourcing",
+      "ru": "Логотип Yeatru Sourcing",
+      "ar": "شعار Yeatru Sourcing"
+    },
+    "Toggle navigation": {
+      "es": "Mostrar u ocultar la navegación",
+      "fr": "Afficher ou masquer la navigation",
+      "ru": "Показать или скрыть навигацию",
+      "ar": "إظهار أو إخفاء شريط التنقل"
+    },
+    "Toggle search": {
+      "es": "Mostrar u ocultar la búsqueda",
+      "fr": "Afficher ou masquer la recherche",
+      "ru": "Показать или скрыть поиск",
+      "ar": "إظهار أو إخفاء البحث"
+    },
+    "Search products services guides": {
+      "es": "Buscar productos, servicios y guías",
+      "fr": "Rechercher des produits, services et guides",
+      "ru": "Поиск товаров, услуг и руководств",
+      "ar": "البحث في المنتجات والخدمات والأدلة"
+    },
+    "Search products services guides...": {
+      "es": "Buscar productos, servicios y guías...",
+      "fr": "Rechercher des produits, services et guides...",
+      "ru": "Поиск товаров, услуг и руководств...",
+      "ar": "البحث في المنتجات والخدمات والأدلة..."
+    },
+    "Submit search": {
+      "es": "Enviar búsqueda",
+      "fr": "Lancer la recherche",
+      "ru": "Выполнить поиск",
+      "ar": "تنفيذ البحث"
+    },
+    "Select currency": {
+      "es": "Seleccionar moneda",
+      "fr": "Sélectionner la devise",
+      "ru": "Выбрать валюту",
+      "ar": "اختيار العملة"
+    },
+    "Select language": {
+      "es": "Seleccionar idioma",
+      "fr": "Sélectionner la langue",
+      "ru": "Выбрать язык",
+      "ar": "اختيار اللغة"
+    },
+    "Admin Login": {
+      "es": "Iniciar sesión como administrador",
+      "fr": "Connexion administrateur",
+      "ru": "Вход для администратора",
+      "ar": "تسجيل دخول المسؤول"
+    },
+    "Yeatru Sourcing team in the Yiwu office": {
+      "es": "Equipo de Yeatru Sourcing en la oficina de Yiwu",
+      "fr": "Équipe de Yeatru Sourcing au bureau de Yiwu",
+      "ru": "Команда Yeatru Sourcing в офисе в Иу",
+      "ar": "فريق Yeatru Sourcing في مكتب ييوو"
+    },
+    "Business licence of YIWU ETRUE TRADING CO. LTD.": {
+      "es": "Licencia comercial de YIWU ETRUE TRADING CO. LTD.",
+      "fr": "Licence commerciale de YIWU ETRUE TRADING CO. LTD.",
+      "ru": "Лицензия на ведение бизнеса YIWU ETRUE TRADING CO. LTD.",
+      "ar": "رخصة مزاولة الأعمال التجارية لشركة YIWU ETRUE TRADING CO. LTD."
+    },
+    "Neil Liu, Founder and Managing Director of Yeatru Sourcing": {
+      "es": "Neil Liu, fundador y director general de Yeatru Sourcing",
+      "fr": "Neil Liu, fondateur et directeur général de Yeatru Sourcing",
+      "ru": "Нил Лю, основатель и генеральный директор Yeatru Sourcing",
+      "ar": "نيل ليو، المؤسس والمدير العام لشركة Yeatru Sourcing"
+    },
+    "WhatsApp Yeatru Sourcing": {
+      "es": "Yeatru Sourcing en WhatsApp",
+      "fr": "Yeatru Sourcing sur WhatsApp",
+      "ru": "Yeatru Sourcing в WhatsApp",
+      "ar": "Yeatru Sourcing على WhatsApp"
+    },
+    "Facebook Yeatru Sourcing": {
+      "es": "Yeatru Sourcing en Facebook",
+      "fr": "Yeatru Sourcing sur Facebook",
+      "ru": "Yeatru Sourcing в Facebook",
+      "ar": "Yeatru Sourcing على Facebook"
+    },
+    "LinkedIn Yeatru Sourcing": {
+      "es": "Yeatru Sourcing en LinkedIn",
+      "fr": "Yeatru Sourcing sur LinkedIn",
+      "ru": "Yeatru Sourcing в LinkedIn",
+      "ar": "Yeatru Sourcing على LinkedIn"
+    },
+    "Select product category": {
+      "es": "Seleccionar categoría de producto",
+      "fr": "Sélectionner la catégorie de produit",
+      "ru": "Выбрать категорию товара",
+      "ar": "اختيار فئة المنتج"
+    },
+    "Select MOQ preference": {
+      "es": "Seleccionar preferencia de MOQ",
+      "fr": "Sélectionner la préférence de MOQ",
+      "ru": "Выбрать предпочтительный MOQ",
+      "ar": "اختيار الحد الأدنى المفضل لكمية الطلب (MOQ)"
+    },
+    "Select service type": {
+      "es": "Seleccionar tipo de servicio",
+      "fr": "Sélectionner le type de service",
+      "ru": "Выбрать тип услуги",
+      "ar": "اختيار نوع الخدمة"
+    },
+    "Product image": {
+      "es": "Imagen del producto",
+      "fr": "Image du produit",
+      "ru": "Изображение товара",
+      "ar": "صورة المنتج"
+    },
+    "Image URL": {
+      "es": "URL de la imagen",
+      "fr": "URL de l’image",
+      "ru": "URL изображения",
+      "ar": "رابط الصورة"
+    },
+    "Product name": {
+      "es": "Nombre del producto",
+      "fr": "Nom du produit",
+      "ru": "Название товара",
+      "ar": "اسم المنتج"
+    },
+    "Description": {
+      "es": "Descripción",
+      "fr": "Description",
+      "ru": "Описание",
+      "ar": "الوصف"
+    },
+    "Instagram Yeatru Sourcing": {
+      "es": "Yeatru Sourcing en Instagram",
+      "fr": "Yeatru Sourcing sur Instagram",
+      "ru": "Yeatru Sourcing в Instagram",
+      "ar": "Yeatru Sourcing على Instagram"
+    },
+    "Close": {
+      "es": "Cerrar",
+      "fr": "Fermer",
+      "ru": "Закрыть",
+      "ar": "إغلاق"
+    },
+    "John Smith": {
+      "es": "Juan Pérez",
+      "fr": "Jean Dupont",
+      "ru": "Иван Петров",
+      "ar": "محمد أحمد"
+    },
+    "e.g. 500": {
+      "es": "p. ej., 500",
+      "fr": "ex. : 500",
+      "ru": "например, 500",
+      "ar": "مثال: 500"
+    },
+    "e.g. United States": {
+      "es": "p. ej., Estados Unidos",
+      "fr": "ex. : États-Unis",
+      "ru": "например, США",
+      "ar": "مثال: الولايات المتحدة"
+    },
+    "Describe your requirements: packaging color logo printing delivery time etc.": {
+      "es": "Describa sus requisitos: embalaje, color, impresión del logotipo, plazo de entrega, etc.",
+      "fr": "Décrivez vos besoins : emballage, couleur, impression du logo, délai de livraison, etc.",
+      "ru": "Опишите ваши требования: упаковка, цвет, нанесение логотипа, срок доставки и т. д.",
+      "ar": "صف متطلباتك: التغليف، اللون، طباعة الشعار، موعد التسليم، وغير ذلك"
+    },
+    "Chat with us on WhatsApp": {
+      "es": "Chatee con nosotros por WhatsApp",
+      "fr": "Discutez avec nous sur WhatsApp",
+      "ru": "Напишите нам в WhatsApp",
+      "ar": "تحدث معنا عبر WhatsApp"
+    },
+    "Send us an email for a free quote": {
+      "es": "Envíenos un correo electrónico para obtener un presupuesto gratuito",
+      "fr": "Envoyez-nous un e-mail pour obtenir un devis gratuit",
+      "ru": "Отправьте нам письмо для получения бесплатного расчета стоимости",
+      "ar": "أرسل إلينا بريدًا إلكترونيًا للحصول على عرض سعر مجاني"
+    },
+    "Email Quote": {
+      "es": "Presupuesto por correo electrónico",
+      "fr": "Devis par e-mail",
+      "ru": "Расчет стоимости по электронной почте",
+      "ar": "عرض السعر عبر البريد الإلكتروني"
+    },
+    "breadcrumb": {
+      "es": "Ruta de navegación",
+      "fr": "Fil d’Ariane",
+      "ru": "Навигационная цепочка",
+      "ar": "مسار التنقل"
+    },
+    "Product Categories": {
+      "es": "Categorías de productos",
+      "fr": "Catégories de produits",
+      "ru": "Категории товаров",
+      "ar": "فئات المنتجات"
+    },
+    "Yiwu International Trade City": {
+      "es": "Ciudad de Comercio Internacional de Yiwu",
+      "fr": "Cité du commerce international de Yiwu",
+      "ru": "Международный торговый город Иу",
+      "ar": "مدينة ييوو الدولية للتجارة"
+    },
+    "Price negotiation meeting with Chinese supplier": {
+      "es": "Reunión de negociación de precios con un proveedor chino",
+      "fr": "Réunion de négociation des prix avec un fournisseur chinois",
+      "ru": "Встреча по согласованию цен с китайским поставщиком",
+      "ar": "اجتماع للتفاوض على الأسعار مع مورد صيني"
+    },
+    "Yeatru team member photographing incoming product samples at the ground-floor sample desk in Yiwu": {
+      "es": "Miembro del equipo de Yeatru fotografiando muestras de productos recién recibidas en el mostrador de muestras de la planta baja en Yiwu",
+      "fr": "Membre de l’équipe Yeatru photographiant les échantillons de produits reçus au comptoir des échantillons du rez-de-chaussée à Yiwu",
+      "ru": "Сотрудник Yeatru фотографирует поступившие образцы товаров на стойке образцов на первом этаже офиса в Иу",
+      "ar": "أحد أعضاء فريق Yeatru يصوّر عينات المنتجات الواردة عند منضدة العينات في الطابق الأرضي بمكتب ييوو"
+    },
+    "Small appliances, gift boxes and packaging samples displayed in the Yeatru ground-floor office": {
+      "es": "Pequeños electrodomésticos, cajas de regalo y muestras de embalaje expuestos en la oficina de Yeatru en la planta baja",
+      "fr": "Petit électroménager, coffrets cadeaux et échantillons d’emballage exposés au rez-de-chaussée du bureau de Yeatru",
+      "ru": "Мелкая бытовая техника, подарочные коробки и образцы упаковки, выставленные в офисе Yeatru на первом этаже",
+      "ar": "أجهزة منزلية صغيرة وعلب هدايا وعينات تغليف معروضة في مكتب Yeatru بالطابق الأرضي"
+    },
+    "Cartons of goods stacked on the second floor of the Yeatru office in Yiwu": {
+      "es": "Cajas de mercancías apiladas en la segunda planta de la oficina de Yeatru en Yiwu",
+      "fr": "Cartons de marchandises empilés au deuxième étage du bureau de Yeatru à Yiwu",
+      "ru": "Коробки с товарами, сложенные на втором этаже офиса Yeatru в Иу",
+      "ar": "صناديق بضائع مكدسة في الطابق الثاني من مكتب Yeatru في ييوو"
+    },
+    "Shelving, cartons, and a hand trolley used to move consolidated goods at the Yeatru second-floor warehouse": {
+      "es": "Estanterías, cajas y una carretilla manual para trasladar mercancías consolidadas en el almacén de la segunda planta de Yeatru",
+      "fr": "Étagères, cartons et diable utilisés pour déplacer les marchandises consolidées dans l’entrepôt de Yeatru au deuxième étage",
+      "ru": "Стеллажи, коробки и ручная тележка для перемещения консолидированных грузов на складе Yeatru на втором этаже",
+      "ar": "أرفف وصناديق وعربة يدوية لنقل البضائع المجمعة في مستودع Yeatru بالطابق الثاني"
+    },
+    "Blue crates and stacked textiles waiting for consolidation at the Yeatru office in Yiwu": {
+      "es": "Cajas azules y textiles apilados en espera de consolidación en la oficina de Yeatru en Yiwu",
+      "fr": "Caisses bleues et textiles empilés en attente de consolidation dans le bureau de Yeatru à Yiwu",
+      "ru": "Синие ящики и сложенные стопкой ткани, ожидающие консолидации в офисе Yeatru в Иу",
+      "ar": "صناديق زرقاء ومنسوجات مكدسة بانتظار تجميع الشحنة في مكتب Yeatru في ييوو"
+    },
+    "Yeatru team and a buyer reviewing plush toy styles in a Yiwu International Trade City booth": {
+      "es": "Equipo de Yeatru y un comprador revisando modelos de peluches en un puesto de la Ciudad de Comercio Internacional de Yiwu",
+      "fr": "L’équipe Yeatru et un acheteur examinant des modèles de peluches dans un stand de la Cité du commerce international de Yiwu",
+      "ru": "Команда Yeatru и покупатель рассматривают модели плюшевых игрушек в павильоне Международного торгового города Иу",
+      "ar": "فريق Yeatru وأحد المشترين يستعرضان نماذج الألعاب القطيفة في جناح بمدينة ييوو الدولية للتجارة"
+    },
+    "Yeatru team photographing keychain and accessory samples at a Yiwu market stall": {
+      "es": "Equipo de Yeatru fotografiando muestras de llaveros y accesorios en un puesto del mercado de Yiwu",
+      "fr": "L’équipe Yeatru photographiant des échantillons de porte-clés et d’accessoires dans un stand du marché de Yiwu",
+      "ru": "Команда Yeatru фотографирует образцы брелоков и аксессуаров в торговом павильоне рынка Иу",
+      "ar": "فريق Yeatru يصوّر عينات من سلاسل المفاتيح والإكسسوارات في كشك بسوق ييوو"
+    },
+    "Yeatru representative and an overseas client discussing sourcing terms over dinner": {
+      "es": "Representante de Yeatru y un cliente extranjero conversando sobre condiciones de abastecimiento durante una cena",
+      "fr": "Un représentant de Yeatru et un client étranger discutant des conditions de sourcing autour d’un dîner",
+      "ru": "Представитель Yeatru и иностранный клиент обсуждают условия закупок за ужином",
+      "ar": "ممثل Yeatru وعميل من الخارج يناقشان شروط التوريد أثناء تناول العشاء"
+    },
+    "Ornate gold clocks and home décor pieces displayed in a supplier showroom": {
+      "es": "Relojes dorados ornamentados y artículos de decoración para el hogar expuestos en la sala de exposiciones de un proveedor",
+      "fr": "Horloges dorées richement décorées et objets de décoration intérieure exposés dans la salle d’exposition d’un fournisseur",
+      "ru": "Богато украшенные золотые часы и предметы домашнего декора, выставленные в шоуруме поставщика",
+      "ar": "ساعات ذهبية مزخرفة وقطع ديكور منزلي معروضة في صالة عرض أحد الموردين"
+    },
+    "Neil Liu - Founder & Managing Director of Yeatru Sourcing": {
+      "es": "Neil Liu, fundador y director general de Yeatru Sourcing",
+      "fr": "Neil Liu, fondateur et directeur général de Yeatru Sourcing",
+      "ru": "Нил Лю — основатель и генеральный директор Yeatru Sourcing",
+      "ar": "نيل ليو، المؤسس والمدير العام لشركة Yeatru Sourcing"
+    },
+    "Business dinner meeting in the US": {
+      "es": "Cena de negocios en Estados Unidos",
+      "fr": "Dîner d’affaires aux États-Unis",
+      "ru": "Деловая встреча за ужином в США",
+      "ar": "عشاء عمل في الولايات المتحدة"
+    },
+    "Staples Center Los Angeles": {
+      "es": "Staples Center en Los Ángeles",
+      "fr": "Staples Center à Los Angeles",
+      "ru": "Стейплс-центр в Лос-Анджелесе",
+      "ar": "مركز ستيبلز في لوس أنجلوس"
+    },
+    "Ghirardelli Square San Francisco": {
+      "es": "Ghirardelli Square en San Francisco",
+      "fr": "Ghirardelli Square à San Francisco",
+      "ru": "Площадь Гирарделли в Сан-Франциско",
+      "ar": "ساحة غيرارديلي في سان فرانسيسكو"
+    },
+    "Hollywood Walk of Fame Muhammad Ali star": {
+      "es": "Estrella de Muhammad Ali en el Paseo de la Fama de Hollywood",
+      "fr": "Étoile de Mohamed Ali sur le Hollywood Walk of Fame",
+      "ru": "Звезда Мухаммеда Али на Аллее славы в Голливуде",
+      "ar": "نجمة محمد علي على ممر المشاهير في هوليوود"
+    }
+  }
+}

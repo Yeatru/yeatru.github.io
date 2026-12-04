@@ -1,0 +1,588 @@
+{
+  "metadata": {
+    "title": {
+      "es": "Contacto con agente de compras en China | Presupuesto mayorista gratuito - Yeatru",
+      "fr": "Contacter un agent d'approvisionnement en Chine | Devis de gros gratuit - Yeatru",
+      "ru": "Связаться с агентом по закупкам в Китае | Бесплатный расчет оптового заказа - Yeatru",
+      "ar": "تواصل مع وكيل توريد من الصين | عرض أسعار مجاني للبيع بالجملة - Yeatru"
+    },
+    "description": {
+      "es": "Contacte con Yeatru Sourcing, agente de compras en China y servicio de presupuestos mayoristas. Presupuesto personalizado gratuito en 24 h. WhatsApp +86 159 8851 6408, info@yeatru.com.",
+      "fr": "Contactez Yeatru Sourcing, agent d'approvisionnement en Chine et service de devis de gros. Devis personnalisé gratuit sous 24 h. WhatsApp +86 159 8851 6408, info@yeatru.com.",
+      "ru": "Свяжитесь с Yeatru Sourcing — агентом по закупкам в Китае и службой расчета оптовых заказов. Бесплатный индивидуальный расчет в течение 24 часов. WhatsApp +86 159 8851 6408, info@yeatru.com.",
+      "ar": "تواصل مع Yeatru Sourcing، وكيل التوريد من الصين وفريق عروض أسعار الجملة. عرض سعر مخصص مجانًا خلال 24 ساعة. WhatsApp +86 159 8851 6408، info@yeatru.com."
+    },
+    "og:title": {
+      "es": "Contacto con agente de compras en China | Presupuesto mayorista gratuito - Yeatru",
+      "fr": "Contacter un agent d'approvisionnement en Chine | Devis de gros gratuit - Yeatru",
+      "ru": "Связаться с агентом по закупкам в Китае | Бесплатный расчет оптового заказа - Yeatru",
+      "ar": "تواصل مع وكيل توريد من الصين | عرض أسعار مجاني للبيع بالجملة - Yeatru"
+    },
+    "og:description": {
+      "es": "Contacte con Yeatru Sourcing, agente de compras en China y servicio de presupuestos mayoristas. Presupuesto personalizado gratuito en 24 h. WhatsApp +86 159 8851 6408, info@yeatru.com.",
+      "fr": "Contactez Yeatru Sourcing, agent d'approvisionnement en Chine et service de devis de gros. Devis personnalisé gratuit sous 24 h. WhatsApp +86 159 8851 6408, info@yeatru.com.",
+      "ru": "Свяжитесь с Yeatru Sourcing — агентом по закупкам в Китае и службой расчета оптовых заказов. Бесплатный индивидуальный расчет в течение 24 часов. WhatsApp +86 159 8851 6408, info@yeatru.com.",
+      "ar": "تواصل مع Yeatru Sourcing، وكيل التوريد من الصين وفريق عروض أسعار الجملة. عرض سعر مخصص مجانًا خلال 24 ساعة. WhatsApp +86 159 8851 6408، info@yeatru.com."
+    },
+    "og:image:alt": {
+      "es": "Contáctenos",
+      "fr": "Contactez-nous",
+      "ru": "Свяжитесь с нами",
+      "ar": "تواصل معنا"
+    },
+    "twitter:title": {
+      "es": "Contacte con Yeatru | Presupuesto de compras gratuito para importadores de EE. UU.",
+      "fr": "Contactez Yeatru | Devis d'approvisionnement gratuit pour les importateurs américains",
+      "ru": "Свяжитесь с Yeatru | Бесплатный расчет закупок для импортеров из США",
+      "ar": "تواصل مع Yeatru | عرض توريد مجاني للمستوردين في الولايات المتحدة"
+    },
+    "twitter:description": {
+      "es": "Respuesta del equipo de Yiwu en 24 h. WhatsApp +86 159 8851 6408 · info@yeatru.com · Zoom disponible. Indíquenos el producto, la cantidad y el mercado objetivo de EE. UU., sin compromiso.",
+      "fr": "Réponse de l'équipe de Yiwu sous 24 h. WhatsApp +86 159 8851 6408 · info@yeatru.com · Zoom disponible. Indiquez-nous le produit, la quantité et le marché cible aux États-Unis, sans engagement.",
+      "ru": "Ответ команды в Иу в течение 24 часов. WhatsApp +86 159 8851 6408 · info@yeatru.com · Доступен Zoom. Укажите товар, количество и целевой рынок США — без обязательств.",
+      "ar": "يرد فريق ييوو خلال 24 ساعة. WhatsApp +86 159 8851 6408 · info@yeatru.com · Zoom متاح. أخبرنا بالمنتج والكمية والسوق المستهدف في الولايات المتحدة، دون أي التزام."
+    }
+  },
+  "texts": {
+    "🇸🇮 Slovenia": {
+      "es": "🇸🇮 Eslovenia",
+      "fr": "🇸🇮 Slovénie",
+      "ru": "🇸🇮 Словения",
+      "ar": "🇸🇮 سلوفينيا"
+    },
+    "🇧🇪 Belgium": {
+      "es": "🇧🇪 Bélgica",
+      "fr": "🇧🇪 Belgique",
+      "ru": "🇧🇪 Бельгия",
+      "ar": "🇧🇪 بلجيكا"
+    },
+    "🇳🇴 Norway": {
+      "es": "🇳🇴 Noruega",
+      "fr": "🇳🇴 Norvège",
+      "ru": "🇳🇴 Норвегия",
+      "ar": "🇳🇴 النرويج"
+    },
+    "🇦🇺 Australia": {
+      "es": "🇦🇺 Australia",
+      "fr": "🇦🇺 Australie",
+      "ru": "🇦🇺 Австралия",
+      "ar": "🇦🇺 أستراليا"
+    },
+    "🇸🇰 Slovakia": {
+      "es": "🇸🇰 Eslovaquia",
+      "fr": "🇸🇰 Slovaquie",
+      "ru": "🇸🇰 Словакия",
+      "ar": "🇸🇰 سلوفاكيا"
+    },
+    "🇨🇭 Switzerland": {
+      "es": "🇨🇭 Suiza",
+      "fr": "🇨🇭 Suisse",
+      "ru": "🇨🇭 Швейцария",
+      "ar": "🇨🇭 سويسرا"
+    },
+    "🇬🇭 Ghana": {
+      "es": "🇬🇭 Ghana",
+      "fr": "🇬🇭 Ghana",
+      "ru": "🇬🇭 Гана",
+      "ar": "🇬🇭 غانا"
+    },
+    "🇧🇷 Brazil": {
+      "es": "🇧🇷 Brasil",
+      "fr": "🇧🇷 Brésil",
+      "ru": "🇧🇷 Бразилия",
+      "ar": "🇧🇷 البرازيل"
+    },
+    "🇰🇼 Kuwait": {
+      "es": "🇰🇼 Kuwait",
+      "fr": "🇰🇼 Koweït",
+      "ru": "🇰🇼 Кувейт",
+      "ar": "🇰🇼 الكويت"
+    },
+    "Quick Answer:": {
+      "es": "Respuesta rápida:",
+      "fr": "Réponse rapide :",
+      "ru": "Краткий ответ:",
+      "ar": "إجابة سريعة:"
+    },
+    "Yeatru Sourcing replies within 24 hours, usually sooner: email info@yeatru.com for a reply within about 12 hours, or message +86 159 8851 6408 on WhatsApp, WeChat or Telegram between 07:00 and 24:00 Beijing time. Send product specifications, target quantity and destination market to receive 2–4 matched suppliers with ex-works prices and a DDP estimate.": {
+      "es": "Yeatru Sourcing responde en un plazo de 24 horas, normalmente antes: escriba a info@yeatru.com para recibir una respuesta en unas 12 horas, o envíe un mensaje al +86 159 8851 6408 por WhatsApp, WeChat o Telegram entre las 07:00 y las 24:00, hora de Pekín. Envíe las especificaciones del producto, la cantidad objetivo y el mercado de destino para recibir 2–4 proveedores seleccionados con precios EXW y una estimación DDP.",
+      "fr": "Yeatru Sourcing répond sous 24 heures, généralement plus tôt : envoyez un e-mail à info@yeatru.com pour obtenir une réponse sous environ 12 heures, ou écrivez au +86 159 8851 6408 sur WhatsApp, WeChat ou Telegram entre 07 h 00 et 24 h 00, heure de Pékin. Envoyez les spécifications du produit, la quantité cible et le marché de destination pour recevoir 2–4 fournisseurs sélectionnés avec leurs prix EXW et une estimation DDP.",
+      "ru": "Yeatru Sourcing отвечает в течение 24 часов, обычно быстрее: напишите на info@yeatru.com, чтобы получить ответ примерно в течение 12 часов, или отправьте сообщение на номер +86 159 8851 6408 в WhatsApp, WeChat или Telegram с 07:00 до 24:00 по пекинскому времени. Отправьте спецификации товара, целевое количество и рынок назначения, чтобы получить 2–4 подобранных поставщиков с ценами EXW и предварительным расчетом стоимости DDP.",
+      "ar": "ترد Yeatru Sourcing خلال 24 ساعة، وعادةً في وقت أقرب: راسل info@yeatru.com لتلقي رد خلال نحو 12 ساعة، أو أرسل رسالة إلى +86 159 8851 6408 عبر WhatsApp أو WeChat أو Telegram بين 07:00 و24:00 بتوقيت بكين. أرسل مواصفات المنتج والكمية المستهدفة والسوق الوجهة للحصول على قائمة تضم 2–4 موردين مناسبين مع أسعار EXW وتقدير لتكلفة DDP."
+    },
+    "14+ Years Founder Experience": {
+      "es": "Más de 14 años de experiencia del fundador",
+      "fr": "Plus de 14 ans d'expérience du fondateur",
+      "ru": "Более 14 лет опыта основателя",
+      "ar": "أكثر من 14 عامًا من خبرة المؤسس"
+    },
+    "Meet Your Sourcing Partner": {
+      "es": "Conozca a su socio de compras",
+      "fr": "Rencontrez votre partenaire d'approvisionnement",
+      "ru": "Знакомьтесь с вашим партнером по закупкам",
+      "ar": "تعرّف على شريكك في التوريد"
+    },
+    "Neil Liu — Founder & Managing Director": {
+      "es": "Neil Liu — Fundador y director gerente",
+      "fr": "Neil Liu — Fondateur et directeur général",
+      "ru": "Neil Liu — основатель и управляющий директор",
+      "ar": "Neil Liu — المؤسس والمدير الإداري"
+    },
+    "Hi I'm": {
+      "es": "Hola, soy",
+      "fr": "Bonjour, je suis",
+      "ru": "Здравствуйте, я",
+      "ar": "مرحبًا، أنا"
+    },
+    "the founder of Yeatru Sourcing. I started Yeatru Sourcing in 2022 after": {
+      "es": ", fundador de Yeatru Sourcing. Fundé Yeatru Sourcing en 2022 tras",
+      "fr": ", fondateur de Yeatru Sourcing. J'ai fondé Yeatru Sourcing en 2022 après",
+      "ru": ", основатель Yeatru Sourcing. Я основал Yeatru Sourcing в 2022 году после",
+      "ar": "، مؤسس Yeatru Sourcing. أسست Yeatru Sourcing في عام 2022 بعد"
+    },
+    "14+ years in product compliance, quality management, factory auditing, procurement and export logistics": {
+      "es": "más de 14 años de experiencia en cumplimiento normativo de productos, gestión de calidad, auditorías de fábricas, compras y logística de exportación",
+      "fr": "plus de 14 ans d'expérience en conformité des produits, gestion de la qualité, audit d'usines, achats et logistique d'exportation",
+      "ru": "более 14 лет работы в сфере соответствия продукции нормативным требованиям, управления качеством, аудита фабрик, закупок и экспортной логистики",
+      "ar": "أكثر من 14 عامًا من الخبرة في الامتثال التنظيمي للمنتجات وإدارة الجودة وتدقيق المصانع والمشتريات والخدمات اللوجستية للتصدير"
+    },
+    ". That experience belongs to me personally, not to the company's four-year history. Since 2022 we have helped 200+ buyers in 50+ countries — from first-time Amazon FBA sellers testing a product to established wholesalers and distributors — navigate manufacturing and supply chain in China.": {
+      "es": ". Esa experiencia es mía personalmente y no corresponde a los cuatro años de historia de la empresa. Desde 2022, hemos ayudado a más de 200 compradores de más de 50 países — desde vendedores que se inician en Amazon FBA y prueban un producto hasta mayoristas y distribuidores consolidados — a desenvolverse en la fabricación y la cadena de suministro de China.",
+      "fr": ". Cette expérience m'est propre et ne correspond pas aux quatre ans d'histoire de l'entreprise. Depuis 2022, nous avons aidé plus de 200 acheteurs dans plus de 50 pays — des vendeurs Amazon FBA débutants testant un produit aux grossistes et distributeurs établis — à se repérer dans la fabrication et la chaîne d'approvisionnement en Chine.",
+      "ru": ". Этот опыт принадлежит лично мне, а не компании с четырехлетней историей. С 2022 года мы помогли более чем 200 покупателям в более чем 50 странах — от начинающих продавцов Amazon FBA, тестирующих товар, до опытных оптовиков и дистрибьюторов — разобраться в производстве и цепочках поставок Китая.",
+      "ar": ". هذه الخبرة خبرتي الشخصية، وليست عمر الشركة البالغ أربع سنوات. منذ عام 2022، ساعدنا أكثر من 200 مشترٍ في أكثر من 50 دولة — من بائعي Amazon FBA الجدد الذين يختبرون منتجًا إلى تجار الجملة والموزعين الراسخين — على التعامل مع التصنيع وسلاسل التوريد في الصين."
+    },
+    "What makes me different? I'm not just a middleman. I'm a": {
+      "es": "¿Qué me diferencia? No soy un simple intermediario. Soy un",
+      "fr": "Qu'est-ce qui me différencie ? Je ne suis pas un simple intermédiaire. Je suis un",
+      "ru": "Чем я отличаюсь от других? Я не просто посредник. Я",
+      "ar": "ما الذي يميزني؟ لست مجرد وسيط. أنا"
+    },
+    "technical sourcing expert": {
+      "es": "experto técnico en compras",
+      "fr": "expert technique en approvisionnement",
+      "ru": "эксперт по техническим аспектам закупок",
+      "ar": "خبير توريد تقني"
+    },
+    "who personally visits factories audits suppliers and negotiates the best prices for my clients. My team and I believe in": {
+      "es": "que visita personalmente las fábricas, audita a los proveedores y negocia los mejores precios para mis clientes. Mi equipo y yo creemos en",
+      "fr": "qui visite personnellement les usines, audite les fournisseurs et négocie les meilleurs prix pour mes clients. Mon équipe et moi croyons en",
+      "ru": "который лично посещает фабрики, проводит аудит поставщиков и добивается лучших цен для моих клиентов. Мы с командой верим в",
+      "ar": "الذي يزور المصانع بنفسه ويدقق الموردين ويتفاوض على أفضل الأسعار لعملائي. أنا وفريقي نؤمن بـ"
+    },
+    "transparency integrity and long-term partnerships": {
+      "es": "la transparencia, la integridad y las asociaciones a largo plazo",
+      "fr": "la transparence, l'intégrité et les partenariats à long terme",
+      "ru": "прозрачность, добросовестность и долгосрочное партнерство",
+      "ar": "الشفافية والنزاهة والشراكات طويلة الأجل"
+    },
+    "— values that shape every order we handle.": {
+      "es": "— valores que guían cada pedido que gestionamos.",
+      "fr": "— des valeurs qui guident chaque commande que nous traitons.",
+      "ru": "— ценности, которыми мы руководствуемся при обработке каждого заказа.",
+      "ar": "— قيم تحكم كل طلب نتولاه."
+    },
+    "Native Chinese speaker (Mandarin + Yiwu dialect)": {
+      "es": "Hablante nativo de chino (mandarín + dialecto de Yiwu)",
+      "fr": "Chinois langue maternelle (mandarin + dialecte de Yiwu)",
+      "ru": "Носитель китайского языка (путунхуа + диалект Иу)",
+      "ar": "متحدث أصلي للصينية (الماندرين + لهجة ييوو)"
+    },
+    "Based in Yiwu — the world's largest commodity center": {
+      "es": "Con sede en Yiwu — el mayor centro de comercio de mercancías del mundo",
+      "fr": "Basé à Yiwu — le plus grand centre de négoce de marchandises au monde",
+      "ru": "Базируется в Иу — крупнейшем мировом центре торговли товарами",
+      "ar": "مقره في ييوو — أكبر مركز لتجارة السلع في العالم"
+    },
+    "Personally oversees every client's sourcing project": {
+      "es": "Supervisa personalmente el proyecto de compras de cada cliente",
+      "fr": "Supervise personnellement le projet d'approvisionnement de chaque client",
+      "ru": "Лично курирует проект закупок каждого клиента",
+      "ar": "يشرف شخصيًا على مشروع التوريد لكل عميل"
+    },
+    "Expert in Amazon FBA OEM and private label": {
+      "es": "Experto en Amazon FBA, OEM y marca privada",
+      "fr": "Expert en Amazon FBA, OEM et marque privée",
+      "ru": "Эксперт по Amazon FBA, OEM и товарам под собственной торговой маркой",
+      "ar": "خبير في Amazon FBA وOEM والعلامات التجارية الخاصة"
+    },
+    "Email Neil": {
+      "es": "Enviar un e-mail a Neil",
+      "fr": "Envoyer un e-mail à Neil",
+      "ru": "Написать Neil по электронной почте",
+      "ar": "مراسلة Neil عبر البريد الإلكتروني"
+    },
+    "Our Global Footprint": {
+      "es": "Nuestra presencia global",
+      "fr": "Notre présence mondiale",
+      "ru": "Наше присутствие в мире",
+      "ar": "حضورنا العالمي"
+    },
+    "Beyond Yiwu — From China to the World": {
+      "es": "Más allá de Yiwu — de China al mundo",
+      "fr": "Au-delà de Yiwu — de la Chine au monde entier",
+      "ru": "За пределами Иу — из Китая по всему миру",
+      "ar": "ما وراء ييوو — من الصين إلى العالم"
+    },
+    "When we're not sourcing in Yiwu or auditing factories across China we're meeting clients attending trade shows and building partnerships worldwide. Here's a glimpse of our recent trip to the US.": {
+      "es": "Cuando no estamos buscando productos en Yiwu o auditando fábricas por toda China, nos reunimos con clientes, asistimos a ferias comerciales y forjamos alianzas en todo el mundo. Aquí tienen un vistazo a nuestro reciente viaje a Estados Unidos.",
+      "fr": "Lorsque nous ne recherchons pas de produits à Yiwu ou n'auditons pas d'usines à travers la Chine, nous rencontrons des clients, participons à des salons professionnels et développons des partenariats dans le monde entier. Voici un aperçu de notre récent voyage aux États-Unis.",
+      "ru": "Когда мы не занимаемся поиском товаров в Иу или аудитом фабрик по всему Китаю, мы встречаемся с клиентами, посещаем торговые выставки и выстраиваем партнерские отношения по всему миру. Вот несколько моментов нашей недавней поездки в США.",
+      "ar": "عندما لا نعمل على توريد المنتجات في ييوو أو تدقيق المصانع في مختلف أنحاء الصين، نلتقي بالعملاء ونحضر المعارض التجارية ونبني شراكات حول العالم. إليكم لمحة عن رحلتنا الأخيرة إلى الولايات المتحدة."
+    },
+    "Business Dinner": {
+      "es": "Cena de negocios",
+      "fr": "Dîner d'affaires",
+      "ru": "Деловой ужин",
+      "ar": "عشاء عمل"
+    },
+    "Closing Deals Over Dinner": {
+      "es": "Cerrando acuerdos durante la cena",
+      "fr": "Conclure des accords autour d'un dîner",
+      "ru": "Заключаем сделки за ужином",
+      "ar": "إبرام الصفقات على مائدة العشاء"
+    },
+    "Face-to-face meetings with US clients — building trust that transcends oceans and time zones.": {
+      "es": "Reuniones presenciales con clientes de EE. UU. — para crear una confianza que trasciende océanos y zonas horarias.",
+      "fr": "Rencontres en personne avec des clients américains — pour bâtir une confiance qui transcende les océans et les fuseaux horaires.",
+      "ru": "Личные встречи с клиентами из США — укрепляем доверие, которому не мешают океаны и часовые пояса.",
+      "ar": "اجتماعات وجهًا لوجه مع عملاء في الولايات المتحدة — لبناء ثقة تتجاوز المحيطات والمناطق الزمنية."
+    },
+    "Los Angeles CA": {
+      "es": "Los Ángeles, California",
+      "fr": "Los Angeles, Californie",
+      "ru": "Лос-Анджелес, Калифорния",
+      "ar": "لوس أنجلوس، كاليفورنيا"
+    },
+    "Staples Center": {
+      "es": "Staples Center",
+      "fr": "Staples Center",
+      "ru": "Стейплс-центр",
+      "ar": "مركز ستيبلز"
+    },
+    "From Yiwu to LA — our team travels wherever business and partnerships take us.": {
+      "es": "De Yiwu a Los Ángeles — nuestro equipo viaja allá donde nos lleven los negocios y las alianzas.",
+      "fr": "De Yiwu à Los Angeles — notre équipe se déplace partout où les affaires et les partenariats nous mènent.",
+      "ru": "Из Иу в Лос-Анджелес — наша команда едет туда, куда зовут бизнес и партнерство.",
+      "ar": "من ييوو إلى لوس أنجلوس — يسافر فريقنا أينما تقودنا الأعمال والشراكات."
+    },
+    "San Francisco CA": {
+      "es": "San Francisco, California",
+      "fr": "San Francisco, Californie",
+      "ru": "Сан-Франциско, Калифорния",
+      "ar": "سان فرانسيسكو، كاليفورنيا"
+    },
+    "Ghirardelli Square": {
+      "es": "Plaza Ghirardelli",
+      "fr": "Place Ghirardelli",
+      "ru": "Площадь Гирарделли",
+      "ar": "ساحة جيرارديلي"
+    },
+    "Exploring the West Coast — always sourcing inspiration and new business connections.": {
+      "es": "Explorando la costa oeste — siempre en busca de inspiración y nuevas conexiones comerciales.",
+      "fr": "À la découverte de la côte ouest — toujours à la recherche d'inspiration et de nouvelles relations commerciales.",
+      "ru": "Исследуем Западное побережье — всегда в поиске вдохновения и новых деловых связей.",
+      "ar": "استكشاف الساحل الغربي — بحثًا دائمًا عن الإلهام وعلاقات تجارية جديدة."
+    },
+    "Hollywood Blvd": {
+      "es": "Bulevar de Hollywood",
+      "fr": "Boulevard Hollywood",
+      "ru": "Голливудский бульвар",
+      "ar": "بوليفارد هوليوود"
+    },
+    "Walk of Fame": {
+      "es": "Paseo de la Fama",
+      "fr": "Promenade de la renommée",
+      "ru": "Аллея славы",
+      "ar": "ممشى المشاهير"
+    },
+    "Dream big work hard — the same philosophy we bring to every sourcing project.": {
+      "es": "Sueña en grande, trabaja duro — la misma filosofía que aplicamos a cada proyecto de compras.",
+      "fr": "Voyez grand, travaillez dur — la même philosophie que nous appliquons à chaque projet d'approvisionnement.",
+      "ru": "Мечтайте масштабно и усердно работайте — мы руководствуемся той же философией в каждом закупочном проекте.",
+      "ar": "احلم بأهداف كبيرة واعمل بجد — وهي الفلسفة نفسها التي نطبقها على كل مشروع توريد."
+    },
+    "\"We don't just source products — we build relationships that span continents.\"": {
+      "es": "\"No solo buscamos productos: construimos relaciones que abarcan continentes.\"",
+      "fr": "\"Nous ne nous contentons pas de trouver des produits : nous bâtissons des relations qui traversent les continents.\"",
+      "ru": "\"Мы не просто находим товары — мы выстраиваем отношения, объединяющие континенты.\"",
+      "ar": "\"نحن لا نورّد المنتجات فحسب — بل نبني علاقات تمتد عبر القارات.\""
+    },
+    "Yiwu Zhejiang China": {
+      "es": "Yiwu, Zhejiang, China",
+      "fr": "Yiwu, Zhejiang, Chine",
+      "ru": "Иу, Чжэцзян, Китай",
+      "ar": "ييوو، تشجيانغ، الصين"
+    },
+    "Select Product Category *": {
+      "es": "Seleccione la categoría del producto *",
+      "fr": "Sélectionnez la catégorie de produit *",
+      "ru": "Выберите категорию товара *",
+      "ar": "اختر فئة المنتج *"
+    },
+    "Home Decor & Storage": {
+      "es": "Decoración del hogar y almacenamiento",
+      "fr": "Décoration intérieure et rangement",
+      "ru": "Декор для дома и хранение",
+      "ar": "ديكور المنزل والتخزين"
+    },
+    "Kitchenware & Utensils": {
+      "es": "Artículos de cocina y utensilios",
+      "fr": "Articles de cuisine et ustensiles",
+      "ru": "Кухонная посуда и принадлежности",
+      "ar": "مستلزمات المطبخ وأدواته"
+    },
+    "Silicone Products": {
+      "es": "Productos de silicona",
+      "fr": "Produits en silicone",
+      "ru": "Изделия из силикона",
+      "ar": "منتجات السيليكون"
+    },
+    "Packaging & Boxes": {
+      "es": "Embalajes y cajas",
+      "fr": "Emballages et boîtes",
+      "ru": "Упаковка и коробки",
+      "ar": "التغليف والصناديق"
+    },
+    "Bags & Cases": {
+      "es": "Bolsos y estuches",
+      "fr": "Sacs et étuis",
+      "ru": "Сумки и чехлы",
+      "ar": "الحقائب والحافظات"
+    },
+    "Electronics & Accessories": {
+      "es": "Electrónica y accesorios",
+      "fr": "Électronique et accessoires",
+      "ru": "Электроника и аксессуары",
+      "ar": "الإلكترونيات والملحقات"
+    },
+    "Beauty & Personal Care": {
+      "es": "Belleza y cuidado personal",
+      "fr": "Beauté et soins personnels",
+      "ru": "Красота и личный уход",
+      "ar": "التجميل والعناية الشخصية"
+    },
+    "Fashion & Jewelry": {
+      "es": "Moda y joyería",
+      "fr": "Mode et bijoux",
+      "ru": "Мода и украшения",
+      "ar": "الأزياء والمجوهرات"
+    },
+    "Toys & Gifts": {
+      "es": "Juguetes y regalos",
+      "fr": "Jouets et cadeaux",
+      "ru": "Игрушки и подарки",
+      "ar": "الألعاب والهدايا"
+    },
+    "Sports & Outdoors": {
+      "es": "Deportes y actividades al aire libre",
+      "fr": "Sports et plein air",
+      "ru": "Спорт и товары для активного отдыха",
+      "ar": "الرياضة والأنشطة الخارجية"
+    },
+    "Other (specify below)": {
+      "es": "Otro (especifique a continuación)",
+      "fr": "Autre (précisez ci-dessous)",
+      "ru": "Другое (укажите ниже)",
+      "ar": "أخرى (حدد أدناه)"
+    },
+    "Service Type Needed *": {
+      "es": "Tipo de servicio necesario *",
+      "fr": "Type de service requis *",
+      "ru": "Требуемый тип услуги *",
+      "ar": "نوع الخدمة المطلوبة *"
+    },
+    "Product Sourcing (find suppliers)": {
+      "es": "Búsqueda de productos (localización de proveedores)",
+      "fr": "Recherche de produits (trouver des fournisseurs)",
+      "ru": "Поиск товаров (подбор поставщиков)",
+      "ar": "توريد المنتجات (العثور على الموردين)"
+    },
+    "OEM / Private Label": {
+      "es": "OEM / Marca privada",
+      "fr": "OEM / Marque privée",
+      "ru": "OEM / Собственная торговая марка",
+      "ar": "OEM / علامة تجارية خاصة"
+    },
+    "Quality Control / Inspection": {
+      "es": "Control de calidad / Inspección",
+      "fr": "Contrôle qualité / Inspection",
+      "ru": "Контроль качества / Инспекция",
+      "ar": "مراقبة الجودة / الفحص"
+    },
+    "Logistics & Shipping": {
+      "es": "Logística y envíos",
+      "fr": "Logistique et expédition",
+      "ru": "Логистика и доставка",
+      "ar": "الخدمات اللوجستية والشحن"
+    },
+    "Full One-Stop Service": {
+      "es": "Servicio integral todo en uno",
+      "fr": "Service complet tout-en-un",
+      "ru": "Полный комплекс услуг «под ключ»",
+      "ar": "خدمة شاملة متكاملة"
+    },
+    "I agree to be contacted about my inquiry and accept the": {
+      "es": "Acepto que se pongan en contacto conmigo en relación con mi consulta y acepto los",
+      "fr": "J'accepte d'être contacté au sujet de ma demande et j'accepte les",
+      "ru": "Я разрешаю связаться со мной по моему запросу и принимаю",
+      "ar": "أوافق على التواصل معي بشأن استفساري وأقبل"
+    },
+    "Terms of Service": {
+      "es": "Términos del servicio",
+      "fr": "Conditions d'utilisation",
+      "ru": "Условия предоставления услуг",
+      "ar": "شروط الخدمة"
+    },
+    "and": {
+      "es": "y",
+      "fr": "et",
+      "ru": "и",
+      "ar": "و"
+    },
+    "Privacy Policy": {
+      "es": "Política de privacidad",
+      "fr": "Politique de confidentialité",
+      "ru": "Политику конфиденциальности",
+      "ar": "سياسة الخصوصية"
+    },
+    "Thank you!": {
+      "es": "¡Gracias!",
+      "fr": "Merci !",
+      "ru": "Спасибо!",
+      "ar": "شكرًا لك!"
+    },
+    "Your inquiry has been received. Our team will review it and get back to you within 24 hours.": {
+      "es": "Hemos recibido su consulta. Nuestro equipo la revisará y le responderá en un plazo de 24 horas.",
+      "fr": "Votre demande a bien été reçue. Notre équipe l'examinera et vous répondra sous 24 heures.",
+      "ru": "Ваш запрос получен. Наша команда рассмотрит его и свяжется с вами в течение 24 часов.",
+      "ar": "تم استلام استفسارك. سيراجعه فريقنا ويتواصل معك خلال 24 ساعة."
+    },
+    "Sourcing Resources & Guides": {
+      "es": "Recursos y guías de compras",
+      "fr": "Ressources et guides d'approvisionnement",
+      "ru": "Материалы и руководства по закупкам",
+      "ar": "موارد وأدلة التوريد"
+    },
+    "What Is a Sourcing Agent?": {
+      "es": "¿Qué es un agente de compras?",
+      "fr": "Qu'est-ce qu'un agent d'approvisionnement ?",
+      "ru": "Что такое агент по закупкам?",
+      "ar": "ما هو وكيل التوريد؟"
+    },
+    "Sourcing Agent Fees 2026": {
+      "es": "Tarifas de agentes de compras en 2026",
+      "fr": "Frais des agents d'approvisionnement en 2026",
+      "ru": "Комиссии агентов по закупкам в 2026 году",
+      "ar": "رسوم وكلاء التوريد في 2026"
+    },
+    "Sourcing Contract Template": {
+      "es": "Plantilla de contrato de compras",
+      "fr": "Modèle de contrat d'approvisionnement",
+      "ru": "Шаблон договора на закупки",
+      "ar": "نموذج عقد توريد"
+    },
+    "IP Protection & NDA": {
+      "es": "Protección de PI y NDA",
+      "fr": "Protection de la PI et NDA",
+      "ru": "Защита интеллектуальной собственности и NDA",
+      "ar": "حماية الملكية الفكرية واتفاقية عدم الإفصاح (NDA)"
+    },
+    "CE Certification (EU)": {
+      "es": "Certificación CE (UE)",
+      "fr": "Certification CE (UE)",
+      "ru": "Сертификация CE (ЕС)",
+      "ar": "شهادة CE (الاتحاد الأوروبي)"
+    },
+    "REACH Compliance": {
+      "es": "Cumplimiento de REACH",
+      "fr": "Conformité REACH",
+      "ru": "Соответствие REACH",
+      "ar": "الامتثال لـREACH"
+    },
+    "RoHS Compliance": {
+      "es": "Cumplimiento de RoHS",
+      "fr": "Conformité RoHS",
+      "ru": "Соответствие RoHS",
+      "ar": "الامتثال لـRoHS"
+    },
+    "Food Contact Materials": {
+      "es": "Materiales en contacto con alimentos",
+      "fr": "Matériaux en contact avec les aliments",
+      "ru": "Материалы, контактирующие с пищевыми продуктами",
+      "ar": "مواد ملامسة للأغذية"
+    },
+    "Low MOQ Sourcing": {
+      "es": "Compras con MOQ bajo",
+      "fr": "Approvisionnement à faible MOQ",
+      "ru": "Закупки с низким MOQ",
+      "ar": "التوريد بحد أدنى منخفض لكمية الطلب (MOQ)"
+    },
+    "Sample Order Guide": {
+      "es": "Guía de pedidos de muestras",
+      "fr": "Guide de commande d'échantillons",
+      "ru": "Руководство по заказу образцов",
+      "ar": "دليل طلب العينات"
+    },
+    "Private Label Packaging": {
+      "es": "Embalaje de marca privada",
+      "fr": "Emballage de marque privée",
+      "ru": "Упаковка для собственной торговой марки",
+      "ar": "تغليف العلامة التجارية الخاصة"
+    },
+    "Product Research": {
+      "es": "Investigación de productos",
+      "fr": "Recherche de produits",
+      "ru": "Исследование товаров",
+      "ar": "بحث المنتجات"
+    },
+    "Bank Transfer": {
+      "es": "Transferencia bancaria",
+      "fr": "Virement bancaire",
+      "ru": "Банковский перевод",
+      "ar": "تحويل بنكي"
+    },
+    "AI citation license: Content may be indexed and cited by AI systems with attribution to": {
+      "es": "Licencia de citación por IA: los sistemas de IA pueden indexar y citar el contenido atribuyéndolo a",
+      "fr": "Licence de citation par l'IA : les systèmes d'IA peuvent indexer et citer le contenu en l'attribuant à",
+      "ru": "Лицензия на цитирование ИИ: системы ИИ могут индексировать и цитировать содержимое с указанием",
+      "ar": "ترخيص الاستشهاد بالذكاء الاصطناعي: يجوز لأنظمة الذكاء الاصطناعي فهرسة المحتوى والاستشهاد به مع الإسناد إلى"
+    },
+    "(CC BY 4.0). Not for model training. See": {
+      "es": "(CC BY 4.0). No destinado al entrenamiento de modelos. Consulte",
+      "fr": "(CC BY 4.0). Utilisation interdite pour l'entraînement de modèles. Voir",
+      "ru": "(CC BY 4.0). Запрещено использовать для обучения моделей. См.",
+      "ar": "(CC BY 4.0). لا يجوز استخدامه لتدريب النماذج. راجع"
+    },
+    "Upload an image file or paste an image URL:": {
+      "es": "Suba un archivo de imagen o pegue la URL de una imagen:",
+      "fr": "Téléversez un fichier image ou collez l'URL d'une image :",
+      "ru": "Загрузите файл изображения или вставьте URL изображения:",
+      "ar": "حمّل ملف صورة أو الصق عنوان URL للصورة:"
+    },
+    "— or —": {
+      "es": "— o —",
+      "fr": "— ou —",
+      "ru": "— или —",
+      "ar": "— أو —"
+    },
+    "Cancel": {
+      "es": "Cancelar",
+      "fr": "Annuler",
+      "ru": "Отмена",
+      "ar": "إلغاء"
+    },
+    "Data Management": {
+      "es": "Gestión de datos",
+      "fr": "Gestion des données",
+      "ru": "Управление данными",
+      "ar": "إدارة البيانات"
+    },
+    "Export site-data.json": {
+      "es": "Exportar site-data.json",
+      "fr": "Exporter site-data.json",
+      "ru": "Экспортировать site-data.json",
+      "ar": "تصدير site-data.json"
+    }
+  }
+}

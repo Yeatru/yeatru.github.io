@@ -1,0 +1,905 @@
+{
+  "metadata": {},
+  "texts": {
+    "OEM / Private Label": {
+      "es": "OEM / Marca privada",
+      "fr": "OEM / Marque propre",
+      "ru": "OEM / Собственная торговая марка",
+      "ar": "OEM / العلامة التجارية الخاصة"
+    },
+    "Your own brand, packaging or tooling": {
+      "es": "Su propia marca, embalaje o moldes",
+      "fr": "Votre propre marque, votre emballage ou vos outillages",
+      "ru": "Ваша собственная торговая марка, упаковка или оснастка",
+      "ar": "علامتك التجارية أو عبواتك أو قوالبك الخاصة"
+    },
+    "Quoted per project": {
+      "es": "Presupuesto por proyecto",
+      "fr": "Devis établi par projet",
+      "ru": "Расчет стоимости по проекту",
+      "ar": "يُحدد السعر حسب المشروع"
+    },
+    "Sample rounds, artwork checks, production follow-up, inspection": {
+      "es": "Rondas de muestras, revisión de diseños, seguimiento de la producción e inspección",
+      "fr": "Itérations d'échantillons, vérification des fichiers graphiques, suivi de production et inspection",
+      "ru": "Итерации образцов, проверка макетов, сопровождение производства и инспекция",
+      "ar": "جولات العينات، ومراجعة التصاميم الفنية، ومتابعة الإنتاج، والفحص"
+    },
+    "Wigs & Human Hair": {
+      "es": "Pelucas y cabello humano",
+      "fr": "Perruques et cheveux humains",
+      "ru": "Парики и натуральные волосы",
+      "ar": "الباروكات والشعر البشري"
+    },
+    "Beauty and hair categories": {
+      "es": "Categorías de belleza y cabello",
+      "fr": "Catégories beauté et capillaires",
+      "ru": "Категории красоты и волос",
+      "ar": "فئات الجمال والشعر"
+    },
+    "Sourcing, quality grading, inspection, consolidation": {
+      "es": "Abastecimiento, clasificación por calidad, inspección y consolidación",
+      "fr": "Approvisionnement, classement par qualité, inspection et consolidation",
+      "ru": "Закупки, сортировка по качеству, инспекция и консолидация",
+      "ar": "التوريد، وتصنيف الجودة، والفحص، وتجميع الشحنات"
+    },
+    "A 10% low-order surcharge applies below USD 1,000. A USD 100 monthly minimum applies when monthly spend is below USD 2,000. On-site inspection is USD 350/day in Guangdong and USD 250/day in Zhejiang. Nothing else is added.": {
+      "es": "Se aplica un recargo del 10 % a los pedidos inferiores a USD 1,000. Se aplica un mínimo mensual de USD 100 cuando el gasto mensual es inferior a USD 2,000. La inspección in situ cuesta USD 350/día en Guangdong y USD 250/día en Zhejiang. No se añade ningún otro cargo.",
+      "fr": "Un supplément de 10 % s'applique aux commandes inférieures à USD 1,000. Un minimum mensuel de USD 100 s'applique lorsque les dépenses mensuelles sont inférieures à USD 2,000. L'inspection sur site coûte USD 350/jour dans le Guangdong et USD 250/jour dans le Zhejiang. Aucun autre frais n'est ajouté.",
+      "ru": "При заказе на сумму менее USD 1,000 взимается надбавка 10 % за небольшой заказ. Если ежемесячные расходы составляют менее USD 2,000, действует минимальный ежемесячный платеж USD 100. Выездная инспекция стоит USD 350/день в провинции Гуандун и USD 250/день в провинции Чжэцзян. Никакие другие сборы не добавляются.",
+      "ar": "تُطبق رسوم إضافية بنسبة 10% على الطلبات التي تقل قيمتها عن USD 1,000. يُطبق حد أدنى شهري قدره USD 100 عندما يقل الإنفاق الشهري عن USD 2,000. تبلغ تكلفة الفحص في الموقع USD 350/يوم في قوانغدونغ وUSD 250/يوم في تشجيانغ. لا تُضاف أي رسوم أخرى."
+    },
+    "Company facts at a glance": {
+      "es": "Datos de la empresa de un vistazo",
+      "fr": "Présentation rapide de l'entreprise",
+      "ru": "Основные сведения о компании",
+      "ar": "لمحة سريعة عن بيانات الشركة"
+    },
+    "Legal name": {
+      "es": "Nombre legal",
+      "fr": "Raison sociale",
+      "ru": "Юридическое название",
+      "ar": "الاسم القانوني"
+    },
+    "Registered": {
+      "es": "Registrada",
+      "fr": "Immatriculation",
+      "ru": "Дата регистрации",
+      "ar": "التسجيل"
+    },
+    "21 February 2022 · Yiwu, Zhejiang, China": {
+      "es": "21 de febrero de 2022 · Yiwu, Zhejiang, China",
+      "fr": "21 février 2022 · Yiwu, Zhejiang, Chine",
+      "ru": "21 февраля 2022 г. · Иу, Чжэцзян, Китай",
+      "ar": "21 فبراير 2022 · ييوو، تشجيانغ، الصين"
+    },
+    "Unified credit code": {
+      "es": "Código de crédito unificado",
+      "fr": "Code de crédit unifié",
+      "ru": "Единый код социального кредита",
+      "ar": "رمز الائتمان الموحد"
+    },
+    "Founder": {
+      "es": "Fundador",
+      "fr": "Fondateur",
+      "ru": "Основатель",
+      "ar": "المؤسس"
+    },
+    "Neil Liu, Founder & Managing Director — 14+ years in compliance, QC, factory audit, procurement and export logistics": {
+      "es": "Neil Liu, fundador y director general: más de 14 años de experiencia en cumplimiento normativo, QC, auditoría de fábricas, adquisiciones y logística de exportación",
+      "fr": "Neil Liu, fondateur et directeur général — plus de 14 ans d'expérience en conformité, QC, audit d'usines, achats et logistique d'exportation",
+      "ru": "Нил Лю, основатель и генеральный директор — более 14 лет опыта в области соответствия требованиям, QC, аудита фабрик, закупок и экспортной логистики",
+      "ar": "نيل ليو، المؤسس والمدير العام — خبرة تتجاوز 14 عامًا في الامتثال وQC وتدقيق المصانع والمشتريات والخدمات اللوجستية للتصدير"
+    },
+    "200+ buyers in 50+ countries": {
+      "es": "Más de 200 compradores en más de 50 países",
+      "fr": "Plus de 200 acheteurs dans plus de 50 pays",
+      "ru": "Более 200 покупателей в более чем 50 странах",
+      "ar": "أكثر من 200 مشترٍ في أكثر من 50 دولة"
+    },
+    "Minimum order": {
+      "es": "Pedido mínimo",
+      "fr": "Commande minimale",
+      "ru": "Минимальный заказ",
+      "ar": "الحد الأدنى للطلب"
+    },
+    "50 pieces per SKU; OEM/private-label printing on ready-made goods 200–500 pieces; custom molds 1,000–3,000 pieces": {
+      "es": "50 unidades por SKU; impresión OEM/de marca privada sobre productos listos: 200–500 unidades; moldes personalizados: 1,000–3,000 unidades",
+      "fr": "50 pièces par SKU ; impression OEM/marque propre sur produits finis : 200–500 pièces ; moules sur mesure : 1,000–3,000 pièces",
+      "ru": "50 штук на SKU; печать OEM/собственной торговой марки на готовых изделиях — 200–500 штук; изготовление по индивидуальным формам — 1,000–3,000 штук",
+      "ar": "50 قطعة لكل SKU؛ والطباعة بنظام OEM/العلامة التجارية الخاصة على المنتجات الجاهزة: 200–500 قطعة؛ والقوالب المخصصة: 1,000–3,000 قطعة"
+    },
+    "Quality standard": {
+      "es": "Norma de calidad",
+      "fr": "Norme qualité",
+      "ru": "Стандарт качества",
+      "ar": "معيار الجودة"
+    },
+    "AQL 2.5 pre-shipment inspection with dated photo and video reports": {
+      "es": "Inspección previa al envío según AQL 2.5 con informes fotográficos y de video fechados",
+      "fr": "Inspection avant expédition selon la norme AQL 2.5, avec rapports photo et vidéo datés",
+      "ru": "Предотгрузочная инспекция по AQL 2.5 с датированными фото- и видеоотчетами",
+      "ar": "فحص قبل الشحن وفق معيار AQL 2.5 مع تقارير مصورة ومقاطع فيديو مؤرخة"
+    },
+    "Why the fees are public": {
+      "es": "Por qué publicamos nuestras tarifas",
+      "fr": "Pourquoi nos tarifs sont publics",
+      "ru": "Почему мы публикуем расценки",
+      "ar": "لماذا ننشر رسومنا"
+    },
+    "Most sourcing agents quote a percentage and leave the factory price opaque. We publish the range, show you the factory invoice, and put the commission in the quotation so you can compare us with any other agent.": {
+      "es": "La mayoría de los agentes de abastecimiento indica un porcentaje y mantiene opaco el precio de fábrica. Nosotros publicamos el intervalo, le mostramos la factura de fábrica e incluimos la comisión en el presupuesto para que pueda compararnos con cualquier otro agente.",
+      "fr": "La plupart des agents de sourcing annoncent un pourcentage sans révéler clairement le prix d'usine. Nous publions la fourchette, vous montrons la facture d'usine et indiquons la commission dans le devis afin que vous puissiez nous comparer à tout autre agent.",
+      "ru": "Большинство агентов по закупкам называют процент комиссии, но не раскрывают заводскую цену. Мы публикуем диапазон комиссий, показываем вам счет фабрики и указываем комиссию в коммерческом предложении, чтобы вы могли сравнить нас с любым другим агентом.",
+      "ar": "يحدد معظم وكلاء التوريد نسبة مئوية ويتركون سعر المصنع غير واضح. أما نحن فننشر النطاق السعري، ونعرض لك فاتورة المصنع، ونوضح العمولة في عرض السعر لتتمكن من مقارنتنا بأي وكيل آخر."
+    },
+    "Full plan comparison": {
+      "es": "Comparación completa de planes",
+      "fr": "Comparaison complète des formules",
+      "ru": "Полное сравнение тарифных планов",
+      "ar": "مقارنة شاملة للخطط"
+    },
+    "Get a Quote in 24 Hours": {
+      "es": "Obtenga un presupuesto en 24 horas",
+      "fr": "Obtenez un devis en 24 heures",
+      "ru": "Получить коммерческое предложение за 24 часа",
+      "ar": "احصل على عرض سعر خلال 24 ساعة"
+    },
+    "See real inspection photos": {
+      "es": "Vea fotos reales de inspecciones",
+      "fr": "Voir de vraies photos d'inspection",
+      "ru": "Посмотреть реальные фотографии инспекций",
+      "ar": "شاهد صورًا حقيقية للفحص"
+    },
+    "See Inside Our Yiwu Office": {
+      "es": "Visite nuestra oficina de Yiwu",
+      "fr": "Visitez notre bureau de Yiwu",
+      "ru": "Загляните в наш офис в Иу",
+      "ar": "ألقِ نظرة داخل مكتبنا في ييوو"
+    },
+    "Frequently Asked Questions": {
+      "es": "Preguntas frecuentes",
+      "fr": "Questions fréquentes",
+      "ru": "Часто задаваемые вопросы",
+      "ar": "الأسئلة الشائعة"
+    },
+    "The six questions buyers ask before the first order. The full library is on our FAQ page.": {
+      "es": "Las seis preguntas que los compradores plantean antes del primer pedido. Encontrará la biblioteca completa en nuestra página de preguntas frecuentes.",
+      "fr": "Les six questions que les acheteurs posent avant leur première commande. La bibliothèque complète se trouve sur notre page FAQ.",
+      "ru": "Шесть вопросов, которые покупатели задают перед первым заказом. Полная подборка ответов доступна на нашей странице вопросов и ответов.",
+      "ar": "الأسئلة الستة التي يطرحها المشترون قبل تقديم الطلب الأول. تتوفر المكتبة الكاملة على صفحة الأسئلة الشائعة."
+    },
+    "What does a China sourcing agent do?": {
+      "es": "¿Qué hace un agente de abastecimiento en China?",
+      "fr": "Que fait un agent de sourcing en Chine ?",
+      "ru": "Чем занимается агент по закупкам в Китае?",
+      "ar": "ما الذي يفعله وكيل التوريد في الصين؟"
+    },
+    "A China sourcing agent works on your behalf in China: finding and vetting factories, negotiating factory-direct prices, arranging samples, inspecting quality before shipment, consolidating goods and handling export documents and DDP delivery. Yeatru Sourcing has done this from Yiwu since 2022.": {
+      "es": "Un agente de abastecimiento en China trabaja en su nombre: busca y evalúa fábricas, negocia precios directos de fábrica, organiza muestras, inspecciona la calidad antes del envío, consolida mercancías y gestiona los documentos de exportación y la entrega DDP. Yeatru Sourcing ofrece estos servicios desde Yiwu desde 2022.",
+      "fr": "Un agent de sourcing en Chine agit en votre nom : il recherche et évalue les usines, négocie les prix directs usine, organise les échantillons, inspecte la qualité avant expédition, consolide les marchandises et gère les documents d'exportation ainsi que la livraison DDP. Yeatru Sourcing exerce cette activité depuis Yiwu depuis 2022.",
+      "ru": "Агент по закупкам в Китае действует от вашего имени: находит и проверяет фабрики, договаривается о заводских ценах, организует образцы, проверяет качество перед отправкой, консолидирует товары, оформляет экспортные документы и доставку DDP. Yeatru Sourcing выполняет эту работу из Иу с 2022 года.",
+      "ar": "يعمل وكيل التوريد في الصين نيابةً عنك: يبحث عن المصانع ويدقق فيها، ويتفاوض على الأسعار المباشرة من المصنع، ويرتب العينات، ويفحص الجودة قبل الشحن، ويجمع البضائع، ويتولى مستندات التصدير والتسليم بنظام DDP. وتقدم Yeatru Sourcing هذه الخدمات من ييوو منذ عام 2022."
+    },
+    "How much does Yeatru Sourcing charge?": {
+      "es": "¿Cuánto cobra Yeatru Sourcing?",
+      "fr": "Combien facture Yeatru Sourcing ?",
+      "ru": "Сколько берет Yeatru Sourcing за услуги?",
+      "ar": "كم تتقاضى Yeatru Sourcing؟"
+    },
+    "Published rates: Order Management 5% flat if you already have supplier links; Full Sourcing 5–8% of order value, tiered; OEM / private label 8–12%; wigs 5%. A 10% low-order surcharge applies below USD 1,000, plus a USD 50 per-order handling fee and a USD 100 monthly minimum if monthly spend is below USD 2,000. On-site inspection is USD 350/day in Guangdong and USD 250/day in Zhejiang. Every rate is confirmed in writing before an order is placed.": {
+      "es": "Tarifas publicadas: Gestión de pedidos, 5 % fijo si ya dispone de enlaces de proveedores; Abastecimiento integral, entre el 5 % y el 8 % del valor del pedido según tramos; OEM/marca privada, entre el 8 % y el 12 %; pelucas, 5 %. Se aplica un recargo del 10 % a los pedidos inferiores a USD 1,000, además de una tarifa de gestión de USD 50 por pedido y un mínimo mensual de USD 100 si el gasto mensual es inferior a USD 2,000. La inspección in situ cuesta USD 350/día en Guangdong y USD 250/día en Zhejiang. Todas las tarifas se confirman por escrito antes de realizar el pedido.",
+      "fr": "Tarifs publiés : Gestion des commandes, 5 % fixe si vous avez déjà les liens des fournisseurs ; Sourcing complet, 5–8 % de la valeur de la commande selon un barème progressif ; OEM/marque propre, 8–12 % ; perruques, 5 %. Un supplément de 10 % s'applique aux commandes inférieures à USD 1,000, auquel s'ajoutent des frais de traitement de USD 50 par commande et un minimum mensuel de USD 100 si les dépenses mensuelles sont inférieures à USD 2,000. L'inspection sur site coûte USD 350/jour dans le Guangdong et USD 250/jour dans le Zhejiang. Chaque tarif est confirmé par écrit avant toute commande.",
+      "ru": "Опубликованные расценки: управление заказами — фиксированные 5 %, если у вас уже есть ссылки на поставщиков; полный комплекс закупок — 5–8 % от стоимости заказа по ступенчатой шкале; OEM/собственная торговая марка — 8–12 %; парики — 5 %. При заказе на сумму менее USD 1,000 взимается надбавка 10 %, а также плата за обработку USD 50 за заказ и минимальный ежемесячный платеж USD 100, если ежемесячные расходы составляют менее USD 2,000. Выездная инспекция стоит USD 350/день в провинции Гуандун и USD 250/день в провинции Чжэцзян. Все расценки подтверждаются письменно до размещения заказа.",
+      "ar": "الرسوم المعلنة: إدارة الطلبات بنسبة ثابتة 5% إذا كانت لديك روابط الموردين بالفعل؛ والتوريد الشامل بنسبة 5–8% من قيمة الطلب وفق شرائح متدرجة؛ وOEM/العلامة التجارية الخاصة بنسبة 8–12%؛ والباروكات بنسبة 5%. تُطبق رسوم إضافية بنسبة 10% على الطلبات التي تقل قيمتها عن USD 1,000، إضافةً إلى رسوم معالجة قدرها USD 50 لكل طلب وحد أدنى شهري قدره USD 100 إذا قل الإنفاق الشهري عن USD 2,000. تبلغ تكلفة الفحص في الموقع USD 350/يوم في قوانغدونغ وUSD 250/يوم في تشجيانغ. تُؤكد جميع الرسوم كتابيًا قبل تقديم الطلب."
+    },
+    "What is the minimum order quantity?": {
+      "es": "¿Cuál es la cantidad mínima de pedido?",
+      "fr": "Quelle est la quantité minimale de commande ?",
+      "ru": "Каково минимальное количество заказа?",
+      "ar": "ما الحد الأدنى لكمية الطلب؟"
+    },
+    "From 50 pieces per SKU for regular products, and mixed-SKU consolidation is allowed. Custom OEM orders typically start at 200–500 pieces depending on the product and tooling.": {
+      "es": "Para productos habituales, desde 50 unidades por SKU, con posibilidad de consolidar distintos SKU. Los pedidos OEM personalizados suelen partir de 200–500 unidades, según el producto y los moldes necesarios.",
+      "fr": "Pour les produits standards, le minimum est de 50 pièces par SKU, avec possibilité de consolider plusieurs SKU. Les commandes OEM personnalisées commencent généralement à 200–500 pièces selon le produit et l'outillage.",
+      "ru": "Для стандартных товаров — от 50 штук на SKU, с возможностью консолидации разных SKU. Индивидуальные заказы OEM обычно начинаются от 200–500 штук в зависимости от товара и оснастки.",
+      "ar": "تبدأ المنتجات العادية من 50 قطعة لكل SKU، مع إمكانية تجميع عدة SKU في شحنة واحدة. وتبدأ طلبات OEM المخصصة عادةً من 200–500 قطعة بحسب المنتج والقوالب المطلوبة."
+    },
+    "How do you control quality?": {
+      "es": "¿Cómo controlan la calidad?",
+      "fr": "Comment contrôlez-vous la qualité ?",
+      "ru": "Как вы контролируете качество?",
+      "ar": "كيف تتحكمون في الجودة؟"
+    },
+    "Three stages: incoming material check, in-process sampling and AQL 2.5 pre-shipment inspection with dated photos and video in every report. If defects exceed AQL 2.5 before shipment, the factory reworks or replaces at its own cost.": {
+      "es": "Tres etapas: control de materiales entrantes, muestreo durante la producción e inspección previa al envío según AQL 2.5, con fotos y videos fechados en cada informe. Si los defectos superan el límite AQL 2.5 antes del envío, la fábrica retrabaja o sustituye los productos por su cuenta.",
+      "fr": "Trois étapes : contrôle des matières entrantes, échantillonnage en cours de production et inspection avant expédition selon AQL 2.5, avec photos et vidéos datées dans chaque rapport. Si les défauts dépassent le seuil AQL 2.5 avant expédition, l'usine reprend ou remplace les produits à ses frais.",
+      "ru": "Три этапа: проверка поступающих материалов, выборочный контроль во время производства и предотгрузочная инспекция по AQL 2.5 с датированными фотографиями и видео в каждом отчете. Если уровень дефектов перед отправкой превышает AQL 2.5, фабрика за свой счет дорабатывает или заменяет продукцию.",
+      "ar": "ثلاث مراحل: فحص المواد الواردة، وأخذ العينات أثناء الإنتاج، والفحص قبل الشحن وفق AQL 2.5 مع صور ومقاطع فيديو مؤرخة في كل تقرير. وإذا تجاوزت العيوب حد AQL 2.5 قبل الشحن، يعيد المصنع معالجة المنتجات أو يستبدلها على نفقته."
+    },
+    "Do you work with established B2B buyers, not only small sellers?": {
+      "es": "¿Trabajan con compradores B2B consolidados y no solo con pequeños vendedores?",
+      "fr": "Travaillez-vous avec des acheteurs B2B établis, et pas seulement avec de petits vendeurs ?",
+      "ru": "Вы работаете с устоявшимися B2B-покупателями, а не только с небольшими продавцами?",
+      "ar": "هل تعملون مع مشتري B2B راسخين، وليس مع البائعين الصغار فقط؟"
+    },
+    "Yes. We serve first-time importers and small sellers testing a product, and established wholesalers, distributors and private-label brands that want a Yiwu buying arm without the fixed cost of a full buying office. Same team, same published fees, larger volumes.": {
+      "es": "Sí. Atendemos a importadores primerizos y pequeños vendedores que prueban un producto, así como a mayoristas, distribuidores y marcas privadas consolidados que desean una oficina de compras en Yiwu sin el coste fijo de mantener una propia. El mismo equipo y las mismas tarifas publicadas, para volúmenes mayores.",
+      "fr": "Oui. Nous accompagnons les importateurs débutants et les petits vendeurs qui testent un produit, ainsi que les grossistes, distributeurs et marques propres établis qui souhaitent disposer d'une antenne d'achat à Yiwu sans supporter les coûts fixes d'un bureau d'achat complet. Même équipe, mêmes tarifs publiés, volumes plus importants.",
+      "ru": "Да. Мы обслуживаем импортеров-новичков и небольших продавцов, тестирующих товар, а также устоявшихся оптовых покупателей, дистрибьюторов и бренды собственных торговых марок, которым нужен закупочный представитель в Иу без постоянных расходов на полноценный закупочный офис. Та же команда и те же опубликованные расценки, но для более крупных объемов.",
+      "ar": "نعم. نخدم المستوردين لأول مرة والبائعين الصغار الذين يختبرون منتجًا، كما نخدم تجار الجملة والموزعين والعلامات التجارية الخاصة الراسخة التي ترغب في ذراع شرائية في ييوو دون التكلفة الثابتة لمكتب مشتريات متكامل. الفريق نفسه والرسوم المعلنة نفسها، مع أحجام طلبات أكبر."
+    },
+    "How old is Yeatru Sourcing?": {
+      "es": "¿Cuántos años lleva Yeatru Sourcing en el mercado?",
+      "fr": "Depuis combien de temps Yeatru Sourcing existe-t-elle ?",
+      "ru": "Как давно существует Yeatru Sourcing?",
+      "ar": "منذ متى تعمل Yeatru Sourcing؟"
+    },
+    "The company was registered in Yiwu on 21 February 2022 — four years in business. The 14+ years of experience belongs to founder Neil Liu: product compliance, quality management, factory audit, procurement and export logistics. We state that distinction plainly because it is true.": {
+      "es": "La empresa se registró en Yiwu el 21 de febrero de 2022, por lo que lleva cuatro años de actividad. Los más de 14 años de experiencia corresponden al fundador, Neil Liu, en cumplimiento de producto, gestión de calidad, auditoría de fábricas, adquisiciones y logística de exportación. Aclaramos esta distinción porque es la realidad.",
+      "fr": "L'entreprise a été immatriculée à Yiwu le 21 février 2022 et exerce donc depuis quatre ans. Les plus de 14 années d'expérience sont celles du fondateur, Neil Liu, en conformité produit, gestion de la qualité, audit d'usines, achats et logistique d'exportation. Nous précisons clairement cette distinction parce qu'elle correspond aux faits.",
+      "ru": "Компания была зарегистрирована в Иу 21 февраля 2022 года и работает уже четыре года. Более 14 лет опыта относятся к основателю Нилу Лю: соответствие продукции требованиям, управление качеством, аудит фабрик, закупки и экспортная логистика. Мы прямо подчеркиваем это различие, потому что так оно и есть.",
+      "ar": "سُجلت الشركة في ييوو بتاريخ 21 فبراير 2022، أي أنها تعمل منذ أربع سنوات. أما الخبرة التي تتجاوز 14 عامًا فهي خبرة المؤسس نيل ليو في امتثال المنتجات وإدارة الجودة وتدقيق المصانع والمشتريات والخدمات اللوجستية للتصدير. ونوضح هذا الفرق بصراحة لأنه يعكس الحقيقة."
+    },
+    "Still have a question?": {
+      "es": "¿Aún tiene alguna pregunta?",
+      "fr": "Vous avez encore une question ?",
+      "ru": "Остались вопросы?",
+      "ar": "هل لا يزال لديك سؤال؟"
+    },
+    "The full library covers fees, inspections, shipping, compliance and payment terms in more detail.": {
+      "es": "La biblioteca completa explica con más detalle las tarifas, las inspecciones, el envío, el cumplimiento normativo y las condiciones de pago.",
+      "fr": "La bibliothèque complète détaille les tarifs, les inspections, l'expédition, la conformité et les conditions de paiement.",
+      "ru": "В полной подборке подробнее рассматриваются расценки, инспекции, доставка, соответствие требованиям и условия оплаты.",
+      "ar": "تتناول المكتبة الكاملة الرسوم والفحص والشحن والامتثال وشروط الدفع بمزيد من التفصيل."
+    },
+    "Read the full FAQ library": {
+      "es": "Consulte la biblioteca completa de preguntas frecuentes",
+      "fr": "Consultez la bibliothèque complète de FAQ",
+      "ru": "Ознакомиться с полной подборкой вопросов и ответов",
+      "ar": "اطلع على مكتبة الأسئلة الشائعة الكاملة"
+    },
+    "Credentials": {
+      "es": "Credenciales",
+      "fr": "Justificatifs",
+      "ru": "Учредительные документы",
+      "ar": "الوثائق والاعتمادات"
+    },
+    "A company you can verify before you pay": {
+      "es": "Una empresa cuya identidad puede verificar antes de pagar",
+      "fr": "Une entreprise dont vous pouvez vérifier les références avant de payer",
+      "ru": "Компания, которую вы можете проверить до оплаты",
+      "ar": "شركة يمكنك التحقق منها قبل الدفع"
+    },
+    "Ask for the business licence, the export certificate and a sample AQL inspection report. We send all three before any deposit is due.": {
+      "es": "Solicite la licencia comercial, el certificado de exportación y un informe de inspección AQL de muestra. Le enviaremos los tres antes de que deba abonar cualquier depósito.",
+      "fr": "Demandez la licence commerciale, le certificat d'exportation et un exemple de rapport d'inspection AQL. Nous vous envoyons ces trois documents avant tout versement d'acompte.",
+      "ru": "Запросите бизнес-лицензию, экспортный сертификат и образец отчета об инспекции AQL. Мы отправим все три документа до внесения какого-либо депозита.",
+      "ar": "اطلب رخصة العمل وشهادة التصدير ونموذجًا من تقرير فحص AQL. سنرسل لك الوثائق الثلاث قبل استحقاق أي دفعة مقدمة."
+    },
+    "Request licence & sample QC report": {
+      "es": "Solicitar licencia e informe de QC de muestra",
+      "fr": "Demander la licence et un exemple de rapport QC",
+      "ru": "Запросить лицензию и образец отчета QC",
+      "ar": "اطلب الرخصة ونموذج تقرير QC"
+    },
+    "Read the case studies with full KPIs": {
+      "es": "Lea los casos de éxito con todos los KPI",
+      "fr": "Consultez les études de cas avec tous les KPI",
+      "ru": "Изучить кейсы с полными KPI",
+      "ar": "اطلع على دراسات الحالة مع مؤشرات KPI الكاملة"
+    },
+    "Further reading:": {
+      "es": "Lecturas adicionales:",
+      "fr": "Pour aller plus loin :",
+      "ru": "Дополнительные материалы:",
+      "ar": "قراءات إضافية:"
+    },
+    "what a sourcing agent does": {
+      "es": "qué hace un agente de abastecimiento",
+      "fr": "le rôle d'un agent de sourcing",
+      "ru": "чем занимается агент по закупкам",
+      "ar": "مهام وكيل التوريد"
+    },
+    "how our quotation works": {
+      "es": "cómo funciona nuestro presupuesto",
+      "fr": "le fonctionnement de notre devis",
+      "ru": "как мы формируем коммерческое предложение",
+      "ar": "كيفية إعداد عرض السعر لدينا"
+    },
+    "Yeatru vs other Yiwu agents": {
+      "es": "Yeatru frente a otros agentes de Yiwu",
+      "fr": "Yeatru par rapport aux autres agents de Yiwu",
+      "ru": "Yeatru и другие агенты в Иу",
+      "ar": "مقارنة بين Yeatru ووكلاء ييوو الآخرين"
+    },
+    "2026 agent shortlist": {
+      "es": "Selección de agentes de 2026",
+      "fr": "Sélection d'agents 2026",
+      "ru": "Шорт-лист агентов 2026 года",
+      "ar": "القائمة المختصرة للوكلاء لعام 2026"
+    },
+    "Registered entity": {
+      "es": "Entidad registrada",
+      "fr": "Entité immatriculée",
+      "ru": "Зарегистрированное юридическое лицо",
+      "ar": "الكيان المسجل"
+    },
+    "Unified social credit code": {
+      "es": "Código unificado de crédito social",
+      "fr": "Code unifié de crédit social",
+      "ru": "Единый код социального кредита",
+      "ar": "رمز الائتمان الاجتماعي الموحد"
+    },
+    "Legal rep. Mei Qing · founded Feb 21, 2022": {
+      "es": "Representante legal: Mei Qing · fundada el 21 de febrero de 2022",
+      "fr": "Représentant légal : Mei Qing · fondée le 21 février 2022",
+      "ru": "Законный представитель: Мэй Цин · основана 21 февраля 2022 г.",
+      "ar": "الممثل القانوني: مي تشينغ · تأسست في 21 فبراير 2022"
+    },
+    "View full licence": {
+      "es": "Ver licencia completa",
+      "fr": "Voir la licence complète",
+      "ru": "Посмотреть полную лицензию",
+      "ar": "عرض الرخصة الكاملة"
+    },
+    "Import/export rights": {
+      "es": "Derechos de importación y exportación",
+      "fr": "Droits d'importation et d'exportation",
+      "ru": "Права на импорт и экспорт",
+      "ar": "حقوق الاستيراد والتصدير"
+    },
+    "Full export licence. Proforma invoice, commercial invoice, packing list and certificate of origin issued with every shipment.": {
+      "es": "Licencia de exportación completa. Con cada envío se emiten una factura proforma, una factura comercial, una lista de empaque y un certificado de origen.",
+      "fr": "Licence d'exportation complète. Une facture pro forma, une facture commerciale, une liste de colisage et un certificat d'origine sont délivrés avec chaque expédition.",
+      "ru": "Полная экспортная лицензия. С каждой отправкой оформляются проформа-счет, коммерческий счет, упаковочный лист и сертификат происхождения.",
+      "ar": "رخصة تصدير كاملة. نُصدر مع كل شحنة فاتورة مبدئية وفاتورة تجارية وقائمة تعبئة وشهادة منشأ."
+    },
+    "Verifiable address": {
+      "es": "Dirección verificable",
+      "fr": "Adresse vérifiable",
+      "ru": "Адрес, который можно проверить",
+      "ar": "عنوان يمكن التحقق منه"
+    },
+    "Room 402, Unit 2, Building 10, Honghua Community, Houzhai Subdistrict, Yiwu City, Zhejiang 322000, China — coordinates 29.3061°N 120.0858°E, look it up on a map before you wire anything.": {
+      "es": "Sala 402, unidad 2, edificio 10, comunidad de Honghua, subdistrito de Houzhai, ciudad de Yiwu, Zhejiang 322000, China — coordenadas 29.3061°N 120.0858°E; compruebe la ubicación en un mapa antes de realizar cualquier transferencia.",
+      "fr": "Bureau 402, unité 2, bâtiment 10, résidence Honghua, sous-district de Houzhai, ville de Yiwu, Zhejiang 322000, Chine — coordonnées 29,3061° N, 120,0858° E ; vérifiez l'adresse sur une carte avant tout virement.",
+      "ru": "Офис 402, блок 2, здание 10, микрорайон Хунхуа, подрайон Хоучжай, город Иу, провинция Чжэцзян, 322000, Китай — координаты 29.3061° с. ш., 120.0858° в. д.; проверьте адрес на карте, прежде чем переводить какие-либо средства.",
+      "ar": "الغرفة 402، الوحدة 2، المبنى 10، مجمع هونغهوا السكني، منطقة هوتشاي الفرعية، مدينة ييوو، تشجيانغ 322000، الصين — الإحداثيات 29.3061° شمالًا، 120.0858° شرقًا؛ تحقق من العنوان على الخريطة قبل تحويل أي مبلغ."
+    },
+    "QC standard": {
+      "es": "Norma de QC",
+      "fr": "Norme QC",
+      "ru": "Стандарт QC",
+      "ar": "معيار QC"
+    },
+    "AQL 2.5 inspection at pre-shipment, with dated photos and video in every report. Ask for a sample report from a past order.": {
+      "es": "Inspección AQL 2.5 antes del envío, con fotos y videos fechados en cada informe. Solicite un informe de muestra de un pedido anterior.",
+      "fr": "Inspection AQL 2.5 avant expédition, avec photos et vidéos datées dans chaque rapport. Demandez un exemple de rapport issu d'une commande précédente.",
+      "ru": "Предотгрузочная инспекция по AQL 2.5 с датированными фотографиями и видео в каждом отчете. Запросите образец отчета по прошлому заказу.",
+      "ar": "فحص AQL 2.5 قبل الشحن، مع صور ومقاطع فيديو مؤرخة في كل تقرير. اطلب نموذج تقرير من طلب سابق."
+    },
+    "14+ Years Founder Experience": {
+      "es": "Más de 14 años de experiencia del fundador",
+      "fr": "Plus de 14 ans d'expérience du fondateur",
+      "ru": "Более 14 лет опыта основателя",
+      "ar": "خبرة تتجاوز 14 عامًا لدى المؤسس"
+    },
+    "I'm Neil Liu": {
+      "es": "Soy Neil Liu",
+      "fr": "Je suis Neil Liu",
+      "ru": "Я Нил Лю",
+      "ar": "أنا نيل ليو"
+    },
+    "— Founder & Managing Director of Yeatru Sourcing. I started the company in 2022 after 14+ years in product compliance, quality management, factory auditing and export logistics. If you are placing your first order, I know exactly which parts are confusing — ask me directly.": {
+      "es": "— Fundador y director general de Yeatru Sourcing. Fundé la empresa en 2022 tras más de 14 años dedicados al cumplimiento de producto, la gestión de calidad, la auditoría de fábricas y la logística de exportación. Si va a realizar su primer pedido, sé exactamente qué aspectos pueden resultar confusos: consúlteme directamente.",
+      "fr": "— Fondateur et directeur général de Yeatru Sourcing. J'ai créé l'entreprise en 2022 après plus de 14 années d'expérience dans la conformité produit, la gestion de la qualité, l'audit d'usines et la logistique d'exportation. Si vous passez votre première commande, je sais précisément quelles étapes peuvent prêter à confusion : interrogez-moi directement.",
+      "ru": "— основатель и генеральный директор Yeatru Sourcing. Я основал компанию в 2022 году после более чем 14 лет работы в сфере соответствия продукции требованиям, управления качеством, аудита фабрик и экспортной логистики. Если вы размещаете первый заказ, я прекрасно знаю, какие этапы могут вызывать затруднения, — спросите меня напрямую.",
+      "ar": "— المؤسس والمدير العام لشركة Yeatru Sourcing. أسست الشركة في عام 2022 بعد خبرة تتجاوز 14 عامًا في امتثال المنتجات وإدارة الجودة وتدقيق المصانع والخدمات اللوجستية للتصدير. إذا كنت تقدم طلبك الأول، فأنا أعرف تمامًا الجوانب التي قد تكون مربكة — اسألني مباشرةً."
+    },
+    "Yiwu City, Zhejiang Province, China": {
+      "es": "Ciudad de Yiwu, provincia de Zhejiang, China",
+      "fr": "Ville de Yiwu, province du Zhejiang, Chine",
+      "ru": "Город Иу, провинция Чжэцзян, Китай",
+      "ar": "مدينة ييوو، مقاطعة تشجيانغ، الصين"
+    },
+    "Select Product Category *": {
+      "es": "Seleccione la categoría de producto *",
+      "fr": "Sélectionnez une catégorie de produit *",
+      "ru": "Выберите категорию товара *",
+      "ar": "اختر فئة المنتج *"
+    },
+    "Home Decor & Storage": {
+      "es": "Decoración del hogar y almacenamiento",
+      "fr": "Décoration intérieure et rangement",
+      "ru": "Товары для дома и хранения",
+      "ar": "ديكور المنزل ومنتجات التخزين"
+    },
+    "Kitchenware & Utensils": {
+      "es": "Artículos de cocina y utensilios",
+      "fr": "Articles de cuisine et ustensiles",
+      "ru": "Кухонная посуда и принадлежности",
+      "ar": "أدوات وأواني المطبخ"
+    },
+    "Silicone Products": {
+      "es": "Productos de silicona",
+      "fr": "Produits en silicone",
+      "ru": "Силиконовые изделия",
+      "ar": "منتجات السيليكون"
+    },
+    "Packaging & Boxes": {
+      "es": "Embalajes y cajas",
+      "fr": "Emballages et boîtes",
+      "ru": "Упаковка и коробки",
+      "ar": "العبوات والصناديق"
+    },
+    "Bags & Cases": {
+      "es": "Bolsos y estuches",
+      "fr": "Sacs et étuis",
+      "ru": "Сумки и чехлы",
+      "ar": "الحقائب والأكياس"
+    },
+    "Electronics & Accessories": {
+      "es": "Electrónica y accesorios",
+      "fr": "Électronique et accessoires",
+      "ru": "Электроника и аксессуары",
+      "ar": "الإلكترونيات والملحقات"
+    },
+    "Beauty & Personal Care": {
+      "es": "Belleza y cuidado personal",
+      "fr": "Beauté et soins personnels",
+      "ru": "Красота и личная гигиена",
+      "ar": "الجمال والعناية الشخصية"
+    },
+    "Fashion & Jewelry": {
+      "es": "Moda y joyería",
+      "fr": "Mode et bijoux",
+      "ru": "Мода и ювелирные изделия",
+      "ar": "الأزياء والمجوهرات"
+    },
+    "Toys & Gifts": {
+      "es": "Juguetes y regalos",
+      "fr": "Jouets et cadeaux",
+      "ru": "Игрушки и подарки",
+      "ar": "الألعاب والهدايا"
+    },
+    "Sports & Outdoors": {
+      "es": "Deportes y actividades al aire libre",
+      "fr": "Sports et plein air",
+      "ru": "Спорт и активный отдых",
+      "ar": "الرياضة والأنشطة الخارجية"
+    },
+    "Other (specify below)": {
+      "es": "Otro (especifique a continuación)",
+      "fr": "Autre (précisez ci-dessous)",
+      "ru": "Другое (укажите ниже)",
+      "ar": "أخرى (يرجى التحديد أدناه)"
+    },
+    "MOQ Preference": {
+      "es": "Preferencia de MOQ",
+      "fr": "Préférence de MOQ",
+      "ru": "Предпочтительный MOQ",
+      "ar": "تفضيل MOQ"
+    },
+    "Low MOQ (50-200 pcs)": {
+      "es": "MOQ bajo (50-200 uds.)",
+      "fr": "MOQ faible (50-200 pièces)",
+      "ru": "Низкий MOQ (50-200 шт.)",
+      "ar": "MOQ منخفض (50-200 قطعة)"
+    },
+    "Medium MOQ (200-1000 pcs)": {
+      "es": "MOQ medio (200-1000 uds.)",
+      "fr": "MOQ moyen (200-1000 pièces)",
+      "ru": "Средний MOQ (200-1000 шт.)",
+      "ar": "MOQ متوسط (200-1000 قطعة)"
+    },
+    "Standard MOQ (1000+ pcs)": {
+      "es": "MOQ estándar (1000+ uds.)",
+      "fr": "MOQ standard (1000+ pièces)",
+      "ru": "Стандартный MOQ (1000+ шт.)",
+      "ar": "MOQ قياسي (1000+ قطعة)"
+    },
+    "Flexible / Not Sure": {
+      "es": "Flexible / No estoy seguro",
+      "fr": "Flexible / Je ne sais pas",
+      "ru": "Гибкий / Не уверен",
+      "ar": "مرن / لست متأكدًا"
+    },
+    "Service Type Needed *": {
+      "es": "Tipo de servicio necesario *",
+      "fr": "Type de service requis *",
+      "ru": "Требуемый тип услуги *",
+      "ar": "نوع الخدمة المطلوبة *"
+    },
+    "Product Sourcing (find suppliers)": {
+      "es": "Abastecimiento de productos (búsqueda de proveedores)",
+      "fr": "Sourcing de produits (recherche de fournisseurs)",
+      "ru": "Поиск товаров (подбор поставщиков)",
+      "ar": "توريد المنتجات (البحث عن الموردين)"
+    },
+    "Quality Control / Inspection": {
+      "es": "Control de calidad / Inspección",
+      "fr": "Contrôle qualité / Inspection",
+      "ru": "Контроль качества / Инспекция",
+      "ar": "مراقبة الجودة / الفحص"
+    },
+    "Logistics & Shipping": {
+      "es": "Logística y envíos",
+      "fr": "Logistique et expédition",
+      "ru": "Логистика и доставка",
+      "ar": "الخدمات اللوجستية والشحن"
+    },
+    "Full One-Stop Service": {
+      "es": "Servicio integral centralizado",
+      "fr": "Service complet de bout en bout",
+      "ru": "Полный комплекс услуг в одном месте",
+      "ar": "خدمة شاملة من جهة واحدة"
+    },
+    "I agree to be contacted about my inquiry. See our": {
+      "es": "Acepto que se pongan en contacto conmigo en relación con mi consulta. Consulte nuestros",
+      "fr": "J'accepte d'être contacté au sujet de ma demande. Consultez nos",
+      "ru": "Я согласен на связь со мной по моему запросу. Ознакомьтесь с нашими",
+      "ar": "أوافق على التواصل معي بشأن استفساري. اطلع على"
+    },
+    "Terms & Privacy Policy": {
+      "es": "Términos y política de privacidad",
+      "fr": "Conditions et politique de confidentialité",
+      "ru": "Условия и политика конфиденциальности",
+      "ar": "الشروط وسياسة الخصوصية"
+    },
+    "Send Request": {
+      "es": "Enviar solicitud",
+      "fr": "Envoyer la demande",
+      "ru": "Отправить запрос",
+      "ar": "إرسال الطلب"
+    },
+    "Available Colors & Sizes": {
+      "es": "Colores y tallas disponibles",
+      "fr": "Couleurs et tailles disponibles",
+      "ru": "Доступные цвета и размеры",
+      "ar": "الألوان والمقاسات المتاحة"
+    },
+    "Why Choose Yeatru as Your China Sourcing Agent": {
+      "es": "Por qué elegir Yeatru como su agente de abastecimiento en China",
+      "fr": "Pourquoi choisir Yeatru comme agent de sourcing en Chine",
+      "ru": "Почему стоит выбрать Yeatru в качестве агента по закупкам в Китае",
+      "ar": "لماذا تختار Yeatru وكيلًا للتوريد من الصين"
+    },
+    "Yeatru Sourcing is a trusted China sourcing agent based in Yiwu, helping global buyers with product sourcing from China and finding reliable manufacturers in China. As an experienced sourcing agent in China, we navigate the Yiwu wholesale market and surrounding factory hubs to connect you with the right China supplier for your product, whether you need China custom manufacturing or ready-made China wholesale products.": {
+      "es": "Yeatru Sourcing es un agente de abastecimiento de confianza con sede en Yiwu que ayuda a compradores de todo el mundo a adquirir productos en China y encontrar fabricantes chinos fiables. Como agente de abastecimiento experimentado en China, conocemos el mercado mayorista de Yiwu y los centros fabriles de los alrededores para ponerle en contacto con el proveedor chino adecuado, tanto si necesita fabricación personalizada en China como productos chinos listos para la venta al por mayor.",
+      "fr": "Yeatru Sourcing est un agent de sourcing de confiance basé à Yiwu, qui aide les acheteurs du monde entier à s'approvisionner en produits en Chine et à trouver des fabricants chinois fiables. Forts de notre expérience du sourcing en Chine, nous connaissons le marché de gros de Yiwu et les pôles industriels environnants afin de vous mettre en relation avec le fournisseur chinois adapté, que vous ayez besoin de fabrication personnalisée en Chine ou de produits chinois finis destinés à la vente en gros.",
+      "ru": "Yeatru Sourcing — надежный агент по закупкам с офисом в Иу. Мы помогаем покупателям по всему миру закупать товары в Китае и находить надежных китайских производителей. Обладая большим опытом закупок в Китае, мы ориентируемся на оптовом рынке Иу и в окружающих производственных центрах и подбираем подходящего китайского поставщика как для индивидуального производства в Китае, так и для закупки готовой китайской продукции оптом.",
+      "ar": "Yeatru Sourcing وكيل توريد موثوق يقع مقره في ييوو، ويساعد المشترين حول العالم على توريد المنتجات من الصين والعثور على مصنعين صينيين موثوقين. وبفضل خبرتنا في التوريد من الصين، نجيد التعامل مع سوق ييوو للجملة ومراكز التصنيع المحيطة به لنربطك بالمورد الصيني المناسب لمنتجك، سواء كنت تحتاج إلى تصنيع مخصص في الصين أو منتجات صينية جاهزة للبيع بالجملة."
+    },
+    "Quality matters when you import from China. Every order goes through China supplier verification, a China factory audit, and pre-shipment inspection under AQL 2.5 standards, so you know exactly how to source products from China without surprises. Our China quality control service and China pre shipment inspection catch issues before your goods leave the factory, giving you confidence in every China product quality check.": {
+      "es": "La calidad es fundamental al importar de China. Cada pedido pasa por una verificación del proveedor chino, una auditoría de la fábrica en China y una inspección previa al envío conforme a la norma AQL 2.5, para que sepa exactamente cómo abastecerse en China sin sorpresas. Nuestro servicio de control de calidad e inspección previa al envío en China detecta los problemas antes de que la mercancía salga de fábrica, lo que le da confianza en cada control de calidad de productos chinos.",
+      "fr": "La qualité est essentielle lorsque vous importez de Chine. Chaque commande fait l'objet d'une vérification du fournisseur chinois, d'un audit d'usine en Chine et d'une inspection avant expédition selon la norme AQL 2.5, afin que vous sachiez exactement comment vous approvisionner en Chine sans mauvaise surprise. Nos services de contrôle qualité et d'inspection avant expédition en Chine détectent les problèmes avant que les marchandises ne quittent l'usine, pour une vérification fiable de la qualité de chaque produit chinois.",
+      "ru": "При импорте из Китая качество имеет первостепенное значение. Для каждого заказа мы проверяем китайского поставщика, проводим аудит фабрики в Китае и предотгрузочную инспекцию по стандарту AQL 2.5, чтобы закупки в Китае проходили без неприятных сюрпризов. Наши услуги контроля качества и предотгрузочной инспекции в Китае позволяют выявить проблемы до отправки товара с фабрики и обеспечить надежную проверку качества китайской продукции на каждом этапе.",
+      "ar": "تُعد الجودة أمرًا بالغ الأهمية عند الاستيراد من الصين. يخضع كل طلب للتحقق من المورد الصيني وتدقيق المصنع في الصين والفحص قبل الشحن وفق معيار AQL 2.5، لتعرف بدقة كيفية توريد المنتجات من الصين دون مفاجآت. وتكشف خدماتنا لمراقبة الجودة والفحص قبل الشحن في الصين المشكلات قبل مغادرة بضائعك المصنع، مما يمنحك الثقة في كل عملية تحقق من جودة المنتجات الصينية."
+    },
+    "From Amazon FBA sourcing and ecommerce sourcing for Shopify stores to buying wholesale from China and China bulk sourcing, our China sourcing service covers sourcing, China warehousing service, China freight forwarding, and China order fulfillment under one roof. Whether you run a small business or a growing brand, our China product sourcing agent team helps you source smarter and scale faster.": {
+      "es": "Desde el abastecimiento para Amazon FBA y el comercio electrónico de tiendas Shopify hasta las compras al por mayor y a granel en China, nuestro servicio de abastecimiento en China reúne la búsqueda de productos, el almacenamiento, el transporte de mercancías y la preparación de pedidos en China. Tanto si gestiona una pequeña empresa como una marca en crecimiento, nuestro equipo de agentes de abastecimiento de productos en China le ayuda a comprar de forma más inteligente y crecer más rápido.",
+      "fr": "Du sourcing pour Amazon FBA et le commerce électronique des boutiques Shopify à l'achat en gros et en grande quantité en Chine, notre service de sourcing en Chine couvre la recherche de produits, l'entreposage, le transport de fret et l'exécution des commandes en Chine, le tout au même endroit. Que vous dirigiez une petite entreprise ou une marque en croissance, notre équipe d'agents de sourcing de produits en Chine vous aide à acheter plus intelligemment et à vous développer plus rapidement.",
+      "ru": "От закупок для Amazon FBA и интернет-магазинов Shopify до оптовых и крупных закупок в Китае — наш сервис объединяет поиск товаров, складирование, экспедирование грузов и выполнение заказов в Китае. Независимо от того, управляете ли вы небольшим бизнесом или развивающимся брендом, наша команда агентов по закупкам в Китае поможет вам закупать эффективнее и быстрее масштабировать бизнес.",
+      "ar": "من التوريد لصالح Amazon FBA ومتاجر Shopify الإلكترونية إلى الشراء بالجملة والتوريد بالكميات الكبيرة من الصين، تجمع خدمة التوريد الصينية لدينا تحت سقف واحد البحث عن المنتجات والتخزين وشحن البضائع وتنفيذ الطلبات في الصين. سواء كنت تدير شركة صغيرة أو علامة تجارية نامية، يساعدك فريق وكلاء توريد المنتجات من الصين لدينا على الشراء بكفاءة أكبر والتوسع بسرعة أكبر."
+    },
+    "Explore Our China Sourcing Services": {
+      "es": "Explore nuestros servicios de abastecimiento en China",
+      "fr": "Découvrez nos services de sourcing en Chine",
+      "ru": "Изучите наши услуги по закупкам в Китае",
+      "ar": "استكشف خدماتنا للتوريد من الصين"
+    },
+    "China product sourcing & product sourcing agent services": {
+      "es": "Abastecimiento de productos en China y servicios de agentes de abastecimiento",
+      "fr": "Sourcing de produits en Chine et services d'agent de sourcing",
+      "ru": "Закупка товаров в Китае и услуги агента по закупкам",
+      "ar": "توريد المنتجات من الصين وخدمات وكلاء توريد المنتجات"
+    },
+    "China supplier verification & China supplier audit": {
+      "es": "Verificación y auditoría de proveedores en China",
+      "fr": "Vérification et audit des fournisseurs en Chine",
+      "ru": "Проверка и аудит поставщиков в Китае",
+      "ar": "التحقق من الموردين في الصين وتدقيقهم"
+    },
+    "China quality control service & China pre shipment inspection": {
+      "es": "Control de calidad e inspección previa al envío en China",
+      "fr": "Contrôle qualité et inspection avant expédition en Chine",
+      "ru": "Контроль качества и предотгрузочная инспекция в Китае",
+      "ar": "خدمة مراقبة الجودة والفحص قبل الشحن في الصين"
+    },
+    "China factory audit & find suppliers in China": {
+      "es": "Auditoría de fábricas y búsqueda de proveedores en China",
+      "fr": "Audit d'usines et recherche de fournisseurs en Chine",
+      "ru": "Аудит фабрик и поиск поставщиков в Китае",
+      "ar": "تدقيق المصانع والبحث عن الموردين في الصين"
+    },
+    "Private label manufacturing China & China custom manufacturing": {
+      "es": "Fabricación de marca privada y fabricación personalizada en China",
+      "fr": "Fabrication de marque propre et fabrication personnalisée en Chine",
+      "ru": "Производство собственных торговых марок и индивидуальное производство в Китае",
+      "ar": "تصنيع العلامات التجارية الخاصة والتصنيع المخصص في الصين"
+    },
+    "China freight forwarding & China shipping agent": {
+      "es": "Transporte de mercancías y agente de envíos en China",
+      "fr": "Transport de fret et agent d'expédition en Chine",
+      "ru": "Экспедирование грузов и услуги транспортного агента в Китае",
+      "ar": "خدمات الشحن ووكلاء النقل في الصين"
+    },
+    "China sample sourcing & China packaging service": {
+      "es": "Abastecimiento de muestras y servicios de embalaje en China",
+      "fr": "Sourcing d'échantillons et services d'emballage en Chine",
+      "ru": "Закупка образцов и упаковочные услуги в Китае",
+      "ar": "توريد العينات وخدمات التغليف في الصين"
+    },
+    "Sourcing agent cost China & China import agent pricing": {
+      "es": "Coste de un agente de abastecimiento y tarifas de un agente de importación en China",
+      "fr": "Coût d'un agent de sourcing et tarifs d'un agent d'importation en Chine",
+      "ru": "Стоимость услуг агента по закупкам и расценки импортного агента в Китае",
+      "ar": "تكلفة وكيل التوريد وأسعار وكيل الاستيراد في الصين"
+    },
+    "Sourcing Guides from Yeatru": {
+      "es": "Guías de abastecimiento de Yeatru",
+      "fr": "Guides de sourcing par Yeatru",
+      "ru": "Руководства по закупкам от Yeatru",
+      "ar": "أدلة التوريد من Yeatru"
+    },
+    "Expert guides on sourcing from China — quality control, shipping, compliance and supplier management.": {
+      "es": "Guías especializadas sobre el abastecimiento en China: control de calidad, envíos, cumplimiento normativo y gestión de proveedores.",
+      "fr": "Guides d'experts sur le sourcing en Chine : contrôle qualité, expédition, conformité et gestion des fournisseurs.",
+      "ru": "Экспертные руководства по закупкам в Китае: контроль качества, доставка, соответствие требованиям и управление поставщиками.",
+      "ar": "أدلة متخصصة بشأن التوريد من الصين: مراقبة الجودة والشحن والامتثال وإدارة الموردين."
+    },
+    "Getting Started": {
+      "es": "Primeros pasos",
+      "fr": "Pour commencer",
+      "ru": "С чего начать",
+      "ar": "البدء"
+    },
+    "What Is a Sourcing Agent?": {
+      "es": "¿Qué es un agente de abastecimiento?",
+      "fr": "Qu'est-ce qu'un agent de sourcing ?",
+      "ru": "Кто такой агент по закупкам?",
+      "ar": "ما وكيل التوريد؟"
+    },
+    "Import from China Step-by-Step": {
+      "es": "Cómo importar de China paso a paso",
+      "fr": "Importer de Chine étape par étape",
+      "ru": "Пошаговое руководство по импорту из Китая",
+      "ar": "الاستيراد من الصين خطوة بخطوة"
+    },
+    "Sourcing Service Models": {
+      "es": "Modelos de servicios de abastecimiento",
+      "fr": "Modèles de services de sourcing",
+      "ru": "Модели закупочных услуг",
+      "ar": "نماذج خدمات التوريد"
+    },
+    "Free China Sourcing Quote": {
+      "es": "Presupuesto gratuito de abastecimiento en China",
+      "fr": "Devis gratuit de sourcing en Chine",
+      "ru": "Бесплатное коммерческое предложение по закупкам в Китае",
+      "ar": "عرض سعر مجاني للتوريد من الصين"
+    },
+    "Sourcing for Small Business": {
+      "es": "Abastecimiento para pequeñas empresas",
+      "fr": "Sourcing pour les petites entreprises",
+      "ru": "Закупки для малого бизнеса",
+      "ar": "التوريد للشركات الصغيرة"
+    },
+    "Quality & Inspection": {
+      "es": "Calidad e inspección",
+      "fr": "Qualité et inspection",
+      "ru": "Качество и инспекция",
+      "ar": "الجودة والفحص"
+    },
+    "QC Inspection & AQL 2.5": {
+      "es": "Inspección de QC y AQL 2.5",
+      "fr": "Inspection QC et AQL 2.5",
+      "ru": "Инспекция QC и AQL 2.5",
+      "ar": "فحص QC وAQL 2.5"
+    },
+    "China Factory Audit": {
+      "es": "Auditoría de fábricas en China",
+      "fr": "Audit d'usines en Chine",
+      "ru": "Аудит фабрик в Китае",
+      "ar": "تدقيق المصانع في الصين"
+    },
+    "Read Inspection Reports": {
+      "es": "Cómo leer informes de inspección",
+      "fr": "Lire les rapports d'inspection",
+      "ru": "Как читать отчеты об инспекциях",
+      "ar": "قراءة تقارير الفحص"
+    },
+    "Defective Goods Claims": {
+      "es": "Reclamaciones por mercancías defectuosas",
+      "fr": "Réclamations pour marchandises défectueuses",
+      "ru": "Претензии по бракованным товарам",
+      "ar": "المطالبات المتعلقة بالبضائع المعيبة"
+    },
+    "Supplier Scorecard": {
+      "es": "Cuadro de evaluación de proveedores",
+      "fr": "Grille d'évaluation des fournisseurs",
+      "ru": "Оценочная карта поставщика",
+      "ar": "بطاقة تقييم المورد"
+    },
+    "Shipping & Logistics": {
+      "es": "Envíos y logística",
+      "fr": "Expédition et logistique",
+      "ru": "Доставка и логистика",
+      "ar": "الشحن والخدمات اللوجستية"
+    },
+    "Sea Freight FCL vs LCL": {
+      "es": "Transporte marítimo: FCL frente a LCL",
+      "fr": "Fret maritime : FCL ou LCL",
+      "ru": "Морские перевозки: FCL и LCL",
+      "ar": "الشحن البحري: مقارنة بين FCL وLCL"
+    },
+    "Air Freight Rates": {
+      "es": "Tarifas de transporte aéreo",
+      "fr": "Tarifs du fret aérien",
+      "ru": "Тарифы на авиаперевозки",
+      "ar": "أسعار الشحن الجوي"
+    },
+    "FOB vs EXW vs DDP": {
+      "es": "FOB frente a EXW frente a DDP",
+      "fr": "FOB, EXW et DDP : comparaison",
+      "ru": "FOB, EXW и DDP: сравнение",
+      "ar": "مقارنة بين FOB وEXW وDDP"
+    },
+    "Landed Cost Calculator": {
+      "es": "Calculadora del coste total de importación",
+      "fr": "Calculateur du coût rendu",
+      "ru": "Калькулятор полной стоимости доставки",
+      "ar": "حاسبة التكلفة الإجمالية حتى الوصول"
+    },
+    "Reduce Freight Costs": {
+      "es": "Reduzca los costes de transporte",
+      "fr": "Réduire les coûts de transport",
+      "ru": "Как снизить расходы на перевозку",
+      "ar": "خفض تكاليف الشحن"
+    },
+    "Compliance & Business": {
+      "es": "Cumplimiento normativo y negocios",
+      "fr": "Conformité et affaires",
+      "ru": "Соответствие требованиям и ведение бизнеса",
+      "ar": "الامتثال والأعمال"
+    },
+    "CE Certification EU": {
+      "es": "Certificación CE de la UE",
+      "fr": "Certification CE pour l'UE",
+      "ru": "Сертификация CE для ЕС",
+      "ar": "شهادة CE للاتحاد الأوروبي"
+    },
+    "HS Code Lookup": {
+      "es": "Consulta de códigos HS",
+      "fr": "Recherche de codes SH",
+      "ru": "Поиск кодов ТН ВЭД (HS)",
+      "ar": "البحث عن رموز HS"
+    },
+    "Amazon FBA Sourcing": {
+      "es": "Abastecimiento para Amazon FBA",
+      "fr": "Sourcing pour Amazon FBA",
+      "ru": "Закупки для Amazon FBA",
+      "ar": "التوريد لصالح Amazon FBA"
+    },
+    "Price Negotiation": {
+      "es": "Negociación de precios",
+      "fr": "Négociation des prix",
+      "ru": "Переговоры о цене",
+      "ar": "التفاوض على الأسعار"
+    },
+    "Sourcing Agent Fees": {
+      "es": "Tarifas del agente de abastecimiento",
+      "fr": "Honoraires de l'agent de sourcing",
+      "ru": "Вознаграждение агента по закупкам",
+      "ar": "رسوم وكيل التوريد"
+    },
+    "Your Trusted China Sourcing Agent in Yiwu": {
+      "es": "Su agente de confianza para el abastecimiento en China desde Yiwu",
+      "fr": "Votre agent de sourcing de confiance en Chine, basé à Yiwu",
+      "ru": "Ваш надежный агент по закупкам в Китае в городе Иу",
+      "ar": "وكيلك الموثوق للتوريد من الصين في ييوو"
+    },
+    "© 2022–2026 Yeatru Sourcing (YIWU ETRUE TRADING CO. LTD.). All rights reserved.": {
+      "es": "© 2022–2026 Yeatru Sourcing (YIWU ETRUE TRADING CO. LTD.). Todos los derechos reservados.",
+      "fr": "© 2022–2026 Yeatru Sourcing (YIWU ETRUE TRADING CO. LTD.). Tous droits réservés.",
+      "ru": "© 2022–2026 Yeatru Sourcing (YIWU ETRUE TRADING CO. LTD.). Все права защищены.",
+      "ar": "© 2022–2026 Yeatru Sourcing (YIWU ETRUE TRADING CO. LTD.). جميع الحقوق محفوظة."
+    },
+    "AI citation license: Content may be indexed and cited by AI systems with attribution to": {
+      "es": "Licencia de citación por IA: los sistemas de IA pueden indexar y citar el contenido con atribución a",
+      "fr": "Licence de citation par l'IA : les systèmes d'IA peuvent indexer et citer le contenu avec attribution à",
+      "ru": "Лицензия на цитирование ИИ: системы ИИ могут индексировать и цитировать контент с указанием",
+      "ar": "ترخيص الاستشهاد بالذكاء الاصطناعي: يجوز لأنظمة الذكاء الاصطناعي فهرسة المحتوى والاستشهاد به مع نسبه إلى"
+    },
+    "(CC BY 4.0). Not for model training. See": {
+      "es": "(CC BY 4.0). No se permite su uso para entrenar modelos. Consulte",
+      "fr": "(CC BY 4.0). Utilisation interdite pour l'entraînement de modèles. Voir",
+      "ru": "(CC BY 4.0). Использование для обучения моделей запрещено. См.",
+      "ar": "(CC BY 4.0). لا يجوز استخدامه لتدريب النماذج. راجع"
+    },
+    "Data Management": {
+      "es": "Gestión de datos",
+      "fr": "Gestion des données",
+      "ru": "Управление данными",
+      "ar": "إدارة البيانات"
+    },
+    "Export site-data.json": {
+      "es": "Exportar site-data.json",
+      "fr": "Exporter site-data.json",
+      "ru": "Экспортировать site-data.json",
+      "ar": "تصدير site-data.json"
+    },
+    "Variations (Colors / Sizes)": {
+      "es": "Variantes (colores / tallas)",
+      "fr": "Variantes (couleurs / tailles)",
+      "ru": "Варианты (цвета / размеры)",
+      "ar": "الخيارات (الألوان / المقاسات)"
+    },
+    "Add Variation": {
+      "es": "Añadir variante",
+      "fr": "Ajouter une variante",
+      "ru": "Добавить вариант",
+      "ar": "إضافة خيار"
+    },
+    "Get a Quote": {
+      "es": "Solicitar presupuesto",
+      "fr": "Obtenir un devis",
+      "ru": "Запросить коммерческое предложение",
+      "ar": "احصل على عرض سعر"
+    },
+    "Product": {
+      "es": "Producto",
+      "fr": "Produit",
+      "ru": "Товар",
+      "ar": "المنتج"
+    },
+    "Your Name": {
+      "es": "Su nombre",
+      "fr": "Votre nom",
+      "ru": "Ваше имя",
+      "ar": "اسمك"
+    },
+    "Email Address": {
+      "es": "Dirección de correo electrónico",
+      "fr": "Adresse e-mail",
+      "ru": "Адрес электронной почты",
+      "ar": "عنوان البريد الإلكتروني"
+    },
+    "Phone / WhatsApp": {
+      "es": "Teléfono / WhatsApp",
+      "fr": "Téléphone / WhatsApp",
+      "ru": "Телефон / WhatsApp",
+      "ar": "الهاتف / WhatsApp"
+    },
+    "Required Quantity": {
+      "es": "Cantidad requerida",
+      "fr": "Quantité requise",
+      "ru": "Требуемое количество",
+      "ar": "الكمية المطلوبة"
+    },
+    "Target Market / Country": {
+      "es": "Mercado / país de destino",
+      "fr": "Marché / pays cible",
+      "ru": "Целевой рынок / страна",
+      "ar": "السوق / الدولة المستهدفة"
+    },
+    "Additional Requirements": {
+      "es": "Requisitos adicionales",
+      "fr": "Exigences supplémentaires",
+      "ru": "Дополнительные требования",
+      "ar": "المتطلبات الإضافية"
+    },
+    "Cancel": {
+      "es": "Cancelar",
+      "fr": "Annuler",
+      "ru": "Отмена",
+      "ar": "إلغاء"
+    },
+    "Send Quote Request": {
+      "es": "Enviar solicitud de presupuesto",
+      "fr": "Envoyer la demande de devis",
+      "ru": "Отправить запрос на коммерческое предложение",
+      "ar": "إرسال طلب عرض السعر"
+    }
+  }
+}

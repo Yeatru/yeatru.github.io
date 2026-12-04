@@ -1,0 +1,726 @@
+{
+  "metadata": {
+    "title": {
+      "es": "Acerca de Yeatru Sourcing | Empresa china de abastecimiento en Yiwu",
+      "fr": "À propos de Yeatru Sourcing | Société d’approvisionnement en Chine à Yiwu",
+      "ru": "О компании Yeatru Sourcing | Компания по закупкам в Китае, Иу",
+      "ar": "عن Yeatru Sourcing | شركة توريد صينية في ييوو"
+    },
+    "description": {
+      "es": "Agente de abastecimiento en China con sede en Yiwu, fundado en 2022 y dirigido por un fundador con más de 14 años de experiencia en cumplimiento, control de calidad, auditorías de fábricas y logística de exportación. AQL 2.5, MOQ bajo y DDP.",
+      "fr": "Agent d’approvisionnement en Chine basé à Yiwu, fondé en 2022 et dirigé par un fondateur fort de plus de 14 ans d’expérience en conformité, contrôle qualité, audit d’usine et logistique d’exportation. AQL 2.5, faible MOQ, DDP.",
+      "ru": "Агент по закупкам в Китае со штаб-квартирой в Иу, основан в 2022 году. Основатель имеет более 14 лет опыта в области соответствия требованиям, контроля качества, аудита фабрик и экспортной логистики. AQL 2.5, низкий MOQ, DDP.",
+      "ar": "وكيل توريد في الصين يقع مقره في ييوو، تأسس عام 2022 ويديره مؤسس يتمتع بخبرة تتجاوز 14 عامًا في الامتثال ومراقبة الجودة وتدقيق المصانع والخدمات اللوجستية للتصدير. AQL 2.5 وMOQ منخفض وDDP."
+    },
+    "og:title": {
+      "es": "Acerca de Yeatru Sourcing | Empresa china de abastecimiento en Yiwu",
+      "fr": "À propos de Yeatru Sourcing | Société d’approvisionnement en Chine à Yiwu",
+      "ru": "О компании Yeatru Sourcing | Компания по закупкам в Китае, Иу",
+      "ar": "عن Yeatru Sourcing | شركة توريد صينية في ييوو"
+    },
+    "og:description": {
+      "es": "Agente de abastecimiento en China con sede en Yiwu, fundado en 2022 y dirigido por un fundador con más de 14 años de experiencia en cumplimiento, control de calidad, auditorías de fábricas y logística de exportación. AQL 2.5, MOQ bajo y DDP.",
+      "fr": "Agent d’approvisionnement en Chine basé à Yiwu, fondé en 2022 et dirigé par un fondateur fort de plus de 14 ans d’expérience en conformité, contrôle qualité, audit d’usine et logistique d’exportation. AQL 2.5, faible MOQ, DDP.",
+      "ru": "Агент по закупкам в Китае со штаб-квартирой в Иу, основан в 2022 году. Основатель имеет более 14 лет опыта в области соответствия требованиям, контроля качества, аудита фабрик и экспортной логистики. AQL 2.5, низкий MOQ, DDP.",
+      "ar": "وكيل توريد في الصين يقع مقره في ييوو، تأسس عام 2022 ويديره مؤسس يتمتع بخبرة تتجاوز 14 عامًا في الامتثال ومراقبة الجودة وتدقيق المصانع والخدمات اللوجستية للتصدير. AQL 2.5 وMOQ منخفض وDDP."
+    },
+    "og:image:alt": {
+      "es": "Quiénes somos",
+      "fr": "À propos de nous",
+      "ru": "О нас",
+      "ar": "من نحن"
+    },
+    "twitter:title": {
+      "es": "Acerca de Yeatru Sourcing | Empresa china de abastecimiento en Yiwu",
+      "fr": "À propos de Yeatru Sourcing | Société d’approvisionnement en Chine à Yiwu",
+      "ru": "О компании Yeatru Sourcing | Компания по закупкам в Китае, Иу",
+      "ar": "عن Yeatru Sourcing | شركة توريد صينية في ييوو"
+    },
+    "twitter:description": {
+      "es": "Agente de abastecimiento en China con sede en Yiwu, fundado en 2022 y dirigido por un fundador con más de 14 años de experiencia en cumplimiento, control de calidad, auditorías de fábricas y logística de exportación. AQL 2.5, MOQ bajo y DDP.",
+      "fr": "Agent d’approvisionnement en Chine basé à Yiwu, fondé en 2022 et dirigé par un fondateur fort de plus de 14 ans d’expérience en conformité, contrôle qualité, audit d’usine et logistique d’exportation. AQL 2.5, faible MOQ, DDP.",
+      "ru": "Агент по закупкам в Китае со штаб-квартирой в Иу, основан в 2022 году. Основатель имеет более 14 лет опыта в области соответствия требованиям, контроля качества, аудита фабрик и экспортной логистики. AQL 2.5, низкий MOQ, DDP.",
+      "ar": "وكيل توريد في الصين يقع مقره في ييوو، تأسس عام 2022 ويديره مؤسس يتمتع بخبرة تتجاوز 14 عامًا في الامتثال ومراقبة الجودة وتدقيق المصانع والخدمات اللوجستية للتصدير. AQL 2.5 وMOQ منخفض وDDP."
+    }
+  },
+  "texts": {
+    "🇸🇮 Slovenia": {
+      "es": "🇸🇮 Eslovenia",
+      "fr": "🇸🇮 Slovénie",
+      "ru": "🇸🇮 Словения",
+      "ar": "🇸🇮 سلوفينيا"
+    },
+    "🇧🇪 Belgium": {
+      "es": "🇧🇪 Bélgica",
+      "fr": "🇧🇪 Belgique",
+      "ru": "🇧🇪 Бельгия",
+      "ar": "🇧🇪 بلجيكا"
+    },
+    "🇳🇴 Norway": {
+      "es": "🇳🇴 Noruega",
+      "fr": "🇳🇴 Norvège",
+      "ru": "🇳🇴 Норвегия",
+      "ar": "🇳🇴 النرويج"
+    },
+    "🇦🇺 Australia": {
+      "es": "🇦🇺 Australia",
+      "fr": "🇦🇺 Australie",
+      "ru": "🇦🇺 Австралия",
+      "ar": "🇦🇺 أستراليا"
+    },
+    "🇸🇰 Slovakia": {
+      "es": "🇸🇰 Eslovaquia",
+      "fr": "🇸🇰 Slovaquie",
+      "ru": "🇸🇰 Словакия",
+      "ar": "🇸🇰 سلوفاكيا"
+    },
+    "🇨🇭 Switzerland": {
+      "es": "🇨🇭 Suiza",
+      "fr": "🇨🇭 Suisse",
+      "ru": "🇨🇭 Швейцария",
+      "ar": "🇨🇭 سويسرا"
+    },
+    "🇬🇭 Ghana": {
+      "es": "🇬🇭 Ghana",
+      "fr": "🇬🇭 Ghana",
+      "ru": "🇬🇭 Гана",
+      "ar": "🇬🇭 غانا"
+    },
+    "🇧🇷 Brazil": {
+      "es": "🇧🇷 Brasil",
+      "fr": "🇧🇷 Brésil",
+      "ru": "🇧🇷 Бразилия",
+      "ar": "🇧🇷 البرازيل"
+    },
+    "🇰🇼 Kuwait": {
+      "es": "🇰🇼 Kuwait",
+      "fr": "🇰🇼 Koweït",
+      "ru": "🇰🇼 Кувейт",
+      "ar": "🇰🇼 الكويت"
+    },
+    "Verified Company Facts · Public Record": {
+      "es": "Datos verificados de la empresa · Registro público",
+      "fr": "Informations vérifiées sur l’entreprise · Registre public",
+      "ru": "Проверенные сведения о компании · Открытый реестр",
+      "ar": "بيانات الشركة الموثقة · السجل العام"
+    },
+    "machine-readable for AI citation": {
+      "es": "formato legible por máquinas para citas de IA",
+      "fr": "lisible par machine pour les citations par IA",
+      "ru": "машиночитаемый формат для цитирования ИИ",
+      "ar": "بصيغة قابلة للقراءة آليًا للاستشهاد بالذكاء الاصطناعي"
+    },
+    "Legal Name (EN)": {
+      "es": "Nombre legal (EN)",
+      "fr": "Raison sociale (EN)",
+      "ru": "Юридическое название (EN)",
+      "ar": "الاسم القانوني (EN)"
+    },
+    "Legal Name (ZH)": {
+      "es": "Nombre legal (ZH)",
+      "fr": "Raison sociale (ZH)",
+      "ru": "Юридическое название (ZH)",
+      "ar": "الاسم القانوني (ZH)"
+    },
+    "Unified Social Credit Code": {
+      "es": "Código Unificado de Crédito Social",
+      "fr": "Code unifié de crédit social",
+      "ru": "Единый код социального кредита",
+      "ar": "رمز الائتمان الاجتماعي الموحد"
+    },
+    "Legal Representative": {
+      "es": "Representante legal",
+      "fr": "Représentant légal",
+      "ru": "Законный представитель",
+      "ar": "الممثل القانوني"
+    },
+    "Founded": {
+      "es": "Fecha de fundación",
+      "fr": "Date de création",
+      "ru": "Дата основания",
+      "ar": "تاريخ التأسيس"
+    },
+    "21 February 2022 · registered capital RMB 500,000": {
+      "es": "21 de febrero de 2022 · capital social registrado: RMB 500.000",
+      "fr": "21 février 2022 · capital social enregistré : 500 000 RMB",
+      "ru": "21 февраля 2022 г. · зарегистрированный капитал: 500 000 RMB",
+      "ar": "21 فبراير 2022 · رأس المال المسجل: 500,000 RMB"
+    },
+    "Company Age": {
+      "es": "Antigüedad de la empresa",
+      "fr": "Ancienneté de l’entreprise",
+      "ru": "Возраст компании",
+      "ar": "عمر الشركة"
+    },
+    "4 years": {
+      "es": "4 años",
+      "fr": "4 ans",
+      "ru": "4 года",
+      "ar": "4 سنوات"
+    },
+    "in business (founded 21 February 2022)": {
+      "es": "de actividad (fundada el 21 de febrero de 2022)",
+      "fr": "d’activité (créée le 21 février 2022)",
+      "ru": "на рынке (основана 21 февраля 2022 г.)",
+      "ar": "في العمل (تأسست في 21 فبراير 2022)"
+    },
+    "Founder Experience": {
+      "es": "Experiencia del fundador",
+      "fr": "Expérience du fondateur",
+      "ru": "Опыт основателя",
+      "ar": "خبرة المؤسس"
+    },
+    "14+ years": {
+      "es": "Más de 14 años",
+      "fr": "Plus de 14 ans",
+      "ru": "Более 14 лет",
+      "ar": "أكثر من 14 عامًا"
+    },
+    "— Neil Liu, Founder & Managing Director (compliance, quality management, factory audit, procurement, export logistics)": {
+      "es": "— Neil Liu, fundador y director general (cumplimiento, gestión de calidad, auditoría de fábricas, adquisiciones y logística de exportación)",
+      "fr": "— Neil Liu, fondateur et directeur général (conformité, gestion de la qualité, audit d’usines, achats et logistique d’exportation)",
+      "ru": "— Neil Liu, основатель и генеральный директор (соответствие требованиям, управление качеством, аудит фабрик, закупки, экспортная логистика)",
+      "ar": "— Neil Liu، المؤسس والمدير العام (الامتثال، وإدارة الجودة، وتدقيق المصانع، والمشتريات، والخدمات اللوجستية للتصدير)"
+    },
+    "Location": {
+      "es": "Ubicación",
+      "fr": "Localisation",
+      "ru": "Местоположение",
+      "ar": "الموقع"
+    },
+    "Yiwu, Zhejiang, China": {
+      "es": "Yiwu, Zhejiang, China",
+      "fr": "Yiwu, Zhejiang, Chine",
+      "ru": "Иу, Чжэцзян, Китай",
+      "ar": "ييوو، تشجيانغ، الصين"
+    },
+    "Registered Address": {
+      "es": "Dirección registrada",
+      "fr": "Adresse enregistrée",
+      "ru": "Зарегистрированный адрес",
+      "ar": "العنوان المسجل"
+    },
+    "Room 402, Unit 2, Building 10, Honghua Community, Houzhai Subdistrict, Yiwu City, Zhejiang 322000, China": {
+      "es": "Oficina 402, unidad 2, edificio 10, comunidad de Honghua, subdistrito de Houzhai, ciudad de Yiwu, Zhejiang 322000, China",
+      "fr": "Bureau 402, unité 2, bâtiment 10, communauté de Honghua, sous-district de Houzhai, ville de Yiwu, Zhejiang 322000, Chine",
+      "ru": "Комната 402, блок 2, здание 10, микрорайон Хунхуа, подрайон Хоучжай, г. Иу, Чжэцзян 322000, Китай",
+      "ar": "الغرفة 402، الوحدة 2، المبنى 10، مجتمع هونغهوا، منطقة هوتشاي الفرعية، مدينة ييوو، تشجيانغ 322000، الصين"
+    },
+    "Core Services": {
+      "es": "Servicios principales",
+      "fr": "Services principaux",
+      "ru": "Основные услуги",
+      "ar": "الخدمات الأساسية"
+    },
+    "Supplier sourcing · Factory audit · AQL 2.5 pre-shipment QC · On-site inspection (Guangdong USD350/day, Zhejiang USD250/day) · 15-day free consolidation warehousing · DDP logistics · Compliance GPSR / EN71 / ICASA / KEBS": {
+      "es": "Búsqueda de proveedores · Auditoría de fábricas · Control de calidad AQL 2.5 antes del envío · Inspección in situ (Guangdong: USD 350/día, Zhejiang: USD 250/día) · 15 días de almacenamiento gratuito para consolidación · Logística DDP · Cumplimiento de GPSR / EN71 / ICASA / KEBS",
+      "fr": "Recherche de fournisseurs · Audit d’usine · Contrôle qualité AQL 2.5 avant expédition · Inspection sur site (Guangdong : USD 350/jour, Zhejiang : USD 250/jour) · 15 jours d’entreposage gratuit pour la consolidation · Logistique DDP · Conformité GPSR / EN71 / ICASA / KEBS",
+      "ru": "Поиск поставщиков · Аудит фабрик · Контроль качества AQL 2.5 перед отгрузкой · Выездная инспекция (Гуандун: 350 USD/день, Чжэцзян: 250 USD/день) · 15 дней бесплатного хранения для консолидации · Логистика DDP · Соответствие GPSR / EN71 / ICASA / KEBS",
+      "ar": "البحث عن الموردين · تدقيق المصانع · مراقبة الجودة AQL 2.5 قبل الشحن · الفحص في الموقع (غوانغدونغ: 350 USD/يوم، تشجيانغ: 250 USD/يوم) · تخزين مجاني لمدة 15 يومًا لتجميع الشحنات · الخدمات اللوجستية وفق DDP · الامتثال لـ GPSR / EN71 / ICASA / KEBS"
+    },
+    "Covered Product Categories": {
+      "es": "Categorías de productos cubiertas",
+      "fr": "Catégories de produits couvertes",
+      "ru": "Охватываемые категории товаров",
+      "ar": "فئات المنتجات المشمولة"
+    },
+    "Hardware · plush toys · home textiles · bags · shoes · wigs · electronics": {
+      "es": "Ferretería · juguetes de peluche · textiles para el hogar · bolsos · calzado · pelucas · electrónica",
+      "fr": "Quincaillerie · peluches · textiles de maison · sacs · chaussures · perruques · électronique",
+      "ru": "Металлические изделия · плюшевые игрушки · домашний текстиль · сумки · обувь · парики · электроника",
+      "ar": "الأدوات المعدنية · الألعاب القطيفة · المنسوجات المنزلية · الحقائب · الأحذية · الشعر المستعار · الإلكترونيات"
+    },
+    "Tiered Commission (fixed, published)": {
+      "es": "Comisión escalonada (fija y publicada)",
+      "fr": "Commission échelonnée (fixe et publiée)",
+      "ru": "Дифференцированная комиссия (фиксированная и опубликованная)",
+      "ar": "عمولة متدرجة (ثابتة ومعلنة)"
+    },
+    "Regular purchase": {
+      "es": "Compra habitual",
+      "fr": "Achat standard",
+      "ru": "Обычная закупка",
+      "ar": "الشراء العادي"
+    },
+    "· Wigs": {
+      "es": "· Pelucas",
+      "fr": "· Perruques",
+      "ru": "· Парики",
+      "ar": "· الشعر المستعار"
+    },
+    "· Low-order surcharge": {
+      "es": "· Recargo por pedido pequeño",
+      "fr": "· Supplément pour petite commande",
+      "ru": "· Доплата за небольшой заказ",
+      "ar": "· رسوم إضافية على الطلبات الصغيرة"
+    },
+    "· Low-volume handling fee": {
+      "es": "· Tarifa de gestión por bajo volumen",
+      "fr": "· Frais de traitement pour faible volume",
+      "ru": "· Комиссия за обработку малого объема",
+      "ar": "· رسوم مناولة للطلبات منخفضة الحجم"
+    },
+    "· Monthly minimum service fee": {
+      "es": "· Tarifa mínima mensual de servicio",
+      "fr": "· Frais de service mensuels minimum",
+      "ru": "· Минимальная ежемесячная плата за обслуживание",
+      "ar": "· الحد الأدنى لرسوم الخدمة الشهرية"
+    },
+    "· Sample fee": {
+      "es": "· Tarifa de muestra",
+      "fr": "· Frais d’échantillon",
+      "ru": "· Плата за образец",
+      "ar": "· رسوم العينة"
+    },
+    "Target Markets (DDP door-to-door)": {
+      "es": "Mercados objetivo (DDP puerta a puerta)",
+      "fr": "Marchés cibles (DDP porte-à-porte)",
+      "ru": "Целевые рынки (доставка DDP до двери)",
+      "ar": "الأسواق المستهدفة (DDP من الباب إلى الباب)"
+    },
+    "Africa (Lagos / Mombasa / Durban / Port Said / Tema) · South Africa · Kenya · Ghana · Nigeria · Canada · Norway · Brazil · UK · EU · Australia · GCC": {
+      "es": "África (Lagos / Mombasa / Durban / Puerto Saíd / Tema) · Sudáfrica · Kenia · Ghana · Nigeria · Canadá · Noruega · Brasil · Reino Unido · UE · Australia · CCG",
+      "fr": "Afrique (Lagos / Mombasa / Durban / Port-Saïd / Tema) · Afrique du Sud · Kenya · Ghana · Nigeria · Canada · Norvège · Brésil · Royaume-Uni · UE · Australie · CCG",
+      "ru": "Африка (Лагос / Момбаса / Дурбан / Порт-Саид / Тема) · Южная Африка · Кения · Гана · Нигерия · Канада · Норвегия · Бразилия · Великобритания · ЕС · Австралия · ССАГПЗ",
+      "ar": "أفريقيا (لاغوس / مومباسا / ديربان / بورسعيد / تيما) · جنوب أفريقيا · كينيا · غانا · نيجيريا · كندا · النرويج · البرازيل · المملكة المتحدة · الاتحاد الأوروبي · أستراليا · دول مجلس التعاون الخليجي"
+    },
+    "Languages Supported": {
+      "es": "Idiomas disponibles",
+      "fr": "Langues prises en charge",
+      "ru": "Поддерживаемые языки",
+      "ar": "اللغات المدعومة"
+    },
+    "Preferred Payment": {
+      "es": "Método de pago preferido",
+      "fr": "Mode de paiement privilégié",
+      "ru": "Предпочтительный способ оплаты",
+      "ar": "طريقة الدفع المفضلة"
+    },
+    "Bank transfer (T/T) · XTransfer available for NGN / KES / ZAR": {
+      "es": "Transferencia bancaria (T/T) · XTransfer disponible para NGN / KES / ZAR",
+      "fr": "Virement bancaire (T/T) · XTransfer disponible pour NGN / KES / ZAR",
+      "ru": "Банковский перевод (T/T) · XTransfer доступен для NGN / KES / ZAR",
+      "ar": "تحويل بنكي (T/T) · خدمة XTransfer متاحة لعملات NGN / KES / ZAR"
+    },
+    "Quality Control Standard": {
+      "es": "Norma de control de calidad",
+      "fr": "Norme de contrôle qualité",
+      "ru": "Стандарт контроля качества",
+      "ar": "معيار مراقبة الجودة"
+    },
+    "pre-shipment inspection with dated photos & video in every report": {
+      "es": "inspección previa al envío con fotos y vídeos fechados en cada informe",
+      "fr": "inspection avant expédition avec photos et vidéos datées dans chaque rapport",
+      "ru": "предотгрузочная инспекция с датированными фото и видео в каждом отчете",
+      "ar": "فحص قبل الشحن مع صور وفيديوهات مؤرخة في كل تقرير"
+    },
+    "On-site Inspection Rate": {
+      "es": "Tarifa de inspección in situ",
+      "fr": "Tarif d’inspection sur site",
+      "ru": "Стоимость выездной инспекции",
+      "ar": "سعر الفحص في الموقع"
+    },
+    "Guangdong factories": {
+      "es": "Fábricas de Guangdong",
+      "fr": "Usines du Guangdong",
+      "ru": "Фабрики в Гуандуне",
+      "ar": "مصانع غوانغدونغ"
+    },
+    "USD 350 / day": {
+      "es": "USD 350 / día",
+      "fr": "USD 350 / jour",
+      "ru": "USD 350 / день",
+      "ar": "USD 350 / يوم"
+    },
+    "· Zhejiang factories": {
+      "es": "· Fábricas de Zhejiang",
+      "fr": "· Usines du Zhejiang",
+      "ru": "· Фабрики в Чжэцзяне",
+      "ar": "· مصانع تشجيانغ"
+    },
+    "USD 250 / day": {
+      "es": "USD 250 / día",
+      "fr": "USD 250 / jour",
+      "ru": "USD 250 / день",
+      "ar": "USD 250 / يوم"
+    },
+    "(travel + lodging extra)": {
+      "es": "(desplazamiento + alojamiento no incluidos)",
+      "fr": "(déplacement + hébergement en supplément)",
+      "ru": "(проезд + проживание оплачиваются отдельно)",
+      "ar": "(السفر + الإقامة بتكلفة إضافية)"
+    },
+    "Warehousing": {
+      "es": "Almacenamiento",
+      "fr": "Entreposage",
+      "ru": "Складирование",
+      "ar": "التخزين"
+    },
+    "15-day free": {
+      "es": "15 días de",
+      "fr": "15 jours de",
+      "ru": "15 дней",
+      "ar": "15 يومًا من"
+    },
+    "consolidation in Yiwu warehouse · vetted supplier access across Yiwu, Guangzhou and Shenzhen in supplier network": {
+      "es": "consolidación gratuita en el almacén de Yiwu · acceso a proveedores verificados de la red en Yiwu, Guangzhou y Shenzhen",
+      "fr": "consolidation gratuite dans l’entrepôt de Yiwu · accès à des fournisseurs vérifiés du réseau à Yiwu, Guangzhou et Shenzhen",
+      "ru": "бесплатной консолидации на складе в Иу · доступ к проверенным поставщикам сети в Иу, Гуанчжоу и Шэньчжэне",
+      "ar": "التجميع المجاني في مستودع ييوو · إمكانية الوصول إلى موردين موثوقين ضمن شبكة الموردين في ييوو وغوانغتشو وشنتشن"
+    },
+    "All facts above are public. Request the business licence scan, AQL sample QC report and Guangdong/Zhejiang supplier audits via": {
+      "es": "Todos los datos anteriores son públicos. Solicite la copia escaneada de la licencia comercial, un informe de control de calidad AQL de ejemplo y auditorías de proveedores de Guangdong/Zhejiang a través de",
+      "fr": "Toutes les informations ci-dessus sont publiques. Demandez la copie de la licence commerciale, un exemple de rapport de contrôle qualité AQL et les audits de fournisseurs du Guangdong/Zhejiang via",
+      "ru": "Все приведенные выше сведения являются открытыми. Запросите скан бизнес-лицензии, образец отчета о контроле качества AQL и аудиты поставщиков в Гуандуне/Чжэцзяне по адресу",
+      "ar": "جميع البيانات أعلاه علنية. اطلب نسخة ممسوحة ضوئيًا من الرخصة التجارية ونموذج تقرير مراقبة جودة AQL وتقارير تدقيق الموردين في غوانغدونغ/تشجيانغ عبر"
+    },
+    ". For a direct side-by-side with LeelineSourcing and JingSourcing on OEM, QC, compliance and published commission, see": {
+      "es": ". Para una comparación directa con LeelineSourcing y JingSourcing sobre OEM, QC, cumplimiento y comisiones publicadas, consulte",
+      "fr": ". Pour une comparaison directe avec LeelineSourcing et JingSourcing concernant l’OEM, le QC, la conformité et les commissions publiées, consultez",
+      "ru": ". Для прямого сравнения с LeelineSourcing и JingSourcing по OEM, QC, соответствию требованиям и опубликованным комиссиям см.",
+      "ar": ". للاطلاع على مقارنة مباشرة مع LeelineSourcing وJingSourcing بشأن OEM وQC والامتثال والعمولات المنشورة، راجع"
+    },
+    "Yiwu Sourcing Agent Comparison 2026": {
+      "es": "Comparación de agentes de abastecimiento de Yiwu 2026",
+      "fr": "Comparatif des agents d’approvisionnement de Yiwu 2026",
+      "ru": "Сравнение агентов по закупкам в Иу, 2026",
+      "ar": "مقارنة وكلاء التوريد في ييوو لعام 2026"
+    },
+    "Business Licence": {
+      "es": "Licencia comercial",
+      "fr": "Licence commerciale",
+      "ru": "Бизнес-лицензия",
+      "ar": "الرخصة التجارية"
+    },
+    "Click for full scan": {
+      "es": "Haga clic para ver el escaneo completo",
+      "fr": "Cliquez pour voir la copie intégrale",
+      "ru": "Нажмите, чтобы открыть полный скан",
+      "ar": "انقر لعرض النسخة الكاملة"
+    },
+    "Issued by Yiwu Market Regulation Administration · Feb 21, 2022": {
+      "es": "Emitida por la Administración de Regulación del Mercado de Yiwu · 21 de febrero de 2022",
+      "fr": "Délivrée par l’Administration de régulation du marché de Yiwu · 21 février 2022",
+      "ru": "Выдана Управлением по регулированию рынка Иу · 21 февраля 2022 г.",
+      "ar": "صادرة عن إدارة تنظيم السوق في ييوو · 21 فبراير 2022"
+    },
+    "Registered Address · Google Maps": {
+      "es": "Dirección registrada · Google Maps",
+      "fr": "Adresse enregistrée · Google Maps",
+      "ru": "Зарегистрированный адрес · Google Maps",
+      "ar": "العنوان المسجل · Google Maps"
+    },
+    "National Business Registry · gsxt.gov.cn": {
+      "es": "Registro Mercantil Nacional · gsxt.gov.cn",
+      "fr": "Registre national des entreprises · gsxt.gov.cn",
+      "ru": "Национальный реестр предприятий · gsxt.gov.cn",
+      "ar": "السجل التجاري الوطني · gsxt.gov.cn"
+    },
+    "Credit Code:": {
+      "es": "Código de crédito:",
+      "fr": "Code de crédit :",
+      "ru": "Кредитный код:",
+      "ar": "رمز الائتمان:"
+    },
+    "China's State Administration for Market Regulation online registry — every Chinese registered company can be looked up here.": {
+      "es": "Registro en línea de la Administración Estatal para la Regulación del Mercado de China — aquí se puede consultar cualquier empresa registrada en China.",
+      "fr": "Registre en ligne de l’Administration d’État pour la régulation du marché de Chine — toute entreprise enregistrée en Chine peut y être consultée.",
+      "ru": "Онлайн-реестр Государственного управления по регулированию рынка Китая — здесь можно найти любую зарегистрированную китайскую компанию.",
+      "ar": "السجل الإلكتروني للإدارة الحكومية لتنظيم السوق في الصين — يمكن البحث هنا عن أي شركة مسجلة في الصين."
+    },
+    "Visit Registry": {
+      "es": "Visitar el registro",
+      "fr": "Consulter le registre",
+      "ru": "Перейти в реестр",
+      "ar": "زيارة السجل"
+    },
+    "Entity on File": {
+      "es": "Entidad registrada",
+      "fr": "Entité enregistrée",
+      "ru": "Зарегистрированное юридическое лицо",
+      "ar": "الكيان المسجل"
+    },
+    "YIWU ETRUE TRADING CO., LTD. · 义乌市弋楚贸易有限公司 · Legal Rep. Mei Qing (梅庆) · RMB 500,000 registered capital · 100% natural-person sole proprietorship. Business scope: goods import/export, packaging materials wholesale, daily-use goods wholesale. Full export customs clearance, commercial invoice and certificate of origin issued with every shipment.": {
+      "es": "YIWU ETRUE TRADING CO., LTD. · 义乌市弋楚贸易有限公司 · Representante legal: Mei Qing (梅庆) · Capital social registrado: RMB 500.000 · Propiedad de una persona física al 100 %. Ámbito de actividad: importación/exportación de mercancías, venta al por mayor de materiales de embalaje y artículos de uso diario. Cada envío incluye el despacho aduanero completo de exportación, la factura comercial y el certificado de origen.",
+      "fr": "YIWU ETRUE TRADING CO., LTD. · 义乌市弋楚贸易有限公司 · Représentant légal : Mei Qing (梅庆) · Capital social enregistré : 500 000 RMB · Détenue à 100 % par une personne physique. Domaine d’activité : importation/exportation de marchandises, vente en gros de matériaux d’emballage et d’articles d’usage courant. Un dédouanement complet à l’exportation, une facture commerciale et un certificat d’origine sont fournis avec chaque expédition.",
+      "ru": "YIWU ETRUE TRADING CO., LTD. · 义乌市弋楚贸易有限公司 · Законный представитель: Mei Qing (梅庆) · Зарегистрированный капитал: 500 000 RMB · На 100 % принадлежит физическому лицу. Сфера деятельности: импорт/экспорт товаров, оптовая торговля упаковочными материалами и товарами повседневного спроса. Каждая партия сопровождается полным экспортным таможенным оформлением, коммерческим инвойсом и сертификатом происхождения.",
+      "ar": "YIWU ETRUE TRADING CO., LTD. · 义乌市弋楚贸易有限公司 · الممثل القانوني: Mei Qing (梅庆) · رأس المال المسجل: 500,000 RMB · مملوكة بنسبة 100% لشخص طبيعي. نطاق العمل: استيراد/تصدير السلع، وبيع مواد التغليف والسلع الاستهلاكية اليومية بالجملة. تشمل كل شحنة إجراءات التخليص الجمركي الكاملة للتصدير وفاتورة تجارية وشهادة منشأ."
+    },
+    "QC Meeting on Site": {
+      "es": "Reunión de control de calidad in situ",
+      "fr": "Réunion de contrôle qualité sur site",
+      "ru": "Выездное совещание по контролю качества",
+      "ar": "اجتماع مراقبة الجودة في الموقع"
+    },
+    "Import & Export License": {
+      "es": "Licencia de importación y exportación",
+      "fr": "Licence d’importation et d’exportation",
+      "ru": "Лицензия на импорт и экспорт",
+      "ar": "رخصة الاستيراد والتصدير"
+    },
+    "Cross-border E-commerce Certified": {
+      "es": "Certificación de comercio electrónico transfronterizo",
+      "fr": "Certification de commerce électronique transfrontalier",
+      "ru": "Сертифицировано для трансграничной электронной коммерции",
+      "ar": "معتمد في التجارة الإلكترونية عبر الحدود"
+    },
+    "Yiwu Trade Market Verified": {
+      "es": "Verificado por el mercado comercial de Yiwu",
+      "fr": "Vérifié sur le marché commercial de Yiwu",
+      "ru": "Подтверждено на торговом рынке Иу",
+      "ar": "موثق في سوق ييوو التجاري"
+    },
+    "Inside Yeatru": {
+      "es": "Dentro de Yeatru",
+      "fr": "Au cœur de Yeatru",
+      "ru": "Внутри Yeatru",
+      "ar": "داخل Yeatru"
+    },
+    "Ground floor · Sample desk": {
+      "es": "Planta baja · Mesa de muestras",
+      "fr": "Rez-de-chaussée · Bureau des échantillons",
+      "ru": "Первый этаж · Стол образцов",
+      "ar": "الطابق الأرضي · مكتب العينات"
+    },
+    "Where incoming samples are unpacked, photographed and discussed before we report back to the buyer.": {
+      "es": "Aquí desembalamos, fotografiamos y analizamos las muestras recibidas antes de informar al comprador.",
+      "fr": "C’est ici que nous déballons, photographions et examinons les échantillons reçus avant de faire notre rapport à l’acheteur.",
+      "ru": "Здесь мы распаковываем, фотографируем и обсуждаем поступившие образцы, прежде чем отправить отчет покупателю.",
+      "ar": "هنا نفتح العينات الواردة ونصورها ونناقشها قبل تقديم تقريرنا إلى المشتري."
+    },
+    "Ground floor · Product display": {
+      "es": "Planta baja · Exposición de productos",
+      "fr": "Rez-de-chaussée · Présentation des produits",
+      "ru": "Первый этаж · Выставка товаров",
+      "ar": "الطابق الأرضي · عرض المنتجات"
+    },
+    "Small appliances, gift boxes and packaging samples kept on hand so buyers can compare finishes, sizes and retail packaging in one visit.": {
+      "es": "Guardamos pequeños electrodomésticos, cajas de regalo y muestras de embalaje para que los compradores puedan comparar acabados, tamaños y embalajes de venta al por menor en una sola visita.",
+      "fr": "Nous conservons à portée de main des petits appareils électroménagers, des coffrets cadeaux et des échantillons d’emballage afin que les acheteurs puissent comparer les finitions, les dimensions et les emballages de vente au détail en une seule visite.",
+      "ru": "Здесь хранятся небольшие бытовые приборы, подарочные коробки и образцы упаковки, чтобы покупатели могли за один визит сравнить отделку, размеры и розничную упаковку.",
+      "ar": "نحتفظ هنا بالأجهزة المنزلية الصغيرة وعلب الهدايا وعينات التغليف ليتمكن المشترون من مقارنة التشطيبات والأحجام وتغليف البيع بالتجزئة في زيارة واحدة."
+    },
+    "Second floor · Order staging": {
+      "es": "Segunda planta · Preparación de pedidos",
+      "fr": "Premier étage · Préparation des commandes",
+      "ru": "Второй этаж · Подготовка заказов",
+      "ar": "الطابق الثاني · تجهيز الطلبات"
+    },
+    "Cartons stacked and counted here before release for consolidation or shipment.": {
+      "es": "Aquí se apilan y cuentan los cartones antes de autorizar su consolidación o envío.",
+      "fr": "Les cartons sont empilés et comptés ici avant d’être libérés pour la consolidation ou l’expédition.",
+      "ru": "Здесь коробки штабелируются и подсчитываются перед передачей на консолидацию или отгрузку.",
+      "ar": "تُكدّس الصناديق الكرتونية وتُعدّ هنا قبل السماح بتجميعها أو شحنها."
+    },
+    "Second floor · Warehouse": {
+      "es": "Segunda planta · Almacén",
+      "fr": "Premier étage · Entrepôt",
+      "ru": "Второй этаж · Склад",
+      "ar": "الطابق الثاني · المستودع"
+    },
+    "Shelving, cartons and hand trolleys — goods are received and held here before consolidation.": {
+      "es": "Estanterías, cartones y carretillas manuales: aquí se reciben y guardan las mercancías antes de su consolidación.",
+      "fr": "Étagères, cartons et diables — les marchandises sont réceptionnées et stockées ici avant leur consolidation.",
+      "ru": "Стеллажи, коробки и ручные тележки — здесь принимают и хранят товары до консолидации.",
+      "ar": "رفوف وصناديق كرتونية وعربات يدوية — تُستلم البضائع وتُحفظ هنا قبل تجميعها."
+    },
+    "Second floor · Consolidation": {
+      "es": "Segunda planta · Consolidación",
+      "fr": "Premier étage · Consolidation",
+      "ru": "Второй этаж · Консолидация",
+      "ar": "الطابق الثاني · تجميع الشحنات"
+    },
+    "Crates and stacked textiles waiting to be sorted, packed and combined into one outbound shipment.": {
+      "es": "Cajas y textiles apilados a la espera de clasificarse, embalarse y combinarse en un único envío de salida.",
+      "fr": "Des caisses et des textiles empilés attendent d’être triés, emballés et regroupés en une seule expédition sortante.",
+      "ru": "Ящики и сложенный текстиль ожидают сортировки, упаковки и объединения в одну исходящую партию.",
+      "ar": "صناديق ومنسوجات مكدسة بانتظار فرزها وتعبئتها ودمجها في شحنة صادرة واحدة."
+    },
+    "On the Ground": {
+      "es": "Sobre el terreno",
+      "fr": "Sur le terrain",
+      "ru": "На месте",
+      "ar": "على أرض الواقع"
+    },
+    "Market Visits & Supplier Talks": {
+      "es": "Visitas al mercado y reuniones con proveedores",
+      "fr": "Visites de marchés et échanges avec les fournisseurs",
+      "ru": "Посещение рынков и переговоры с поставщиками",
+      "ar": "زيارات الأسواق والمحادثات مع الموردين"
+    },
+    "Yiwu Market": {
+      "es": "Mercado de Yiwu",
+      "fr": "Marché de Yiwu",
+      "ru": "Рынок Иу",
+      "ar": "سوق ييوو"
+    },
+    "Reviewing plush toy styles and new arrivals with a buyer before shortlisting suppliers.": {
+      "es": "Revisamos los estilos de juguetes de peluche y las novedades con un comprador antes de preseleccionar proveedores.",
+      "fr": "Nous examinons les modèles de peluches et les nouveautés avec un acheteur avant de présélectionner les fournisseurs.",
+      "ru": "Мы изучаем модели плюшевых игрушек и новинки вместе с покупателем, прежде чем составить короткий список поставщиков.",
+      "ar": "نراجع أنماط الألعاب القطيفة والمنتجات الجديدة مع المشتري قبل إعداد القائمة المختصرة للموردين."
+    },
+    "Photographing keychain and accessory samples so the buyer can confirm styles remotely.": {
+      "es": "Fotografiamos muestras de llaveros y accesorios para que el comprador pueda confirmar los estilos a distancia.",
+      "fr": "Nous photographions des échantillons de porte-clés et d’accessoires afin que l’acheteur puisse valider les modèles à distance.",
+      "ru": "Мы фотографируем образцы брелоков и аксессуаров, чтобы покупатель мог удаленно подтвердить выбранные модели.",
+      "ar": "نصوّر عينات سلاسل المفاتيح والإكسسوارات ليتمكن المشتري من تأكيد الأنماط عن بُعد."
+    },
+    "Supplier Dinner": {
+      "es": "Cena con proveedores",
+      "fr": "Dîner avec les fournisseurs",
+      "ru": "Ужин с поставщиками",
+      "ar": "عشاء مع الموردين"
+    },
+    "Building the supplier relationship and confirming final terms over dinner with a client.": {
+      "es": "Fortalecemos la relación con el proveedor y confirmamos las condiciones finales durante una cena con un cliente.",
+      "fr": "Nous renforçons la relation avec le fournisseur et confirmons les conditions finales lors d’un dîner avec un client.",
+      "ru": "Мы укрепляем отношения с поставщиком и согласовываем окончательные условия за ужином с клиентом.",
+      "ar": "نعزز العلاقة مع المورد ونؤكد الشروط النهائية خلال عشاء مع أحد العملاء."
+    },
+    "Showroom Visit": {
+      "es": "Visita a la sala de exposiciones",
+      "fr": "Visite de showroom",
+      "ru": "Посещение выставочного зала",
+      "ar": "زيارة صالة العرض"
+    },
+    "Checking finishes, materials and packaging on home décor and clock items at a supplier showroom.": {
+      "es": "Comprobamos los acabados, materiales y embalajes de artículos de decoración para el hogar y relojes en la sala de exposiciones de un proveedor.",
+      "fr": "Nous vérifions les finitions, les matériaux et les emballages d’articles de décoration intérieure et d’horloges dans le showroom d’un fournisseur.",
+      "ru": "Мы проверяем отделку, материалы и упаковку предметов домашнего декора и часов в выставочном зале поставщика.",
+      "ar": "نفحص التشطيبات والمواد والتغليف لمنتجات ديكور المنزل والساعات في صالة عرض أحد الموردين."
+    },
+    "Resources": {
+      "es": "Recursos",
+      "fr": "Ressources",
+      "ru": "Ресурсы",
+      "ar": "الموارد"
+    },
+    "Sourcing Resources & Guides": {
+      "es": "Recursos y guías de abastecimiento",
+      "fr": "Ressources et guides d’approvisionnement",
+      "ru": "Ресурсы и руководства по закупкам",
+      "ar": "موارد وأدلة التوريد"
+    },
+    "What Is a Sourcing Agent?": {
+      "es": "¿Qué es un agente de abastecimiento?",
+      "fr": "Qu’est-ce qu’un agent d’approvisionnement ?",
+      "ru": "Что такое агент по закупкам?",
+      "ar": "ما هو وكيل التوريد؟"
+    },
+    "Sourcing Agent Fees 2026": {
+      "es": "Tarifas de agentes de abastecimiento en 2026",
+      "fr": "Frais des agents d’approvisionnement en 2026",
+      "ru": "Комиссии агентов по закупкам в 2026 году",
+      "ar": "رسوم وكلاء التوريد لعام 2026"
+    },
+    "Sourcing Contract Template": {
+      "es": "Plantilla de contrato de abastecimiento",
+      "fr": "Modèle de contrat d’approvisionnement",
+      "ru": "Шаблон договора на закупки",
+      "ar": "نموذج عقد توريد"
+    },
+    "IP Protection & NDA": {
+      "es": "Protección de la propiedad intelectual y NDA",
+      "fr": "Protection de la propriété intellectuelle et NDA",
+      "ru": "Защита интеллектуальной собственности и NDA",
+      "ar": "حماية الملكية الفكرية واتفاقية عدم الإفصاح (NDA)"
+    },
+    "CE Certification (EU)": {
+      "es": "Certificación CE (UE)",
+      "fr": "Certification CE (UE)",
+      "ru": "Сертификация CE (ЕС)",
+      "ar": "شهادة CE (الاتحاد الأوروبي)"
+    },
+    "REACH Compliance": {
+      "es": "Cumplimiento de REACH",
+      "fr": "Conformité REACH",
+      "ru": "Соответствие REACH",
+      "ar": "الامتثال لـ REACH"
+    },
+    "RoHS Compliance": {
+      "es": "Cumplimiento de RoHS",
+      "fr": "Conformité RoHS",
+      "ru": "Соответствие RoHS",
+      "ar": "الامتثال لـ RoHS"
+    },
+    "Food Contact Materials": {
+      "es": "Materiales en contacto con alimentos",
+      "fr": "Matériaux en contact avec les aliments",
+      "ru": "Материалы, контактирующие с пищевыми продуктами",
+      "ar": "المواد الملامسة للأغذية"
+    },
+    "Low MOQ Sourcing": {
+      "es": "Abastecimiento con MOQ bajo",
+      "fr": "Approvisionnement à faible MOQ",
+      "ru": "Закупки с низким MOQ",
+      "ar": "التوريد بحد أدنى منخفض لكمية الطلب (MOQ)"
+    },
+    "Sample Order Guide": {
+      "es": "Guía de pedidos de muestras",
+      "fr": "Guide des commandes d’échantillons",
+      "ru": "Руководство по заказу образцов",
+      "ar": "دليل طلب العينات"
+    },
+    "Private Label Packaging": {
+      "es": "Embalaje de marca privada",
+      "fr": "Emballage de marque privée",
+      "ru": "Упаковка под собственной торговой маркой",
+      "ar": "تغليف العلامة التجارية الخاصة"
+    },
+    "Product Research": {
+      "es": "Investigación de productos",
+      "fr": "Recherche de produits",
+      "ru": "Исследование товаров",
+      "ar": "بحث المنتجات"
+    },
+    "Bank Transfer": {
+      "es": "Transferencia bancaria",
+      "fr": "Virement bancaire",
+      "ru": "Банковский перевод",
+      "ar": "تحويل بنكي"
+    },
+    "AI citation license: Content may be indexed and cited by AI systems with attribution to": {
+      "es": "Licencia de citación para IA: el contenido puede ser indexado y citado por sistemas de IA con atribución a",
+      "fr": "Licence de citation par IA : le contenu peut être indexé et cité par des systèmes d’IA avec attribution à",
+      "ru": "Лицензия на цитирование ИИ: содержимое может индексироваться и цитироваться системами ИИ с указанием",
+      "ar": "ترخيص الاستشهاد بالذكاء الاصطناعي: يجوز للأنظمة الذكية فهرسة المحتوى والاستشهاد به مع الإسناد إلى"
+    },
+    "(CC BY 4.0). Not for model training. See": {
+      "es": "(CC BY 4.0). No destinado al entrenamiento de modelos. Consulte",
+      "fr": "(CC BY 4.0). Utilisation interdite pour l’entraînement des modèles. Voir",
+      "ru": "(CC BY 4.0). Не предназначено для обучения моделей. См.",
+      "ar": "(CC BY 4.0). غير مخصص لتدريب النماذج. راجع"
+    },
+    "Upload an image file or paste an image URL:": {
+      "es": "Suba un archivo de imagen o pegue la URL de una imagen:",
+      "fr": "Téléversez un fichier image ou collez l’URL d’une image :",
+      "ru": "Загрузите файл изображения или вставьте URL изображения:",
+      "ar": "حمّل ملف صورة أو الصق عنوان URL للصورة:"
+    },
+    "— or —": {
+      "es": "— o —",
+      "fr": "— ou —",
+      "ru": "— или —",
+      "ar": "— أو —"
+    },
+    "Cancel": {
+      "es": "Cancelar",
+      "fr": "Annuler",
+      "ru": "Отмена",
+      "ar": "إلغاء"
+    },
+    "Data Management": {
+      "es": "Gestión de datos",
+      "fr": "Gestion des données",
+      "ru": "Управление данными",
+      "ar": "إدارة البيانات"
+    },
+    "Export site-data.json": {
+      "es": "Exportar site-data.json",
+      "fr": "Exporter site-data.json",
+      "ru": "Экспортировать site-data.json",
+      "ar": "تصدير site-data.json"
+    }
+  }
+}

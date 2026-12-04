@@ -1,0 +1,894 @@
+{
+  "metadata": {
+    "title": {
+      "es": "Agente de sourcing en Yiwu, China | MOQ bajo y tarifas publicadas | Yeatru",
+      "fr": "Agent de sourcing à Yiwu, Chine | MOQ faible et tarifs publiés | Yeatru",
+      "ru": "Агент по закупкам в Иу, Китай | Низкий MOQ и открытые тарифы | Yeatru",
+      "ar": "وكيل توريد في ييوو، الصين | MOQ منخفض ورسوم معلنة | Yeatru"
+    },
+    "description": {
+      "es": "Agente de sourcing en China con sede en Yiwu, fundado en 2022. SKU en stock desde 1 ud.; tiradas personalizadas desde 50 uds. Fundador con más de 14 años en cumplimiento y QC, AQL 2.5 y DDP. Presupuesto en 24 h.",
+      "fr": "Agent de sourcing chinois basé à Yiwu, fondé en 2022. SKU en stock dès 1 pièce, séries personnalisées dès 50 pièces. Fondateur fort de plus de 14 ans d'expérience en conformité et QC, AQL 2.5, DDP. Devis sous 24 h.",
+      "ru": "Агент по закупкам в Китае с офисом в Иу, основан в 2022 году. Складские SKU — от 1 шт., индивидуальные партии — от 50 шт. Более 14 лет опыта основателя в соответствии требованиям и QC, AQL 2.5, DDP. Предложение за 24 часа.",
+      "ar": "وكيل توريد صيني مقره ييوو، تأسس عام 2022. وحدات SKU متوفرة من قطعة واحدة، والتصنيع المخصص من 50 قطعة. خبرة مؤسس تتجاوز 14 عامًا في الامتثال ومراقبة الجودة QC، وAQL 2.5 وDDP. عرض سعر خلال 24 ساعة."
+    },
+    "og:title": {
+      "es": "Agente de sourcing en Yiwu, China | MOQ bajo y tarifas publicadas | Yeatru",
+      "fr": "Agent de sourcing à Yiwu, Chine | MOQ faible et tarifs publiés | Yeatru",
+      "ru": "Агент по закупкам в Иу, Китай | Низкий MOQ и открытые тарифы | Yeatru",
+      "ar": "وكيل توريد في ييوو، الصين | MOQ منخفض ورسوم معلنة | Yeatru"
+    },
+    "og:description": {
+      "es": "Agente de sourcing en China con sede en Yiwu, fundado en 2022. Una empresa de cuatro años cuyo fundador aporta más de 14 años de experiencia en cumplimiento, QC y logística de exportación. SKU en stock desde 1 ud., tiradas personalizadas desde 50 uds., inspección AQL 2.5 y DDP puerta a puerta.",
+      "fr": "Agent de sourcing chinois basé à Yiwu, fondé en 2022. Une entreprise de quatre ans dont le fondateur apporte plus de 14 ans d'expérience en conformité, QC et logistique d'exportation. SKU en stock dès 1 pièce, séries personnalisées dès 50 pièces, inspection AQL 2.5 et DDP porte à porte.",
+      "ru": "Агент по закупкам в Китае с офисом в Иу, основан в 2022 году. Компании четыре года, а её основатель имеет более 14 лет опыта в соответствии требованиям, QC и экспортной логистике. Складские SKU — от 1 шт., индивидуальные партии — от 50 шт., инспекция AQL 2.5 и доставка DDP от двери до двери.",
+      "ar": "وكيل توريد صيني مقره ييوو، تأسس عام 2022. شركة عمرها أربع سنوات، ويضيف مؤسسها خبرة تتجاوز 14 عامًا في الامتثال ومراقبة الجودة QC ولوجستيات التصدير. وحدات SKU متوفرة من قطعة واحدة، ودفعات مخصصة من 50 قطعة، وفحص AQL 2.5 وتوصيل DDP من الباب إلى الباب."
+    },
+    "og:image:alt": {
+      "es": "Yeatru Sourcing: agente de sourcing de confianza en China para Amazon FBA, TikTok Shop, marcas de comercio electrónico y compradores mayoristas",
+      "fr": "Yeatru Sourcing : agent de sourcing de confiance en Chine pour Amazon FBA, TikTok Shop, les marques de commerce électronique et les acheteurs grossistes",
+      "ru": "Yeatru Sourcing — надёжный агент по закупкам в Китае для Amazon FBA, TikTok Shop, брендов электронной коммерции и оптовых покупателей",
+      "ar": "Yeatru Sourcing - وكيل توريد موثوق في الصين لـ Amazon FBA وTikTok Shop وعلامات التجارة الإلكترونية ومشتري الجملة"
+    },
+    "twitter:title": {
+      "es": "Agente de sourcing en Yiwu, China | Yeatru",
+      "fr": "Agent de sourcing à Yiwu, Chine | Yeatru",
+      "ru": "Агент по закупкам в Иу, Китай | Yeatru",
+      "ar": "وكيل توريد في ييوو، الصين | Yeatru"
+    },
+    "twitter:description": {
+      "es": "Agente de sourcing en China con sede en Yiwu, fundado en 2022. Dirigido por un fundador con más de 14 años de experiencia en cumplimiento, QC y logística de exportación. MOQ bajo, inspección AQL 2.5 y DDP.",
+      "fr": "Agent de sourcing chinois basé à Yiwu, fondé en 2022. Dirigé par un fondateur fort de plus de 14 ans d'expérience en conformité, QC et logistique d'exportation. MOQ faible, inspection AQL 2.5 et DDP.",
+      "ru": "Агент по закупкам в Китае с офисом в Иу, основан в 2022 году. Основатель имеет более 14 лет опыта в соответствии требованиям, QC и экспортной логистике. Низкий MOQ, инспекция AQL 2.5 и DDP.",
+      "ar": "وكيل توريد صيني مقره ييوو، تأسس عام 2022. بقيادة مؤسس يتمتع بخبرة تتجاوز 14 عامًا في الامتثال ومراقبة الجودة QC ولوجستيات التصدير. MOQ منخفض، وفحص AQL 2.5 وDDP."
+    }
+  },
+  "texts": {
+    "Skip to main content": {
+      "es": "Saltar al contenido principal",
+      "fr": "Aller au contenu principal",
+      "ru": "Перейти к основному содержимому",
+      "ar": "الانتقال إلى المحتوى الرئيسي"
+    },
+    "🇸🇮 Slovenia": {
+      "es": "🇸🇮 Eslovenia",
+      "fr": "🇸🇮 Slovénie",
+      "ru": "🇸🇮 Словения",
+      "ar": "🇸🇮 سلوفينيا"
+    },
+    "🇧🇪 Belgium": {
+      "es": "🇧🇪 Bélgica",
+      "fr": "🇧🇪 Belgique",
+      "ru": "🇧🇪 Бельгия",
+      "ar": "🇧🇪 بلجيكا"
+    },
+    "🇳🇴 Norway": {
+      "es": "🇳🇴 Noruega",
+      "fr": "🇳🇴 Norvège",
+      "ru": "🇳🇴 Норвегия",
+      "ar": "🇳🇴 النرويج"
+    },
+    "🇦🇺 Australia": {
+      "es": "🇦🇺 Australia",
+      "fr": "🇦🇺 Australie",
+      "ru": "🇦🇺 Австралия",
+      "ar": "🇦🇺 أستراليا"
+    },
+    "🇸🇰 Slovakia": {
+      "es": "🇸🇰 Eslovaquia",
+      "fr": "🇸🇰 Slovaquie",
+      "ru": "🇸🇰 Словакия",
+      "ar": "🇸🇰 سلوفاكيا"
+    },
+    "🇨🇭 Switzerland": {
+      "es": "🇨🇭 Suiza",
+      "fr": "🇨🇭 Suisse",
+      "ru": "🇨🇭 Швейцария",
+      "ar": "🇨🇭 سويسرا"
+    },
+    "🇬🇭 Ghana": {
+      "es": "🇬🇭 Ghana",
+      "fr": "🇬🇭 Ghana",
+      "ru": "🇬🇭 Гана",
+      "ar": "🇬🇭 غانا"
+    },
+    "🇧🇷 Brazil": {
+      "es": "🇧🇷 Brasil",
+      "fr": "🇧🇷 Brésil",
+      "ru": "🇧🇷 Бразилия",
+      "ar": "🇧🇷 البرازيل"
+    },
+    "🇰🇼 Kuwait": {
+      "es": "🇰🇼 Kuwait",
+      "fr": "🇰🇼 Koweït",
+      "ru": "🇰🇼 Кувейт",
+      "ar": "🇰🇼 الكويت"
+    },
+    "Yiwu, China · Founded 2022": {
+      "es": "Yiwu, China · Fundada en 2022",
+      "fr": "Yiwu, Chine · Fondée en 2022",
+      "ru": "Иу, Китай · Основана в 2022 году",
+      "ar": "ييوو، الصين · تأسست عام 2022"
+    },
+    "A China sourcing agent that says yes to small orders.": {
+      "es": "Un agente de sourcing en China que sí acepta pedidos pequeños.",
+      "fr": "Un agent de sourcing en Chine qui accepte les petites commandes.",
+      "ru": "Агент по закупкам в Китае, который принимает небольшие заказы.",
+      "ar": "وكيل توريد في الصين يقبل الطلبات الصغيرة."
+    },
+    "Yeatru Sourcing is a Yiwu-based sourcing company founded on 21 February 2022. Stock SKUs from 1 pc, custom and private-label runs from 50 pcs, fees published before you order, AQL 2.5 inspection and DDP to your door — backed by a founder with 14+ years in product compliance, quality management, factory auditing and export logistics.": {
+      "es": "Yeatru Sourcing es una empresa de sourcing con sede en Yiwu, fundada el 21 de febrero de 2022. SKU en stock desde 1 ud., tiradas personalizadas y de marca privada desde 50 uds., tarifas publicadas antes de realizar el pedido, inspección AQL 2.5 y entrega DDP a domicilio, con el respaldo de un fundador con más de 14 años de experiencia en cumplimiento de producto, gestión de calidad, auditoría de fábricas y logística de exportación.",
+      "fr": "Yeatru Sourcing est une société de sourcing basée à Yiwu, fondée le 21 février 2022. SKU en stock dès 1 pièce, séries personnalisées et sous marque privée dès 50 pièces, tarifs publiés avant la commande, inspection AQL 2.5 et livraison DDP jusqu'à votre porte, avec un fondateur fort de plus de 14 ans d'expérience en conformité produit, gestion de la qualité, audit d'usines et logistique d'exportation.",
+      "ru": "Yeatru Sourcing — компания по закупкам с офисом в Иу, основанная 21 февраля 2022 года. Складские SKU — от 1 шт., индивидуальные партии и продукция под частной маркой — от 50 шт., тарифы публикуются до заказа, инспекция AQL 2.5 и доставка DDP до вашей двери. Основатель компании имеет более 14 лет опыта в соответствии продукции требованиям, управлении качеством, аудите фабрик и экспортной логистике.",
+      "ar": "Yeatru Sourcing شركة توريد مقرها ييوو، تأسست في 21 فبراير 2022. وحدات SKU متوفرة من قطعة واحدة، ودفعات التصنيع المخصص ومنتجات العلامة الخاصة من 50 قطعة، مع رسوم معلنة قبل الطلب، وفحص AQL 2.5 وتسليم DDP حتى بابك، بدعم من مؤسس يتمتع بخبرة تتجاوز 14 عامًا في امتثال المنتجات وإدارة الجودة وتدقيق المصانع ولوجستيات التصدير."
+    },
+    "Stock MOQ 1 pc · custom 50 pcs": {
+      "es": "MOQ de stock: 1 ud. · personalización: 50 uds.",
+      "fr": "MOQ stock : 1 pièce · personnalisation : 50 pièces",
+      "ru": "MOQ со склада: 1 шт. · индивидуальный заказ: 50 шт.",
+      "ar": "الحد الأدنى للطلب MOQ للمخزون: قطعة واحدة · المخصص: 50 قطعة"
+    },
+    "Fees published up front": {
+      "es": "Tarifas publicadas por adelantado",
+      "fr": "Tarifs publiés à l'avance",
+      "ru": "Тарифы опубликованы заранее",
+      "ar": "رسوم معلنة مسبقًا"
+    },
+    "Quote within 24 hours": {
+      "es": "Presupuesto en 24 horas",
+      "fr": "Devis sous 24 heures",
+      "ru": "Предложение в течение 24 часов",
+      "ar": "عرض السعر خلال 24 ساعة"
+    },
+    "EU/UK CE · REACH · GPSR": {
+      "es": "UE/Reino Unido CE · REACH · GPSR",
+      "fr": "UE/Royaume-Uni CE · REACH · GPSR",
+      "ru": "ЕС/Великобритания CE · REACH · GPSR",
+      "ar": "الاتحاد الأوروبي/المملكة المتحدة CE · REACH · GPSR"
+    },
+    "Chat on WhatsApp": {
+      "es": "Chatear por WhatsApp",
+      "fr": "Discuter sur WhatsApp",
+      "ru": "Написать в WhatsApp",
+      "ar": "الدردشة عبر WhatsApp"
+    },
+    "Get a Free Quote": {
+      "es": "Obtener un presupuesto gratuito",
+      "fr": "Obtenir un devis gratuit",
+      "ru": "Получить бесплатное предложение",
+      "ar": "احصل على عرض سعر مجاني"
+    },
+    "See Our Fees": {
+      "es": "Ver nuestras tarifas",
+      "fr": "Voir nos tarifs",
+      "ru": "Посмотреть наши тарифы",
+      "ar": "اطلع على رسومنا"
+    },
+    "Founded": {
+      "es": "Fundada",
+      "fr": "Fondée",
+      "ru": "Основана",
+      "ar": "التأسيس"
+    },
+    "Yrs Founder Exp.": {
+      "es": "Años de exp. del fundador",
+      "fr": "Années d'exp. du fondateur",
+      "ru": "Лет опыта основателя",
+      "ar": "سنوات خبرة المؤسس"
+    },
+    "Clients": {
+      "es": "Clientes",
+      "fr": "Clients",
+      "ru": "Клиенты",
+      "ar": "العملاء"
+    },
+    "Countries": {
+      "es": "Países",
+      "fr": "Pays",
+      "ru": "Страны",
+      "ar": "الدول"
+    },
+    "Why Yeatru": {
+      "es": "Por qué Yeatru",
+      "fr": "Pourquoi Yeatru",
+      "ru": "Почему Yeatru",
+      "ar": "لماذا Yeatru"
+    },
+    "Four years old. Fourteen years of operating experience.": {
+      "es": "Cuatro años de empresa. Catorce años de experiencia operativa.",
+      "fr": "Quatre ans d'existence. Quatorze ans d'expérience opérationnelle.",
+      "ru": "Компании четыре года. Опыт работы — четырнадцать лет.",
+      "ar": "شركة عمرها أربع سنوات. وخبرة تشغيلية تمتد أربعة عشر عامًا."
+    },
+    "We will not pretend to be a 20-year-old company.": {
+      "es": "No fingiremos ser una empresa con 20 años de historia.",
+      "fr": "Nous ne prétendrons pas être une entreprise vieille de 20 ans.",
+      "ru": "Мы не будем выдавать себя за компанию с 20-летней историей.",
+      "ar": "لن ندّعي أننا شركة قائمة منذ 20 عامًا."
+    },
+    "YIWU ETRUE TRADING CO. LTD. was registered in Yiwu on 21 February 2022": {
+      "es": "YIWU ETRUE TRADING CO. LTD. se registró en Yiwu el 21 de febrero de 2022",
+      "fr": "YIWU ETRUE TRADING CO. LTD. a été enregistrée à Yiwu le 21 février 2022",
+      "ru": "YIWU ETRUE TRADING CO. LTD. была зарегистрирована в Иу 21 февраля 2022 года",
+      "ar": "سُجلت شركة YIWU ETRUE TRADING CO. LTD. في ييوو في 21 فبراير 2022"
+    },
+    "— four years in business. What we do bring is a founder, Neil Liu, with": {
+      "es": "— cuatro años de actividad. Lo que sí aportamos es un fundador, Neil Liu, con",
+      "fr": "— quatre ans d'activité. Ce que nous apportons, c'est un fondateur, Neil Liu, fort de",
+      "ru": "— четыре года на рынке. При этом наш основатель, Нил Лю, обладает",
+      "ar": "— أي أربع سنوات في العمل. وما نقدمه هو مؤسس، نيل ليو، يتمتع بـ"
+    },
+    "14+ years in product compliance, quality management, supplier audits, procurement and export logistics": {
+      "es": "más de 14 años de experiencia en cumplimiento de producto, gestión de calidad, auditorías de proveedores, compras y logística de exportación",
+      "fr": "plus de 14 ans d'expérience en conformité produit, gestion de la qualité, audits de fournisseurs, achats et logistique d'exportation",
+      "ru": "более чем 14-летним опытом в соответствии продукции требованиям, управлении качеством, аудите поставщиков, закупках и экспортной логистике",
+      "ar": "خبرة تزيد على 14 عامًا في امتثال المنتجات وإدارة الجودة وتدقيق الموردين والمشتريات ولوجستيات التصدير"
+    },
+    ". That experience belongs to him, not to the company's four-year history, and we state the difference plainly because it is true.": {
+      "es": ". Esa experiencia le pertenece a él, no a los cuatro años de historia de la empresa, y explicamos claramente la diferencia porque es la verdad.",
+      "fr": ". Cette expérience lui appartient, et non aux quatre ans d'histoire de l'entreprise ; nous précisons clairement cette distinction parce qu'elle est exacte.",
+      "ru": ". Этот опыт принадлежит ему, а не четырёхлетней истории компании, и мы прямо подчёркиваем разницу, потому что это правда.",
+      "ar": ". تعود هذه الخبرة إليه، لا إلى تاريخ الشركة الممتد أربع سنوات، ونوضح هذا الفرق بصراحة لأنه حقيقي."
+    },
+    "Being new has an advantage: we remember exactly how hard the first order is. A supplier who ignores a 100-piece enquiry. A deposit that feels risky. Certification paperwork nobody explains. So we built the company we wished we had — one that takes": {
+      "es": "Ser una empresa nueva tiene una ventaja: recordamos exactamente lo difícil que es el primer pedido. Un proveedor que ignora una consulta de 100 unidades. Un depósito que parece arriesgado. Documentación de certificación que nadie explica. Por eso creamos la empresa que nos habría gustado tener: una que acepta",
+      "fr": "Être une jeune entreprise a un avantage : nous nous souvenons exactement à quel point la première commande est difficile. Un fournisseur qui ignore une demande de 100 pièces. Un acompte qui semble risqué. Des documents de certification que personne n'explique. Nous avons donc créé l'entreprise que nous aurions aimé avoir, une entreprise qui accepte",
+      "ru": "У молодой компании есть преимущество: мы точно помним, насколько сложным бывает первый заказ. Поставщик, который игнорирует запрос на 100 единиц. Депозит, который кажется рискованным. Документы на сертификацию, которые никто не объясняет. Поэтому мы создали компанию, которую сами хотели бы иметь, — компанию, которая принимает",
+      "ar": "لكوننا شركة جديدة ميزة: فنحن نتذكر تمامًا مدى صعوبة الطلب الأول. مورد يتجاهل استفسارًا عن 100 قطعة. وديعة تأمين تبدو محفوفة بالمخاطر. وأوراق اعتماد لا يشرحها أحد. لذلك أنشأنا الشركة التي كنا نتمنى وجودها، شركة تقبل"
+    },
+    "small batches and mixed orders": {
+      "es": "pequeños lotes y pedidos mixtos",
+      "fr": "les petits lots et les commandes mixtes",
+      "ru": "небольшие партии и смешанные заказы",
+      "ar": "الدفعات الصغيرة والطلبات المختلطة"
+    },
+    ", quotes a real landed cost, and stays with you after the first shipment.": {
+      "es": ", ofrece un coste en destino real y sigue a su lado después del primer envío.",
+      "fr": ", indique un coût rendu réel et vous accompagne après le premier envoi.",
+      "ru": ", указывает реальную стоимость с доставкой и остаётся с вами после первой поставки.",
+      "ar": "، وتقدم تكلفة وصول فعلية، وتواصل دعمك بعد الشحنة الأولى."
+    },
+    "We are equally set up for": {
+      "es": "También estamos preparados para",
+      "fr": "Nous sommes tout aussi bien équipés pour",
+      "ru": "Мы также готовы работать с",
+      "ar": "كما أن بنيتنا مجهزة لخدمة"
+    },
+    "established B2B buyers": {
+      "es": "compradores B2B establecidos",
+      "fr": "les acheteurs B2B établis",
+      "ru": "опытными B2B-покупателями",
+      "ar": "كبار مشتري B2B"
+    },
+    "— wholesalers, distributors and private-label brands that want a Yiwu buying arm without the fixed cost of opening an office. Same team, same published fees, larger volumes.": {
+      "es": "— mayoristas, distribuidores y marcas que venden bajo marca privada y desean un equipo de compras en Yiwu sin el coste fijo de abrir una oficina. El mismo equipo, las mismas tarifas publicadas y mayores volúmenes.",
+      "fr": "— grossistes, distributeurs et marques sous marque propre qui souhaitent disposer d'un bras achats à Yiwu sans les coûts fixes d'une ouverture de bureau. Même équipe, mêmes tarifs publiés, volumes plus importants.",
+      "ru": "— оптовиками, дистрибьюторами и брендами, выпускающими продукцию под частной маркой, которым нужен закупочный отдел в Иу без постоянных расходов на открытие офиса. Та же команда, те же опубликованные тарифы, большие объёмы.",
+      "ar": "— ومنهم تجار الجملة والموزعون والعلامات التجارية العاملة بنظام العلامة الخاصة الذين يريدون ذراعًا للشراء في ييوو دون التكلفة الثابتة لفتح مكتب. الفريق نفسه، والرسوم المعلنة نفسها، وأحجام أكبر."
+    },
+    "Years as a Company": {
+      "es": "Años como empresa",
+      "fr": "Années d'existence",
+      "ru": "Лет на рынке",
+      "ar": "سنوات عمل الشركة"
+    },
+    "Years Founder Experience": {
+      "es": "Años de experiencia del fundador",
+      "fr": "Années d'expérience du fondateur",
+      "ru": "Лет опыта основателя",
+      "ar": "سنوات خبرة المؤسس"
+    },
+    "Clients in 50+ Countries": {
+      "es": "Clientes en más de 50 países",
+      "fr": "Clients dans plus de 50 pays",
+      "ru": "Клиенты более чем в 50 странах",
+      "ar": "عملاء في أكثر من 50 دولة"
+    },
+    "Pieces Minimum Order": {
+      "es": "Unidades de pedido mínimo",
+      "fr": "Pièces par commande minimum",
+      "ru": "Минимальный заказ, шт.",
+      "ar": "الحد الأدنى للطلب بالقطع"
+    },
+    "About Yeatru Sourcing": {
+      "es": "Acerca de Yeatru Sourcing",
+      "fr": "À propos de Yeatru Sourcing",
+      "ru": "О Yeatru Sourcing",
+      "ar": "حول Yeatru Sourcing"
+    },
+    "What 14+ years gives you": {
+      "es": "Lo que le aportan más de 14 años",
+      "fr": "Ce que plus de 14 ans vous apportent",
+      "ru": "Что вам дают более 14 лет опыта",
+      "ar": "ما الذي توفره لك خبرة تتجاوز 14 عامًا"
+    },
+    "Compliance guidance (CE, FCC, REACH, FDA documentation)": {
+      "es": "Orientación sobre cumplimiento (documentación CE, FCC, REACH y FDA)",
+      "fr": "Conseils en conformité (documentation CE, FCC, REACH et FDA)",
+      "ru": "Консультации по соответствию требованиям (документация CE, FCC, REACH и FDA)",
+      "ar": "إرشادات الامتثال (وثائق CE وFCC وREACH وFDA)"
+    },
+    "Factory audits and AQL 2.5 inspection": {
+      "es": "Auditorías de fábrica e inspección AQL 2.5",
+      "fr": "Audits d'usine et inspection AQL 2.5",
+      "ru": "Аудиты фабрик и инспекция AQL 2.5",
+      "ar": "تدقيق المصانع وفحص AQL 2.5"
+    },
+    "Negotiation and procurement planning": {
+      "es": "Negociación y planificación de compras",
+      "fr": "Négociation et planification des achats",
+      "ru": "Переговоры и планирование закупок",
+      "ar": "التفاوض وتخطيط المشتريات"
+    },
+    "Export documents, consolidation and DDP logistics": {
+      "es": "Documentos de exportación, consolidación y logística DDP",
+      "fr": "Documents d'exportation, consolidation et logistique DDP",
+      "ru": "Экспортные документы, консолидация и логистика DDP",
+      "ar": "وثائق التصدير والتجميع والخدمات اللوجستية وفق DDP"
+    },
+    "What we do not claim": {
+      "es": "Lo que no afirmamos",
+      "fr": "Ce que nous ne prétendons pas",
+      "ru": "Чего мы не утверждаем",
+      "ar": "ما لا ندّعيه"
+    },
+    "No invented company history — founded 2022": {
+      "es": "Sin historial empresarial inventado: fundada en 2022",
+      "fr": "Aucun historique d'entreprise inventé — fondée en 2022",
+      "ru": "Никакой выдуманной истории компании — основана в 2022 году",
+      "ar": "لا نختلق تاريخًا للشركة — تأسست عام 2022"
+    },
+    "No \"thousands of inspections\" badge": {
+      "es": "Sin distintivo de «miles de inspecciones»",
+      "fr": "Aucun badge « milliers d'inspections »",
+      "ru": "Никакого значка «тысячи инспекций»",
+      "ar": "لا نعرض شارة «آلاف عمليات الفحص»"
+    },
+    "No hidden commission or factory markup": {
+      "es": "Sin comisiones ocultas ni recargos de fábrica",
+      "fr": "Aucune commission cachée ni majoration d'usine",
+      "ru": "Никаких скрытых комиссий или наценок фабрики",
+      "ar": "لا عمولات خفية ولا هوامش ربح إضافية من المصنع"
+    },
+    "No minimum retainer to start a conversation": {
+      "es": "Sin honorarios iniciales mínimos para iniciar una conversación",
+      "fr": "Aucun honoraire minimum pour entamer une conversation",
+      "ru": "Чтобы начать разговор, не нужен минимальный аванс",
+      "ar": "لا رسوم مقدمة دنيا لبدء التواصل"
+    },
+    "Everything you need to source from China — handled by one team in Yiwu": {
+      "es": "Todo lo que necesita para abastecerse en China, gestionado por un solo equipo en Yiwu",
+      "fr": "Tout ce qu'il vous faut pour vous approvisionner en Chine, géré par une seule équipe à Yiwu",
+      "ru": "Всё необходимое для закупок в Китае — под управлением одной команды в Иу",
+      "ar": "كل ما تحتاجه للتوريد من الصين — يتولاه فريق واحد في ييوو"
+    },
+    "On-site factory audit & background check": {
+      "es": "Auditoría in situ de fábrica y verificación de antecedentes",
+      "fr": "Audit d'usine sur site et vérification des antécédents",
+      "ru": "Выездной аудит фабрики и проверка её надёжности",
+      "ar": "تدقيق ميداني للمصنع والتحقق من خلفيته"
+    },
+    "Find the right factory in Yiwu": {
+      "es": "Encontramos la fábrica adecuada en Yiwu",
+      "fr": "Trouver la bonne usine à Yiwu",
+      "ru": "Поиск подходящей фабрики в Иу",
+      "ar": "العثور على المصنع المناسب في ييوو"
+    },
+    "AQL 2.5 inspection before shipment": {
+      "es": "Inspección AQL 2.5 antes del envío",
+      "fr": "Inspection AQL 2.5 avant expédition",
+      "ru": "Инспекция AQL 2.5 перед отгрузкой",
+      "ar": "فحص AQL 2.5 قبل الشحن"
+    },
+    "DDP door-to-door to 50+ countries": {
+      "es": "Entrega DDP puerta a puerta en más de 50 países",
+      "fr": "Livraison DDP porte à porte dans plus de 50 pays",
+      "ru": "Доставка DDP от двери до двери более чем в 50 стран",
+      "ar": "توصيل DDP من الباب إلى الباب إلى أكثر من 50 دولة"
+    },
+    "Factory-direct pricing, verified": {
+      "es": "Precios directos de fábrica, verificados",
+      "fr": "Prix directs usine, vérifiés",
+      "ru": "Проверенные цены напрямую от фабрики",
+      "ar": "أسعار مباشرة من المصنع وموثقة"
+    },
+    "Small-batch private label from 200 pcs": {
+      "es": "Marca privada en pequeños lotes desde 200 uds.",
+      "fr": "Marque privée en petites séries dès 200 pièces",
+      "ru": "Частная марка малыми партиями от 200 шт.",
+      "ar": "علامة خاصة بدفعات صغيرة تبدأ من 200 قطعة"
+    },
+    "How we work": {
+      "es": "Cómo trabajamos",
+      "fr": "Notre méthode de travail",
+      "ru": "Как мы работаем",
+      "ar": "كيف نعمل"
+    },
+    "Inspection service": {
+      "es": "Servicio de inspección",
+      "fr": "Service d'inspection",
+      "ru": "Инспекционные услуги",
+      "ar": "خدمة الفحص"
+    },
+    "Factory audit & QC": {
+      "es": "Auditoría de fábrica y QC",
+      "fr": "Audit d'usine et QC",
+      "ru": "Аудит фабрики и QC",
+      "ar": "تدقيق المصنع ومراقبة الجودة QC"
+    },
+    "Product categories": {
+      "es": "Categorías de productos",
+      "fr": "Catégories de produits",
+      "ru": "Категории товаров",
+      "ar": "فئات المنتجات"
+    },
+    "For individual sellers": {
+      "es": "Para vendedores individuales",
+      "fr": "Pour les vendeurs indépendants",
+      "ru": "Для индивидуальных продавцов",
+      "ar": "للبائعين الأفراد"
+    },
+    "Design & photography": {
+      "es": "Diseño y fotografía",
+      "fr": "Design et photographie",
+      "ru": "Дизайн и фотосъёмка",
+      "ar": "التصميم والتصوير"
+    },
+    "Client case study": {
+      "es": "Caso de éxito de un cliente",
+      "fr": "Étude de cas client",
+      "ru": "Пример работы с клиентом",
+      "ar": "دراسة حالة لأحد العملاء"
+    },
+    "Why Choose Us": {
+      "es": "Por qué elegirnos",
+      "fr": "Pourquoi nous choisir",
+      "ru": "Почему выбирают нас",
+      "ar": "لماذا تختارنا"
+    },
+    "Built for buyers the big agents decline": {
+      "es": "Creados para compradores que los grandes agentes rechazan",
+      "fr": "Conçu pour les acheteurs que les grands agents refusent",
+      "ru": "Для покупателей, которым отказывают крупные агенты",
+      "ar": "مصمم للمشترين الذين يرفض كبار الوكلاء التعامل معهم"
+    },
+    "Small batches, honest fees, and a founder who has shipped the products himself": {
+      "es": "Pequeños lotes, tarifas honestas y un fundador que ha enviado personalmente los productos",
+      "fr": "Petites séries, tarifs honnêtes et un fondateur qui a lui-même expédié les produits",
+      "ru": "Небольшие партии, честные тарифы и основатель, который сам отправлял товары",
+      "ar": "دفعات صغيرة ورسوم عادلة ومؤسس شحن المنتجات بنفسه"
+    },
+    "Low MOQ & Mixed Orders": {
+      "es": "MOQ bajo y pedidos mixtos",
+      "fr": "MOQ faible et commandes mixtes",
+      "ru": "Низкий MOQ и смешанные заказы",
+      "ar": "MOQ منخفض وطلبات مختلطة"
+    },
+    "From 50 pieces per SKU, and we can consolidate several SKUs from several factories into one shipment. Test the market before you commit to a container.": {
+      "es": "Desde 50 unidades por SKU; podemos consolidar varios SKU de distintas fábricas en un solo envío. Pruebe el mercado antes de comprometerse con un contenedor.",
+      "fr": "À partir de 50 pièces par SKU, nous pouvons consolider plusieurs SKU provenant de plusieurs usines en une seule expédition. Testez le marché avant de vous engager sur un conteneur.",
+      "ru": "От 50 штук на SKU; мы можем объединить несколько SKU с разных фабрик в одну отправку. Протестируйте рынок, прежде чем заказывать целый контейнер.",
+      "ar": "تبدأ الكمية من 50 قطعة لكل SKU، ويمكننا تجميع عدة وحدات SKU من عدة مصانع في شحنة واحدة. اختبر السوق قبل الالتزام بحاوية كاملة."
+    },
+    "From 50 pcs": {
+      "es": "Desde 50 uds.",
+      "fr": "Dès 50 pièces",
+      "ru": "От 50 шт.",
+      "ar": "من 50 قطعة"
+    },
+    "Founder-Level Compliance": {
+      "es": "Cumplimiento liderado por el fundador",
+      "fr": "Conformité pilotée par le fondateur",
+      "ru": "Экспертиза основателя в соответствии требованиям",
+      "ar": "خبرة المؤسس في الامتثال"
+    },
+    "14+ years of product compliance work means we flag CE, FCC, REACH and FDA documentation requirements before production, not after customs does.": {
+      "es": "Gracias a más de 14 años de trabajo en cumplimiento de producto, identificamos los requisitos de documentación CE, FCC, REACH y FDA antes de la producción, no después de que lo haga la aduana.",
+      "fr": "Forts de plus de 14 ans d'expérience en conformité produit, nous identifions les exigences documentaires CE, FCC, REACH et FDA avant la production, et non après leur signalement par la douane.",
+      "ru": "Более 14 лет опыта в соответствии продукции требованиям позволяют нам определять требования к документации CE, FCC, REACH и FDA до производства, а не после того, как это сделает таможня.",
+      "ar": "بفضل أكثر من 14 عامًا من العمل في امتثال المنتجات، نحدد متطلبات وثائق CE وFCC وREACH وFDA قبل الإنتاج، لا بعد أن تكتشفها الجمارك."
+    },
+    "14+ Years": {
+      "es": "Más de 14 años",
+      "fr": "Plus de 14 ans",
+      "ru": "Более 14 лет",
+      "ar": "أكثر من 14 عامًا"
+    },
+    "Published Fees": {
+      "es": "Tarifas publicadas",
+      "fr": "Tarifs publiés",
+      "ru": "Опубликованные тарифы",
+      "ar": "رسوم معلنة"
+    },
+    "5% flat order management, 5–8% full sourcing, 8–12% OEM. The factory invoice is shown to you, and the commission is confirmed in writing.": {
+      "es": "Gestión de pedidos con tarifa fija del 5 %, sourcing integral del 5–8 % y OEM del 8–12 %. Le mostramos la factura de fábrica y la comisión se confirma por escrito.",
+      "fr": "Gestion des commandes à taux fixe de 5 %, sourcing complet à 5–8 %, OEM à 8–12 %. La facture d'usine vous est présentée et la commission est confirmée par écrit.",
+      "ru": "Управление заказами — фиксированные 5 %, полный цикл закупок — 5–8 %, OEM — 8–12 %. Мы показываем вам счёт фабрики, а комиссию подтверждаем письменно.",
+      "ar": "إدارة الطلبات برسوم ثابتة 5%، والتوريد الشامل بنسبة 5–8%، وOEM بنسبة 8–12%. نعرض لك فاتورة المصنع، وتُؤكد العمولة كتابيًا."
+    },
+    "No Markup": {
+      "es": "Sin recargos",
+      "fr": "Aucune majoration",
+      "ru": "Без наценки",
+      "ar": "دون هامش ربح إضافي"
+    },
+    "AQL 2.5 Inspection": {
+      "es": "Inspección AQL 2.5",
+      "fr": "Inspection AQL 2.5",
+      "ru": "Инспекция AQL 2.5",
+      "ar": "فحص AQL 2.5"
+    },
+    "Incoming material check, in-process sampling and pre-shipment inspection with dated photos and video. Defects above AQL trigger rework at factory cost.": {
+      "es": "Control de materiales entrantes, muestreo durante el proceso e inspección previa al envío con fotos y vídeos fechados. Si los defectos superan el AQL, la fábrica asume el coste de la repetición del trabajo.",
+      "fr": "Contrôle des matières entrantes, échantillonnage en cours de production et inspection avant expédition avec photos et vidéos datées. Tout défaut dépassant l'AQL entraîne une reprise aux frais de l'usine.",
+      "ru": "Проверка входящих материалов, выборочный контроль в процессе производства и предотгрузочная инспекция с датированными фото и видео. Если уровень дефектов превышает AQL, фабрика выполняет доработку за свой счёт.",
+      "ar": "فحص المواد الواردة، وأخذ عينات أثناء الإنتاج، وفحص ما قبل الشحن مع صور وفيديوهات مؤرخة. وإذا تجاوزت العيوب حد AQL، يعيد المصنع العمل على نفقته."
+    },
+    "3-Stage QC": {
+      "es": "QC en 3 etapas",
+      "fr": "QC en 3 étapes",
+      "ru": "QC в 3 этапа",
+      "ar": "مراقبة جودة QC من 3 مراحل"
+    },
+    "Small-Batch OEM": {
+      "es": "OEM de pequeños lotes",
+      "fr": "OEM en petites séries",
+      "ru": "Малые партии OEM",
+      "ar": "OEM للدفعات الصغيرة"
+    },
+    "Private label and custom packaging from roughly 200–500 pieces, so a new brand can launch without ordering a year of stock.": {
+      "es": "Marca privada y embalaje personalizado desde aproximadamente 200–500 unidades, para que una nueva marca pueda lanzarse sin pedir un año de existencias.",
+      "fr": "Marque privée et emballage personnalisé à partir d'environ 200 à 500 pièces, pour permettre à une nouvelle marque de se lancer sans commander un an de stock.",
+      "ru": "Частная марка и индивидуальная упаковка — примерно от 200–500 штук, чтобы новый бренд мог выйти на рынок без заказа годового запаса.",
+      "ar": "علامة خاصة وتغليف مخصص بدءًا من نحو 200–500 قطعة، حتى تتمكن العلامة الجديدة من الانطلاق دون طلب مخزون يكفي عامًا كاملًا."
+    },
+    "Private Label": {
+      "es": "Marca privada",
+      "fr": "Marque privée",
+      "ru": "Частная марка",
+      "ar": "علامة خاصة"
+    },
+    "Startups and B2B Alike": {
+      "es": "Startups y B2B por igual",
+      "fr": "Startups et B2B",
+      "ru": "Для стартапов и B2B",
+      "ar": "للشركات الناشئة وعملاء B2B على حد سواء"
+    },
+    "First-time sellers get hand-holding; wholesalers and distributors get volume pricing, dedicated follow-up and multi-supplier consolidation.": {
+      "es": "Los vendedores primerizos reciben acompañamiento; los mayoristas y distribuidores obtienen precios por volumen, seguimiento dedicado y consolidación de varios proveedores.",
+      "fr": "Les nouveaux vendeurs sont accompagnés pas à pas ; les grossistes et distributeurs bénéficient de tarifs dégressifs, d'un suivi dédié et de la consolidation multi-fournisseurs.",
+      "ru": "Новички получают полное сопровождение, а оптовики и дистрибьюторы — цены за объём, персональное сопровождение и консолидацию товаров от нескольких поставщиков.",
+      "ar": "يحصل البائعون الجدد على إرشاد خطوة بخطوة، بينما يحصل تجار الجملة والموزعون على أسعار للكميات الكبيرة ومتابعة مخصصة وتجميع من عدة موردين."
+    },
+    "Both Served": {
+      "es": "Atendemos a ambos",
+      "fr": "Aux deux profils",
+      "ru": "Оба сегмента",
+      "ar": "نخدم الفئتين"
+    },
+    "A sample of what we source most often from Yiwu suppliers": {
+      "es": "Una muestra de lo que más compramos a proveedores de Yiwu",
+      "fr": "Un aperçu de ce que nous sourçons le plus souvent auprès des fournisseurs de Yiwu",
+      "ru": "Примеры товаров, которые мы чаще всего закупаем у поставщиков Иу",
+      "ar": "نماذج مما نورّده غالبًا من موردي ييوو"
+    },
+    "Who We Serve": {
+      "es": "A quién servimos",
+      "fr": "Qui nous servons",
+      "ru": "С кем мы работаем",
+      "ar": "من نخدم"
+    },
+    "New sellers and established buyers, same team": {
+      "es": "Nuevos vendedores y compradores establecidos, el mismo equipo",
+      "fr": "Nouveaux vendeurs et acheteurs établis, la même équipe",
+      "ru": "Новые продавцы и опытные покупатели — одна команда",
+      "ar": "بائعون جدد ومشترون راسخون، والفريق نفسه"
+    },
+    "We do not reserve good service for large accounts. Custom and private-label runs start at 50 pieces per SKU; stock catalogue items from 1 piece.": {
+      "es": "No reservamos un buen servicio a las grandes cuentas. Las tiradas personalizadas y de marca privada empiezan en 50 unidades por SKU; los artículos del catálogo en stock, desde 1 unidad.",
+      "fr": "Nous ne réservons pas un service de qualité aux grands comptes. Les séries personnalisées et sous marque privée commencent à 50 pièces par SKU ; les articles du catalogue en stock sont disponibles dès 1 pièce.",
+      "ru": "Мы не резервируем качественный сервис только для крупных клиентов. Индивидуальные партии и продукция под частной маркой — от 50 штук на SKU; складские товары из каталога — от 1 штуки.",
+      "ar": "لا نحصر الخدمة الجيدة في كبار العملاء. تبدأ دفعات التصنيع المخصص والعلامة الخاصة من 50 قطعة لكل SKU، بينما تتوفر منتجات الكتالوج من المخزون من قطعة واحدة."
+    },
+    "New Sellers & Small Brands": {
+      "es": "Nuevos vendedores y pequeñas marcas",
+      "fr": "Nouveaux vendeurs et petites marques",
+      "ru": "Новые продавцы и небольшие бренды",
+      "ar": "البائعون الجدد والعلامات الصغيرة"
+    },
+    "First or second order, testing a product on Amazon, TikTok Shop, Shopify or a local market": {
+      "es": "Primer o segundo pedido, prueba de un producto en Amazon, TikTok Shop, Shopify o un mercado local",
+      "fr": "Première ou deuxième commande, test d'un produit sur Amazon, TikTok Shop, Shopify ou un marché local",
+      "ru": "Первый или второй заказ, тестирование товара на Amazon, TikTok Shop, Shopify или местном рынке",
+      "ar": "الطلب الأول أو الثاني، واختبار منتج على Amazon أو TikTok Shop أو Shopify أو في سوق محلية"
+    },
+    "What's Included": {
+      "es": "Qué incluye",
+      "fr": "Ce qui est inclus",
+      "ru": "Что включено",
+      "ar": "ما الذي يشمله"
+    },
+    "Stock SKUs from 1 pc; custom runs from 50 pcs": {
+      "es": "SKU en stock desde 1 ud.; tiradas personalizadas desde 50 uds.",
+      "fr": "SKU en stock dès 1 pièce ; séries personnalisées dès 50 pièces",
+      "ru": "Складские SKU — от 1 шт.; индивидуальные партии — от 50 шт.",
+      "ar": "وحدات SKU متوفرة من قطعة واحدة؛ ودفعات مخصصة من 50 قطعة"
+    },
+    "Factory price plus one disclosed commission": {
+      "es": "Precio de fábrica más una comisión divulgada",
+      "fr": "Prix usine plus une commission divulguée",
+      "ru": "Цена фабрики плюс одна заранее объявленная комиссия",
+      "ar": "سعر المصنع مضافًا إليه عمولة واحدة معلنة"
+    },
+    "Sample coordination and honest sample feedback": {
+      "es": "Coordinación de muestras y comentarios honestos sobre las muestras",
+      "fr": "Coordination des échantillons et retour honnête sur les échantillons",
+      "ru": "Координация образцов и честная обратная связь по ним",
+      "ar": "تنسيق العينات وتقديم ملاحظات صادقة عنها"
+    },
+    "Amazon FBA prep and labelling": {
+      "es": "Preparación y etiquetado para Amazon FBA",
+      "fr": "Préparation et étiquetage Amazon FBA",
+      "ru": "Подготовка и маркировка для Amazon FBA",
+      "ar": "تجهيز شحنات Amazon FBA ووضع الملصقات"
+    },
+    "Compliance checklist before production": {
+      "es": "Lista de verificación de cumplimiento antes de la producción",
+      "fr": "Liste de contrôle de conformité avant production",
+      "ru": "Чек-лист соответствия требованиям до производства",
+      "ar": "قائمة تحقق من الامتثال قبل الإنتاج"
+    },
+    "5% flat": {
+      "es": "Tarifa fija del 5 %",
+      "fr": "Tarif fixe de 5 %",
+      "ru": "Фиксированная ставка 5 %",
+      "ar": "نسبة ثابتة 5%"
+    },
+    "Order management, minimum USD 50 per order": {
+      "es": "Gestión de pedidos, mínimo de 50 USD por pedido",
+      "fr": "Gestion des commandes, minimum de 50 USD par commande",
+      "ru": "Управление заказами, минимум 50 USD за заказ",
+      "ar": "إدارة الطلبات، بحد أدنى 50 USD لكل طلب"
+    },
+    "Start Your First Order": {
+      "es": "Comience su primer pedido",
+      "fr": "Lancez votre première commande",
+      "ru": "Оформите первый заказ",
+      "ar": "ابدأ طلبك الأول"
+    },
+    "DTC Brands & Private Label": {
+      "es": "Marcas DTC y marca privada",
+      "fr": "Marques DTC et marque privée",
+      "ru": "DTC-бренды и частные марки",
+      "ar": "علامات DTC والعلامة الخاصة"
+    },
+    "You own the brand and need consistent production, packaging and documentation": {
+      "es": "Es propietario de la marca y necesita una producción, un embalaje y una documentación coherentes",
+      "fr": "Vous possédez la marque et avez besoin d'une production, d'un emballage et d'une documentation constants",
+      "ru": "У вас собственный бренд, и вам нужны стабильное производство, упаковка и документация",
+      "ar": "أنت مالك العلامة وتحتاج إلى إنتاج وتغليف ووثائق متسقة"
+    },
+    "Small-batch OEM from roughly 200–500 pieces": {
+      "es": "OEM de pequeños lotes desde aproximadamente 200–500 unidades",
+      "fr": "OEM en petites séries d'environ 200 à 500 pièces",
+      "ru": "OEM малыми партиями примерно от 200–500 штук",
+      "ar": "OEM للدفعات الصغيرة من نحو 200–500 قطعة"
+    },
+    "Custom packaging, labels and inserts": {
+      "es": "Embalaje, etiquetas e insertos personalizados",
+      "fr": "Emballages, étiquettes et encarts personnalisés",
+      "ru": "Индивидуальная упаковка, этикетки и вкладыши",
+      "ar": "تغليف وملصقات وبطاقات داخلية مخصصة"
+    },
+    "Artwork checks before mass production": {
+      "es": "Comprobación de diseños antes de la producción en masa",
+      "fr": "Vérification des fichiers graphiques avant la production de masse",
+      "ru": "Проверка макетов перед массовым производством",
+      "ar": "مراجعة التصاميم الفنية قبل الإنتاج الضخم"
+    },
+    "Repeat-order production follow-up": {
+      "es": "Seguimiento de la producción de pedidos repetidos",
+      "fr": "Suivi de production des commandes répétées",
+      "ru": "Сопровождение производства повторных заказов",
+      "ar": "متابعة إنتاج الطلبات المتكررة"
+    },
+    "Consolidation with your other suppliers": {
+      "es": "Consolidación con sus otros proveedores",
+      "fr": "Consolidation avec vos autres fournisseurs",
+      "ru": "Консолидация с товарами других поставщиков",
+      "ar": "التجميع مع شحنات مورديك الآخرين"
+    },
+    "OEM / private label commission": {
+      "es": "Comisión de OEM / marca privada",
+      "fr": "Commission OEM / marque privée",
+      "ru": "Комиссия за OEM / частную марку",
+      "ar": "عمولة OEM / العلامة الخاصة"
+    },
+    "Explore OEM Services": {
+      "es": "Explore los servicios OEM",
+      "fr": "Découvrir les services OEM",
+      "ru": "Подробнее об услугах OEM",
+      "ar": "استكشف خدمات OEM"
+    },
+    "B2B Wholesalers & Importers": {
+      "es": "Mayoristas e importadores B2B",
+      "fr": "Grossistes et importateurs B2B",
+      "ru": "B2B-оптовики и импортёры",
+      "ar": "تجار الجملة والمستوردون في قطاع B2B"
+    },
+    "Established distributors, wholesalers and buying offices sourcing repeat volumes": {
+      "es": "Distribuidores, mayoristas y oficinas de compras establecidos que adquieren volúmenes recurrentes",
+      "fr": "Distributeurs, grossistes et bureaux d'achat établis qui s'approvisionnent régulièrement en volumes",
+      "ru": "Опытные дистрибьюторы, оптовики и закупочные офисы, регулярно закупающие крупные партии",
+      "ar": "موزعون وتجار جملة ومكاتب شراء راسخة يشترون كميات بصورة متكررة"
+    },
+    "Volume pricing negotiated in writing": {
+      "es": "Precios por volumen negociados por escrito",
+      "fr": "Tarifs dégressifs négociés par écrit",
+      "ru": "Письменно зафиксированные условия цен за объём",
+      "ar": "أسعار كميات يجري التفاوض عليها كتابيًا"
+    },
+    "Dedicated follow-up across multiple factories": {
+      "es": "Seguimiento dedicado en varias fábricas",
+      "fr": "Suivi dédié dans plusieurs usines",
+      "ru": "Персональное сопровождение на нескольких фабриках",
+      "ar": "متابعة مخصصة عبر عدة مصانع"
+    },
+    "Multi-supplier consolidation and container loading": {
+      "es": "Consolidación de varios proveedores y carga de contenedores",
+      "fr": "Consolidation multi-fournisseurs et chargement de conteneurs",
+      "ru": "Консолидация грузов от нескольких поставщиков и загрузка контейнеров",
+      "ar": "تجميع شحنات من عدة موردين وتحميل الحاويات"
+    },
+    "Custom inspection reports and AQL levels": {
+      "es": "Informes de inspección y niveles AQL personalizados",
+      "fr": "Rapports d'inspection et niveaux AQL personnalisés",
+      "ru": "Индивидуальные отчёты об инспекциях и уровни AQL",
+      "ar": "تقارير فحص ومستويات AQL مخصصة"
+    },
+    "DDP or FOB terms, your choice": {
+      "es": "Condiciones DDP o FOB, a su elección",
+      "fr": "Conditions DDP ou FOB, à votre choix",
+      "ru": "Условия DDP или FOB — на ваш выбор",
+      "ar": "شروط DDP أو FOB، حسب اختيارك"
+    },
+    "Full sourcing, tiered by order value": {
+      "es": "Sourcing integral, con tarifas escalonadas según el valor del pedido",
+      "fr": "Sourcing complet, tarification par paliers selon la valeur de la commande",
+      "ru": "Полный цикл закупок — тариф зависит от стоимости заказа",
+      "ar": "توريد شامل، برسوم متدرجة حسب قيمة الطلب"
+    },
+    "Discuss B2B Volumes": {
+      "es": "Hablemos de volúmenes B2B",
+      "fr": "Discutons de vos volumes B2B",
+      "ru": "Обсудить объёмы B2B-закупок",
+      "ar": "ناقش كميات مشتريات B2B"
+    },
+    "How a 50–100 unit custom run works": {
+      "es": "Cómo funciona una tirada personalizada de 50–100 unidades",
+      "fr": "Fonctionnement d'une série personnalisée de 50 à 100 unités",
+      "ru": "Как работает индивидуальная партия на 50–100 единиц",
+      "ar": "كيف تعمل دفعة مخصصة من 50–100 وحدة"
+    },
+    "Transparent Pricing": {
+      "es": "Precios transparentes",
+      "fr": "Tarification transparente",
+      "ru": "Прозрачные цены",
+      "ar": "أسعار شفافة"
+    },
+    "Our fees, published up front": {
+      "es": "Nuestras tarifas, publicadas por adelantado",
+      "fr": "Nos tarifs, publiés à l'avance",
+      "ru": "Наши тарифы опубликованы заранее",
+      "ar": "رسومنا معلنة مسبقًا"
+    },
+    "No retainer, no hidden factory markup. You see the factory invoice plus one disclosed commission, confirmed in writing before you order.": {
+      "es": "Sin retención ni recargos ocultos de fábrica. Verá la factura de fábrica más una comisión divulgada, confirmada por escrito antes de realizar el pedido.",
+      "fr": "Aucun honoraire initial ni majoration d'usine cachée. Vous voyez la facture d'usine plus une commission divulguée, confirmée par écrit avant votre commande.",
+      "ru": "Без аванса и скрытых наценок фабрики. Вы видите счёт фабрики и одну раскрытую комиссию, письменно подтверждённую до размещения заказа.",
+      "ar": "لا دفعات مقدمة ولا هوامش ربح خفية من المصنع. تطّلع على فاتورة المصنع مضافًا إليها عمولة واحدة معلنة، تُؤكد كتابيًا قبل تقديم طلبك."
+    },
+    "Service": {
+      "es": "Servicio",
+      "fr": "Service",
+      "ru": "Услуга",
+      "ar": "الخدمة"
+    },
+    "Who it is for": {
+      "es": "Para quién es",
+      "fr": "À qui cela s'adresse",
+      "ru": "Для кого",
+      "ar": "لمن تناسب"
+    },
+    "Fee": {
+      "es": "Tarifa",
+      "fr": "Tarif",
+      "ru": "Тариф",
+      "ar": "الرسوم"
+    },
+    "Minimum": {
+      "es": "Mínimo",
+      "fr": "Minimum",
+      "ru": "Минимум",
+      "ar": "الحد الأدنى"
+    },
+    "What is included": {
+      "es": "Qué incluye",
+      "fr": "Ce qui est inclus",
+      "ru": "Что включено",
+      "ar": "ما المشمول"
+    },
+    "Free Quotation": {
+      "es": "Presupuesto gratuito",
+      "fr": "Devis gratuit",
+      "ru": "Бесплатное предложение",
+      "ar": "عرض سعر مجاني"
+    },
+    "Anyone comparing options": {
+      "es": "Cualquiera que compare opciones",
+      "fr": "Toute personne comparant les options",
+      "ru": "Для тех, кто сравнивает варианты",
+      "ar": "لكل من يقارن الخيارات"
+    },
+    "Unit price, MOQ, lead time, landed cost and Incoterms breakdown": {
+      "es": "Precio unitario, MOQ, plazo de entrega, coste en destino y desglose de Incoterms",
+      "fr": "Prix unitaire, MOQ, délai, coût rendu et détail des Incoterms",
+      "ru": "Цена за единицу, MOQ, срок поставки, полная стоимость с доставкой и расшифровка Incoterms",
+      "ar": "سعر الوحدة وMOQ ومدة التنفيذ والتكلفة حتى الوجهة وتفصيل شروط Incoterms"
+    },
+    "Order Management": {
+      "es": "Gestión de pedidos",
+      "fr": "Gestion des commandes",
+      "ru": "Управление заказами",
+      "ar": "إدارة الطلبات"
+    },
+    "You already have supplier links": {
+      "es": "Ya dispone de enlaces de proveedores",
+      "fr": "Vous avez déjà des liens vers des fournisseurs",
+      "ru": "У вас уже есть ссылки на поставщиков",
+      "ar": "لديك بالفعل روابط للموردين"
+    },
+    "USD 50 per order": {
+      "es": "50 USD por pedido",
+      "fr": "50 USD par commande",
+      "ru": "50 USD за заказ",
+      "ar": "50 USD لكل طلب"
+    },
+    "Order coordination, QC inspection, consolidation, export documents": {
+      "es": "Coordinación de pedidos, inspección QC, consolidación y documentos de exportación",
+      "fr": "Coordination des commandes, inspection QC, consolidation et documents d'exportation",
+      "ru": "Координация заказа, QC-инспекция, консолидация и экспортные документы",
+      "ar": "تنسيق الطلبات وفحص مراقبة الجودة QC والتجميع ووثائق التصدير"
+    },
+    "Full Sourcing": {
+      "es": "Sourcing integral",
+      "fr": "Sourcing complet",
+      "ru": "Полный цикл закупок",
+      "ar": "التوريد الشامل"
+    },
+    "You only have photos or a model name": {
+      "es": "Solo tiene fotos o el nombre de un modelo",
+      "fr": "Vous n'avez que des photos ou un nom de modèle",
+      "ru": "У вас есть только фотографии или название модели",
+      "ar": "لديك صور أو اسم طراز فقط"
+    },
+    "tiered": {
+      "es": "escalonado",
+      "fr": "par paliers",
+      "ru": "дифференцированно",
+      "ar": "متدرجة"
+    },
+    "USD 100 per order": {
+      "es": "100 USD por pedido",
+      "fr": "100 USD par commande",
+      "ru": "100 USD за заказ",
+      "ar": "100 USD لكل طلب"
+    },
+    "Supplier search, negotiation, AQL 2.5 inspection, consolidation, documents": {
+      "es": "Búsqueda de proveedores, negociación, inspección AQL 2.5, consolidación y documentos",
+      "fr": "Recherche de fournisseurs, négociation, inspection AQL 2.5, consolidation et documents",
+      "ru": "Поиск поставщиков, переговоры, инспекция AQL 2.5, консолидация и документы",
+      "ar": "البحث عن الموردين والتفاوض وفحص AQL 2.5 والتجميع والوثائق"
+    }
+  }
+}

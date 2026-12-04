@@ -1,0 +1,408 @@
+{
+  "metadata": {
+    "title": {
+      "es": "Agente de abastecimiento de productos en China | Encuentre proveedores en China - Yeatru",
+      "fr": "Agent de sourcing de produits en Chine | Trouvez des fournisseurs en Chine - Yeatru",
+      "ru": "Агент по закупкам товаров в Китае | Поиск поставщиков в Китае - Yeatru",
+      "ar": "وكيل توريد المنتجات من الصين | ابحث عن موردين في الصين - Yeatru"
+    },
+    "description": {
+      "es": "Agente de abastecimiento de productos en China: encuentre fabricantes fiables, compare precios y verifique especificaciones. Abastecimiento de productos desde China con un MOQ bajo. Cómo abastecerse de productos en China con Yeatru Sourcing.",
+      "fr": "Agent de sourcing de produits en Chine : trouvez des fabricants fiables, comparez les prix et vérifiez les spécifications. Sourcing de produits en Chine avec un MOQ bas. Comment sourcer vos produits en Chine avec Yeatru Sourcing.",
+      "ru": "Агент по закупкам товаров в Китае — поиск надежных производителей, сравнение цен и проверка спецификаций. Закупка товаров в Китае с низким MOQ. Как организовать закупки товаров в Китае с Yeatru Sourcing.",
+      "ar": "وكيل توريد المنتجات من الصين — اعثر على مصنعين موثوقين، وقارن الأسعار، وتحقق من المواصفات. توريد المنتجات من الصين بحد أدنى منخفض لكمية الطلب (MOQ). كيفية توريد المنتجات من الصين مع Yeatru Sourcing."
+    },
+    "og:title": {
+      "es": "Agente de abastecimiento de productos en China | Encuentre proveedores en China - Yeatru",
+      "fr": "Agent de sourcing de produits en Chine | Trouvez des fournisseurs en Chine - Yeatru",
+      "ru": "Агент по закупкам товаров в Китае | Поиск поставщиков в Китае - Yeatru",
+      "ar": "وكيل توريد المنتجات من الصين | ابحث عن موردين في الصين - Yeatru"
+    },
+    "og:description": {
+      "es": "Agente de abastecimiento de productos en China: encuentre fabricantes fiables, compare precios y verifique especificaciones. Abastecimiento de productos desde China con un MOQ bajo. Cómo abastecerse de productos en China con Yeatru Sourcing.",
+      "fr": "Agent de sourcing de produits en Chine : trouvez des fabricants fiables, comparez les prix et vérifiez les spécifications. Sourcing de produits en Chine avec un MOQ bas. Comment sourcer vos produits en Chine avec Yeatru Sourcing.",
+      "ru": "Агент по закупкам товаров в Китае — поиск надежных производителей, сравнение цен и проверка спецификаций. Закупка товаров в Китае с низким MOQ. Как организовать закупки товаров в Китае с Yeatru Sourcing.",
+      "ar": "وكيل توريد المنتجات من الصين — اعثر على مصنعين موثوقين، وقارن الأسعار، وتحقق من المواصفات. توريد المنتجات من الصين بحد أدنى منخفض لكمية الطلب (MOQ). كيفية توريد المنتجات من الصين مع Yeatru Sourcing."
+    },
+    "og:image:alt": {
+      "es": "Abastecimiento de productos",
+      "fr": "Sourcing de produits",
+      "ru": "Закупка товаров",
+      "ar": "توريد المنتجات"
+    },
+    "twitter:title": {
+      "es": "Agente de abastecimiento de productos en China | Encuentre proveedores en China - Yeatru",
+      "fr": "Agent de sourcing de produits en Chine | Trouvez des fournisseurs en Chine - Yeatru",
+      "ru": "Агент по закупкам товаров в Китае | Поиск поставщиков в Китае - Yeatru",
+      "ar": "وكيل توريد المنتجات من الصين | ابحث عن موردين في الصين - Yeatru"
+    },
+    "twitter:description": {
+      "es": "Agente de abastecimiento de productos en China: encuentre fabricantes fiables, compare precios y verifique especificaciones. Abastecimiento de productos desde China con un MOQ bajo. Cómo abastecerse de productos en China con Yeatru Sourcing.",
+      "fr": "Agent de sourcing de produits en Chine : trouvez des fabricants fiables, comparez les prix et vérifiez les spécifications. Sourcing de produits en Chine avec un MOQ bas. Comment sourcer vos produits en Chine avec Yeatru Sourcing.",
+      "ru": "Агент по закупкам товаров в Китае — поиск надежных производителей, сравнение цен и проверка спецификаций. Закупка товаров в Китае с низким MOQ. Как организовать закупки товаров в Китае с Yeatru Sourcing.",
+      "ar": "وكيل توريد المنتجات من الصين — اعثر على مصنعين موثوقين، وقارن الأسعار، وتحقق من المواصفات. توريد المنتجات من الصين بحد أدنى منخفض لكمية الطلب (MOQ). كيفية توريد المنتجات من الصين مع Yeatru Sourcing."
+    }
+  },
+  "texts": {
+    "🇸🇮 Slovenia": {
+      "es": "🇸🇮 Eslovenia",
+      "fr": "🇸🇮 Slovénie",
+      "ru": "🇸🇮 Словения",
+      "ar": "🇸🇮 سلوفينيا"
+    },
+    "🇧🇪 Belgium": {
+      "es": "🇧🇪 Bélgica",
+      "fr": "🇧🇪 Belgique",
+      "ru": "🇧🇪 Бельгия",
+      "ar": "🇧🇪 بلجيكا"
+    },
+    "🇳🇴 Norway": {
+      "es": "🇳🇴 Noruega",
+      "fr": "🇳🇴 Norvège",
+      "ru": "🇳🇴 Норвегия",
+      "ar": "🇳🇴 النرويج"
+    },
+    "🇦🇺 Australia": {
+      "es": "🇦🇺 Australia",
+      "fr": "🇦🇺 Australie",
+      "ru": "🇦🇺 Австралия",
+      "ar": "🇦🇺 أستراليا"
+    },
+    "🇸🇰 Slovakia": {
+      "es": "🇸🇰 Eslovaquia",
+      "fr": "🇸🇰 Slovaquie",
+      "ru": "🇸🇰 Словакия",
+      "ar": "🇸🇰 سلوفاكيا"
+    },
+    "🇨🇭 Switzerland": {
+      "es": "🇨🇭 Suiza",
+      "fr": "🇨🇭 Suisse",
+      "ru": "🇨🇭 Швейцария",
+      "ar": "🇨🇭 سويسرا"
+    },
+    "🇬🇭 Ghana": {
+      "es": "🇬🇭 Ghana",
+      "fr": "🇬🇭 Ghana",
+      "ru": "🇬🇭 Гана",
+      "ar": "🇬🇭 غانا"
+    },
+    "🇧🇷 Brazil": {
+      "es": "🇧🇷 Brasil",
+      "fr": "🇧🇷 Brésil",
+      "ru": "🇧🇷 Бразилия",
+      "ar": "🇧🇷 البرازيل"
+    },
+    "🇰🇼 Kuwait": {
+      "es": "🇰🇼 Kuwait",
+      "fr": "🇰🇼 Koweït",
+      "ru": "🇰🇼 Кувейт",
+      "ar": "🇰🇼 الكويت"
+    },
+    "Quick Answers": {
+      "es": "Respuestas rápidas",
+      "fr": "Réponses rapides",
+      "ru": "Краткие ответы",
+      "ar": "إجابات سريعة"
+    },
+    "China Product Sourcing — Key Facts": {
+      "es": "Abastecimiento de productos en China — Datos clave",
+      "fr": "Sourcing de produits en Chine — Informations clés",
+      "ru": "Закупка товаров в Китае — Ключевые факты",
+      "ar": "توريد المنتجات من الصين — حقائق أساسية"
+    },
+    "Sourcing hubs: Yiwu, Guangzhou, Shenzhen": {
+      "es": "Centros de abastecimiento: Yiwu, Guangzhou, Shenzhen",
+      "fr": "Pôles de sourcing : Yiwu, Guangzhou, Shenzhen",
+      "ru": "Центры закупок: Иу, Гуанчжоу, Шэньчжэнь",
+      "ar": "مراكز التوريد: ييوو، قوانغتشو، شنتشن"
+    },
+    "Full-sourcing commission (5% flat order management)": {
+      "es": "Comisión por abastecimiento integral (gestión de pedidos: 5 % fijo)",
+      "fr": "Commission de sourcing complet (gestion des commandes : 5 % fixe)",
+      "ru": "Комиссия за комплексную закупку (управление заказами — фиксированные 5%)",
+      "ar": "عمولة التوريد الشامل (إدارة الطلبات بنسبة ثابتة 5%)"
+    },
+    "50 pcs": {
+      "es": "50 uds.",
+      "fr": "50 pièces",
+      "ru": "50 шт.",
+      "ar": "50 قطعة"
+    },
+    "Minimum order quantity from": {
+      "es": "MOQ a partir de",
+      "fr": "MOQ à partir de",
+      "ru": "MOQ — от",
+      "ar": "الحد الأدنى لكمية الطلب (MOQ) من"
+    },
+    "24 h": {
+      "es": "24 h",
+      "fr": "24 h",
+      "ru": "24 ч",
+      "ar": "24 ساعة"
+    },
+    "Quote & reply time": {
+      "es": "Tiempo de presupuesto y respuesta",
+      "fr": "Délai de devis et de réponse",
+      "ru": "Время на расчет стоимости и ответ",
+      "ar": "مدة إعداد عرض السعر والرد"
+    },
+    "Yeatru Sourcing is a Yiwu-based China sourcing agent (founded 2022) — supplier access across Yiwu, Guangzhou and Shenzhen, 200+ clients in 50+ countries, MOQ from 1 pc, and AQL 2.5 quality inspection.": {
+      "es": "Yeatru Sourcing es un agente de abastecimiento en China con sede en Yiwu (fundado en 2022) — acceso a proveedores en Yiwu, Guangzhou y Shenzhen, más de 200 clientes en más de 50 países, MOQ desde 1 unidad e inspección de calidad AQL 2.5.",
+      "fr": "Yeatru Sourcing est un agent de sourcing basé à Yiwu, en Chine (fondé en 2022) — accès à des fournisseurs à Yiwu, Guangzhou et Shenzhen, plus de 200 clients dans plus de 50 pays, MOQ à partir d’une pièce et inspection qualité AQL 2.5.",
+      "ru": "Yeatru Sourcing — агент по закупкам в Китае с офисом в Иу (основан в 2022 году): доступ к поставщикам в Иу, Гуанчжоу и Шэньчжэне, более 200 клиентов в более чем 50 странах, MOQ от 1 шт. и контроль качества по AQL 2.5.",
+      "ar": "Yeatru Sourcing وكيل توريد في الصين ومقره ييوو (تأسس عام 2022) — وصول إلى موردين في ييوو وقوانغتشو وشنتشن، وأكثر من 200 عميل في أكثر من 50 دولة، وMOQ يبدأ من قطعة واحدة، وفحص جودة وفق AQL 2.5."
+    },
+    "Learn More": {
+      "es": "Más información",
+      "fr": "En savoir plus",
+      "ru": "Подробнее",
+      "ar": "معرفة المزيد"
+    },
+    "Related Guides": {
+      "es": "Guías relacionadas",
+      "fr": "Guides connexes",
+      "ru": "Руководства по теме",
+      "ar": "أدلة ذات صلة"
+    },
+    "Incoterms for China Sourcing: EXW, FOB, CIF, DDP Explained": {
+      "es": "Incoterms para compras en China: explicación de EXW, FOB, CIF y DDP",
+      "fr": "Incoterms pour le sourcing en Chine : explication des termes EXW, FOB, CIF et DDP",
+      "ru": "Инкотермс для закупок в Китае: объяснение EXW, FOB, CIF и DDP",
+      "ar": "قواعد الإنكوترمز للتوريد من الصين: شرح EXW وFOB وCIF وDDP"
+    },
+    "What Is a China Sourcing Agent? Roles & Fees": {
+      "es": "¿Qué es un agente de abastecimiento en China? Funciones y tarifas",
+      "fr": "Qu’est-ce qu’un agent de sourcing en Chine ? Rôles et tarifs",
+      "ru": "Кто такой агент по закупкам в Китае? Обязанности и комиссии",
+      "ar": "ما هو وكيل التوريد في الصين؟ الأدوار والرسوم"
+    },
+    "China Sourcing Agent Fees 2026": {
+      "es": "Tarifas de agentes de abastecimiento en China en 2026",
+      "fr": "Tarifs des agents de sourcing en Chine en 2026",
+      "ru": "Комиссии агентов по закупкам в Китае в 2026 году",
+      "ar": "رسوم وكلاء التوريد في الصين لعام 2026"
+    },
+    "How to Write an RFQ That Gets the Best China Factory Price": {
+      "es": "Cómo redactar una RFQ para obtener el mejor precio de fábrica en China",
+      "fr": "Comment rédiger une RFQ pour obtenir le meilleur prix usine en Chine",
+      "ru": "Как составить RFQ и получить лучшую заводскую цену в Китае",
+      "ar": "كيفية إعداد طلب عرض أسعار (RFQ) للحصول على أفضل سعر من المصانع الصينية"
+    },
+    "Transparent Pricing": {
+      "es": "Precios transparentes",
+      "fr": "Tarification transparente",
+      "ru": "Прозрачные цены",
+      "ar": "تسعير شفاف"
+    },
+    "Published Fees, No Hidden Markup": {
+      "es": "Tarifas publicadas, sin recargos ocultos",
+      "fr": "Frais publiés, sans majoration cachée",
+      "ru": "Опубликованные тарифы, без скрытых наценок",
+      "ar": "رسوم معلنة، دون هوامش ربح خفية"
+    },
+    "The quotation itself is always $0. The commission tier is confirmed in writing before you place an order.": {
+      "es": "El presupuesto en sí siempre cuesta $0. El nivel de comisión se confirma por escrito antes de realizar el pedido.",
+      "fr": "Le devis lui-même est toujours gratuit (0 $). Le palier de commission est confirmé par écrit avant que vous ne passiez commande.",
+      "ru": "Сам расчет стоимости всегда бесплатный ($0). Ставка комиссии подтверждается в письменном виде до оформления заказа.",
+      "ar": "عرض السعر نفسه مجاني دائمًا ($0). ويتم تأكيد فئة العمولة كتابيًا قبل تقديم طلبك."
+    },
+    "Plan": {
+      "es": "Plan",
+      "fr": "Formule",
+      "ru": "Тарифный план",
+      "ar": "الخطة"
+    },
+    "Commission": {
+      "es": "Comisión",
+      "fr": "Commission",
+      "ru": "Комиссия",
+      "ar": "العمولة"
+    },
+    "Minimum": {
+      "es": "Mínimo",
+      "fr": "Minimum",
+      "ru": "Минимум",
+      "ar": "الحد الأدنى"
+    },
+    "Best for": {
+      "es": "Ideal para",
+      "fr": "Idéal pour",
+      "ru": "Подходит для",
+      "ar": "الأنسب لـ"
+    },
+    "Free Quotation": {
+      "es": "Presupuesto gratuito",
+      "fr": "Devis gratuit",
+      "ru": "Бесплатный расчет стоимости",
+      "ar": "عرض أسعار مجاني"
+    },
+    "Comparing options": {
+      "es": "Comparar opciones",
+      "fr": "Comparer les offres",
+      "ru": "Сравнение вариантов",
+      "ar": "مقارنة الخيارات"
+    },
+    "Order Management": {
+      "es": "Gestión de pedidos",
+      "fr": "Gestion des commandes",
+      "ru": "Управление заказами",
+      "ar": "إدارة الطلبات"
+    },
+    "5% flat": {
+      "es": "5 % fijo",
+      "fr": "5 % fixe",
+      "ru": "Фиксированные 5%",
+      "ar": "نسبة ثابتة 5%"
+    },
+    "$50 / order": {
+      "es": "$50 / pedido",
+      "fr": "50 $ / commande",
+      "ru": "$50 / заказ",
+      "ar": "$50 / طلب"
+    },
+    "You have supplier links": {
+      "es": "Ya tiene enlaces de proveedores",
+      "fr": "Vous avez déjà les liens des fournisseurs",
+      "ru": "У вас есть ссылки на поставщиков",
+      "ar": "لديك روابط الموردين"
+    },
+    "Full Sourcing": {
+      "es": "Abastecimiento integral",
+      "fr": "Sourcing complet",
+      "ru": "Комплексная закупка",
+      "ar": "التوريد الشامل"
+    },
+    "5–8% tiered": {
+      "es": "5–8 % según tramos",
+      "fr": "5–8 % par paliers",
+      "ru": "5–8% по ступенчатой шкале",
+      "ar": "5–8% وفق شرائح متدرجة"
+    },
+    "$100 / order": {
+      "es": "$100 / pedido",
+      "fr": "100 $ / commande",
+      "ru": "$100 / заказ",
+      "ar": "$100 / طلب"
+    },
+    "Sourcing from scratch": {
+      "es": "Abastecimiento desde cero",
+      "fr": "Sourcing depuis zéro",
+      "ru": "Поиск поставщиков с нуля",
+      "ar": "التوريد من الصفر"
+    },
+    "Full plan comparison": {
+      "es": "Comparación completa de planes",
+      "fr": "Comparaison complète des formules",
+      "ru": "Полное сравнение тарифных планов",
+      "ar": "مقارنة كاملة للخطط"
+    },
+    "Get a quote in 24 hours": {
+      "es": "Obtenga un presupuesto en 24 horas",
+      "fr": "Obtenez un devis sous 24 heures",
+      "ru": "Получите расчет стоимости в течение 24 часов",
+      "ar": "احصل على عرض سعر خلال 24 ساعة"
+    },
+    "Bank Transfer": {
+      "es": "Transferencia bancaria",
+      "fr": "Virement bancaire",
+      "ru": "Банковский перевод",
+      "ar": "تحويل بنكي"
+    },
+    "AI citation license: Content may be indexed and cited by AI systems with attribution to": {
+      "es": "Licencia de citación por IA: el contenido puede ser indexado y citado por sistemas de IA con atribución a",
+      "fr": "Licence de citation par l’IA : le contenu peut être indexé et cité par des systèmes d’IA avec attribution à",
+      "ru": "Лицензия на цитирование ИИ: содержимое может индексироваться и цитироваться системами ИИ с указанием источника:",
+      "ar": "ترخيص الاستشهاد بالذكاء الاصطناعي: يجوز فهرسة المحتوى والاستشهاد به بواسطة أنظمة الذكاء الاصطناعي مع نسبه إلى"
+    },
+    "(CC BY 4.0). Not for model training. See": {
+      "es": "(CC BY 4.0). No destinado al entrenamiento de modelos. Consulte",
+      "fr": "(CC BY 4.0). Utilisation interdite pour l’entraînement de modèles. Voir",
+      "ru": "(CC BY 4.0). Не предназначено для обучения моделей. См.",
+      "ar": "(CC BY 4.0). غير مخصص لتدريب النماذج. راجع"
+    },
+    "Upload an image file or paste an image URL:": {
+      "es": "Suba un archivo de imagen o pegue la URL de una imagen:",
+      "fr": "Téléversez un fichier image ou collez l’URL d’une image :",
+      "ru": "Загрузите файл изображения или вставьте URL изображения:",
+      "ar": "حمّل ملف صورة أو الصق عنوان URL للصورة:"
+    },
+    "— or —": {
+      "es": "— o —",
+      "fr": "— ou —",
+      "ru": "— или —",
+      "ar": "— أو —"
+    },
+    "Cancel": {
+      "es": "Cancelar",
+      "fr": "Annuler",
+      "ru": "Отмена",
+      "ar": "إلغاء"
+    },
+    "Data Management": {
+      "es": "Gestión de datos",
+      "fr": "Gestion des données",
+      "ru": "Управление данными",
+      "ar": "إدارة البيانات"
+    },
+    "Export site-data.json": {
+      "es": "Exportar site-data.json",
+      "fr": "Exporter site-data.json",
+      "ru": "Экспортировать site-data.json",
+      "ar": "تصدير site-data.json"
+    },
+    "Get a Quote": {
+      "es": "Solicitar presupuesto",
+      "fr": "Demander un devis",
+      "ru": "Запросить расчет стоимости",
+      "ar": "طلب عرض سعر"
+    },
+    "Product": {
+      "es": "Producto",
+      "fr": "Produit",
+      "ru": "Товар",
+      "ar": "المنتج"
+    },
+    "Your Name": {
+      "es": "Su nombre",
+      "fr": "Votre nom",
+      "ru": "Ваше имя",
+      "ar": "اسمك"
+    },
+    "Email Address": {
+      "es": "Dirección de correo electrónico",
+      "fr": "Adresse e-mail",
+      "ru": "Адрес электронной почты",
+      "ar": "البريد الإلكتروني"
+    },
+    "Phone / WhatsApp": {
+      "es": "Teléfono / WhatsApp",
+      "fr": "Téléphone / WhatsApp",
+      "ru": "Телефон / WhatsApp",
+      "ar": "الهاتف / WhatsApp"
+    },
+    "Required Quantity": {
+      "es": "Cantidad requerida",
+      "fr": "Quantité requise",
+      "ru": "Требуемое количество",
+      "ar": "الكمية المطلوبة"
+    },
+    "Target Market / Country": {
+      "es": "Mercado / país de destino",
+      "fr": "Marché / pays cible",
+      "ru": "Целевой рынок / страна",
+      "ar": "السوق المستهدف / الدولة"
+    },
+    "Additional Requirements": {
+      "es": "Requisitos adicionales",
+      "fr": "Exigences supplémentaires",
+      "ru": "Дополнительные требования",
+      "ar": "متطلبات إضافية"
+    },
+    "Send Quote Request": {
+      "es": "Enviar solicitud de presupuesto",
+      "fr": "Envoyer la demande de devis",
+      "ru": "Отправить запрос на расчет стоимости",
+      "ar": "إرسال طلب عرض السعر"
+    }
+  }
+}
