@@ -100,3 +100,102 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   .navbar.sticky-top{animation:none}
   .product-card:hover,.blog-card:hover,.advantage-card:hover,.stat-card:hover,.step-card:hover,.case-study-card:hover{transform:none!important}
 }
+
+/* ============================================================
+   INK + AMBER editorial layer — global recolour & refinement.
+   Last :root wins, so this re-themes every page without touching
+   the 951 HTML files. Tokens only; structure & content untouched.
+   ============================================================ */
+:root{
+  --c-brand-50:oklch(96.2% 0.008 70);
+  --c-brand-100:oklch(90% 0.012 65);
+  --c-brand-200:oklch(80% 0.014 60);
+  --c-brand-300:oklch(67% 0.016 58);
+  --c-brand-400:oklch(52% 0.018 56);
+  --c-brand-500:oklch(40% 0.020 54);
+  --c-brand-600:oklch(31% 0.020 52);
+  --c-brand-700:oklch(24% 0.018 50);
+  --c-brand-800:oklch(18% 0.014 48);
+  --c-brand-900:oklch(13% 0.010 46);
+  --c-accent-50:oklch(97.8% 0.030 85);
+  --c-accent-100:oklch(94% 0.055 80);
+  --c-accent-200:oklch(88% 0.090 75);
+  --c-accent-300:oklch(80% 0.125 70);
+  --c-accent-400:oklch(72% 0.150 66);
+  --c-accent-500:oklch(66% 0.158 62);
+  --c-accent-600:oklch(53% 0.138 56);
+  --c-accent-700:oklch(43% 0.112 50);
+  --c-accent-800:oklch(34% 0.088 46);
+  --bg:oklch(97.6% 0.008 85);
+  --bg-soft:oklch(95.2% 0.010 82);
+  --text-link:var(--c-brand-700);
+  --text-link-hover:var(--c-accent-700);
+  --btn-acc:var(--c-accent-500);
+  --btn-acc-hover:var(--c-accent-600);
+  --btn-focus-ring:0 0 0 4px color-mix(in oklch,var(--c-accent-500) 35%,transparent);
+}
+
+/* Perf: skip layout/paint for off-screen repeated cards — big TBT win on
+   all-products (677 cards) and blog index. Content still fully in DOM for SEO. */
+.product-card,.blog-card,.advantage-card,.category-card,.related-article-card,.step-card,.case-study-card,.stat-card{
+  content-visibility:auto;contain-intrinsic-size:auto 340px
+}
+
+/* Editorial display type (Playfair is already loaded in each page <head>) */
+h1,h2,h3,.section-title,.hero-title,.page-header h1{
+  font-family:'Playfair Display',Georgia,'Times New Roman',serif;
+  font-weight:700;letter-spacing:-0.012em;line-height:1.12;color:var(--c-brand-900)
+}
+.section-title{font-size:clamp(1.7rem,2.3vw+1rem,2.55rem)}
+.hero-title{font-size:clamp(2.05rem,3.9vw+1rem,3.35rem);line-height:1.05}
+body{color:var(--c-brand-800);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{text-decoration-color:var(--c-accent-300);text-underline-offset:3px;transition:text-decoration-color var(--transition-fast),color var(--transition-fast)}
+a:hover{text-decoration-color:var(--c-accent-600)}
+
+/* Eyebrow label with a gold editorial rule */
+.section-eyebrow{
+  position:relative;display:inline-flex;align-items:center;gap:.6rem;
+  font-family:'Inter',system-ui,sans-serif;font-weight:600;font-size:.72rem;
+  letter-spacing:.18em;text-transform:uppercase;color:var(--c-accent-700)
+}
+.section-eyebrow::before{content:"";width:34px;height:1px;background:var(--c-accent-500);display:inline-block}
+
+/* Gold divider */
+.section-divider{background:linear-gradient(90deg,var(--c-accent-500),var(--c-accent-300)) !important}
+
+/* Hero: warm paper wash with a soft amber glow top-right */
+.hero-section{
+  background:
+    radial-gradient(115% 90% at 88% -12%, color-mix(in oklch,var(--c-accent-400) 24%,transparent), transparent 62%),
+    linear-gradient(180deg,var(--bg-soft),var(--bg));
+  border-bottom:1px solid var(--border)
+}
+
+/* Navbar: crisp ink on paper */
+.navbar{background:var(--bg-panel) !important;border-bottom:1px solid var(--border) !important}
+.navbar-brand{color:var(--c-brand-900) !important}
+.navbar .nav-link{color:var(--c-brand-700) !important}
+.navbar .nav-link:hover{color:var(--c-accent-700) !important}
+
+/* Buttons: ink primary + gold accent */
+.btn-primary,.btn-cta{background:var(--c-brand-800);border-color:var(--c-brand-800);color:#fff;transition:transform var(--transition-base),background var(--transition-base),box-shadow var(--transition-base)}
+.btn-primary:hover,.btn-cta:hover{background:var(--c-brand-900);border-color:var(--c-brand-900);color:#fff;transform:translateY(-1px);box-shadow:0 10px 22px -10px color-mix(in oklch,var(--c-brand-900) 45%,transparent)}
+.btn-outline-primary{color:var(--c-brand-800);border-color:var(--c-brand-700);background:transparent}
+.btn-outline-primary:hover{background:var(--c-brand-800);border-color:var(--c-brand-800);color:#fff}
+
+/* Cards: editorial frame, gold edge on hover */
+.product-card,.blog-card,.advantage-card,.category-card{
+  background:var(--bg-panel);border:1px solid var(--border);border-radius:3px;
+  transition:transform var(--transition-base),box-shadow var(--transition-base),border-color var(--transition-base)
+}
+.product-card:hover,.blog-card:hover,.advantage-card:hover,.category-card:hover{
+  transform:translateY(-3px);border-color:var(--c-accent-400);
+  box-shadow:0 18px 40px -18px color-mix(in oklch,var(--c-brand-900) 30%,transparent)
+}
+
+/* Section entrance (transform/opacity only — cheap, reduced-motion safe) */
+@media(prefers-reduced-motion:no-preference){
+  .hero-title,.section-title,.section-eyebrow{animation:inkRise .7s cubic-bezier(.2,.7,.2,1) both}
+  .hero-title{animation-delay:.05s}
+  @keyframes inkRise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+}
