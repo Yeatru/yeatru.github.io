@@ -20,6 +20,9 @@ Disallow: /404.html
 Disallow: /monitor.html
 Disallow: /google*.html
 Disallow: /indexnow.txt
+Disallow: /indexnow-key.txt
+Disallow: /indexnow_batch.txt
+Disallow: /indexnow_seo_batch.txt
 # Data / export files — no search value, wastes crawl budget
 Disallow: /products.xml
 Disallow: /products.csv
@@ -159,3 +162,4 @@ Sitemap: https://www.yeatru.com/sitemap-static.xml
 Sitemap: https://www.yeatru.com/sitemap-blog.xml
 Sitemap: https://www.yeatru.com/sitemap-products-a-m.xml
 Sitemap: https://www.yeatru.com/sitemap-products-n-z.xml
+Sitemap: https://www.yeatru.com/sitemap-categories.xml
