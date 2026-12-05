@@ -315,6 +315,59 @@ gtag('config', 'G-KXW2N4FHZR');
 <p>Whether you have a product photo a 1688.com link or a competitor Amazon ASIN send it to us and we will respond within 24 hours (Mon-Fri China time) with a transparent sourcing plan MOQ reference unit price and shipping estimate to your chosen FBA warehouse or 3PL.</p>
  </section>
 
+ <!-- Inline low-friction quote form: conversion path without leaving the page -->
+ <section id="quote" class="mb-5">
+ <div class="card border-0 shadow-sm">
+ <div class="card-body p-4 p-lg-5">
+ <h2 class="h4 mb-2">Get a Free FBA Sourcing Quote in 24 Hours</h2>
+ <p class="text-muted mb-4">Send a product photo, a 1688 / Alibaba / Amazon ASIN link, or a short description. We reply with MOQ, ex-factory price and DDP landed cost to your FBA warehouse — itemised, no hidden fees.</p>
+ <div id="fbaQuoteSuccess" class="alert alert-success d-none" role="status">
+ <i class="fas fa-check-circle me-2"></i>Thank you — your request has been sent. We usually reply within 24 hours (Mon–Fri, China time).
+ </div>
+ <form id="fbaQuoteForm" action="https://formsubmit.co/info@yeatru.com" method="POST">
+ <input type="hidden" name="_subject" value="New FBA USA Page Quote Request — Yeatru">
+ <input type="hidden" name="_template" value="table">
+ <input type="hidden" name="_captcha" value="false">
+ <input type="hidden" name="_next" value="https://www.yeatru.com/sourcing-for-amazon-fba-usa.html?success=1#quote">
+ <input type="hidden" name="lead_source" value="Amazon FBA USA landing page">
+ <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+ <div class="row g-3">
+ <div class="col-md-6">
+ <label class="form-label" for="fbaName">Full Name *</label>
+ <input class="form-control" id="fbaName" name="fullName" required placeholder="John Smith">
+ </div>
+ <div class="col-md-6">
+ <label class="form-label" for="fbaEmail">Email Address *</label>
+ <input type="email" class="form-control" id="fbaEmail" name="email" required placeholder="john@company.com">
+ </div>
+ <div class="col-md-6">
+ <label class="form-label" for="fbaQty">Target Quantity</label>
+ <input class="form-control" id="fbaQty" name="quantity" placeholder="e.g. 500 pcs">
+ </div>
+ <div class="col-md-6">
+ <label class="form-label" for="fbaWhatsapp">WhatsApp / Phone</label>
+ <input class="form-control" id="fbaWhatsapp" name="whatsapp" placeholder="+1 ...">
+ </div>
+ <div class="col-12">
+ <label class="form-label" for="fbaProduct">Product / ASIN / Link *</label>
+ <textarea class="form-control" id="fbaProduct" name="product" rows="3" required placeholder="Product name plus ASIN, 1688 / Alibaba link, or a short description"></textarea>
+ </div>
+ <div class="col-12">
+ <div class="form-check">
+ <input class="form-check-input" type="checkbox" id="fbaConsent" name="gdpr_consent" value="yes" required>
+ <label class="form-check-label small text-muted" for="fbaConsent">I agree to be contacted about my inquiry. We never share your details.</label>
+ </div>
+ </div>
+ <div class="col-12 d-flex flex-wrap gap-2 align-items-center">
+ <button type="submit" class="btn btn-primary btn-lg rounded-pill px-4"><i class="fas fa-paper-plane me-2"></i>Request Free Quote</button>
+ <a href="https://wa.me/8615988516408" class="btn btn-outline-success rounded-pill px-4" target="_blank" rel="noopener"><i class="fab fa-whatsapp me-2"></i>WhatsApp</a>
+ </div>
+ </div>
+ </form>
+ </div>
+ </div>
+ </section>
+
  <section id="shipping" class="mb-5">
  <h2 class="h3 mb-3"><i class="fas fa-ship text-primary me-2"></i>Shipping Ranges &amp; Typical ETAs — United States of America</h2>
 
@@ -354,13 +407,13 @@ gtag('config', 'G-KXW2N4FHZR');
  <td>3 – 7 business days</td>
  </tr>
  <tr>
- <td><i class="fas fa-train me-1 text-primary"></i>China–Europe Railway (if applicable for destination)</td>
- <td><strong>From ~2.50 USD / kg equivalent (groupage)</strong></td>
- <td>18 – 28 calendar days</td>
+ <td><i class="fas fa-ship me-1 text-primary"></i>Sea Freight FCL (20ft / 40HQ)</td>
+ <td><strong>Quoted per container</strong> — varies by season, port and carrier</td>
+ <td>25–35 calendar days (LA / Long Beach / NY-NJ)</td>
  </tr>
  <tr>
- <td><i class="fas fa-warehouse me-1 text-primary"></i>Full DDP — Duty + VAT/Taxes + Final Mile (when quoted)</td>
- <td colspan="2">Included in your written DDP quote (see DDP breakdown below). Freight + Duty + VAT/Taxes + Clearance + Final‑mile.</td>
+ <td><i class="fas fa-warehouse me-1 text-primary"></i>Full DDP — Duty + Fees + Final Mile (when quoted)</td>
+ <td colspan="2">Included in your written DDP quote (see DDP breakdown below). Freight + Duty + MPF/HMF + Clearance + Final‑mile.</td>
  </tr>
  </tbody>
  </table>
@@ -605,7 +658,8 @@ gtag('config', 'G-KXW2N4FHZR');
  <h2 class="h3 mb-3">Ready to Start Your First Sourcing Project?</h2>
  <p class="section-subtitle text-start mb-4">Send us your product photo 1688 link competitor listing or hand‑drawn sketch. We typically respond within <strong>24 hours</strong> (Mon–Fri China time) with MOQ unit price and shipping estimate — all transparent itemised no hidden fees.</p>
  <div class="d-flex flex-wrap gap-3">
- <a href="contact.html" class="btn btn-primary btn-lg px-4 py-2 rounded-pill"><i class="fas fa-envelope me-2"></i>Request Free Written Quote</a>
+ <a href="#quote" class="btn btn-primary btn-lg px-4 py-2 rounded-pill"><i class="fas fa-paper-plane me-2"></i>Start Your Quote — 3 Fields</a>
+ <a href="https://wa.me/8615988516408" class="btn btn-outline-success btn-lg px-4 py-2 rounded-pill" target="_blank" rel="noopener"><i class="fab fa-whatsapp me-2"></i>WhatsApp</a>
  </div>
  <ul class="list-inline mt-4 small text-muted mb-0">
  <li class="list-inline-item me-3"><i class="fas fa-check-circle text-success me-1"></i>Individual sellers welcome</li>
@@ -911,6 +965,37 @@ gtag('config', 'G-KXW2N4FHZR');
    else if (h.indexOf('request-quote') > -1) track('quote_form', h);
    else if (h.indexOf('tel:') === 0) track('phone', h);
  }, true);
+})();
+</script>
+<script>
+(function(){
+ // Success state after FormSubmit redirects back with ?success=1
+ try {
+  var params = new URLSearchParams(location.search);
+  if (params.get('success') === '1') {
+   var box = document.getElementById('fbaQuoteSuccess');
+   if (box) {
+    box.classList.remove('d-none');
+    setTimeout(function(){ box.scrollIntoView({behavior:'smooth', block:'center'}); }, 150);
+   }
+   if (!sessionStorage.getItem('lead_sent_fba_usa')) {
+    sessionStorage.setItem('lead_sent_fba_usa','1');
+    if (typeof gtag === 'function') gtag('event','generate_lead',{form_type:'fba_usa_page',page_path:location.pathname});
+    if (window.clarity) window.clarity('event','lead_fba_usa');
+   }
+  }
+ } catch(e){}
+ // Backup copy of the lead to Cloudflare KV so it survives email failure
+ var qf = document.getElementById('fbaQuoteForm');
+ if (qf) qf.addEventListener('submit', function(){
+  try {
+   var d = new FormData(qf);
+   var payload = { form:'fba-quote', page:location.pathname, fields:{} };
+   ['fullName','email','whatsapp','quantity','product'].forEach(function(k){ payload.fields[k] = d.get(k) || ''; });
+   if (navigator.sendBeacon) navigator.sendBeacon('/api/inquiry', new Blob([JSON.stringify(payload)], {type:'application/json'}));
+   if (typeof gtag === 'function') gtag('event','conversion_intent',{link_type:'fba_form_submit',page_path:location.pathname});
+  } catch(e){}
+ });
 })();
 </script>
 </body>
