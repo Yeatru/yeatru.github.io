@@ -113,6 +113,21 @@ function redirect301(url, suffix) {
   });
 }
 
+/** 301 helper for product SKU redirects: drop ?product= so the target URL stays clean
+ *  (keeps lang=xx and any other params). */
+function redirectProduct(url, sku) {
+  const rest = new URLSearchParams(url.search);
+  rest.delete('product');
+  const qs = rest.toString();
+  return new Response(null, {
+    status: 301,
+    headers: {
+      Location: url.origin + `/product-${sku}.html` + (qs ? '?' + qs : ''),
+      'Cache-Control': 'public, max-age=31536000, immutable',
+    },
+  });
+}
+
 export async function onRequest(context) {
   const { request, next, env } = context;
   const url = new URL(request.url);
@@ -135,12 +150,12 @@ export async function onRequest(context) {
     if (productParam) {
       // 优先SKU匹配: 合法SKU白名单
       if (VALID_PRODUCT_SKUS.has(productParam)) {
-        return redirect301(url, `/product-${productParam}.html`);
+        return redirectProduct(url, productParam);
       }
       // 否则尝试旧数字ID匹配
       const sku = LEGACY_ID_TO_SKU[productParam];
       if (sku) {
-        return redirect301(url, `/product-${sku}.html`);
+        return redirectProduct(url, sku);
       }
     }
     // 精确 /products.html (无 product 参数) → 301 到唯一目录页。
@@ -174,7 +189,7 @@ export async function onRequest(context) {
   if (legacyMatch) {
     const sku = LEGACY_ID_TO_SKU[legacyMatch[1]];
     if (sku) {
-      return redirect301(url, `/product-${sku}.html`);
+      return redirectProduct(url, sku);
     }
     // 未知ID: 继续走下面 (1b), 统一 301 到目录页, 不再产生 404
   }
