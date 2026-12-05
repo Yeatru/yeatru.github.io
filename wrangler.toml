@@ -1,13 +1,14 @@
 # Cloudflare Pages configuration for Yeatru
-# Project name on Cloudflare Pages dashboard: yeatru-github-io
-name = "yeatru-github-io"
+# Project name on Cloudflare Pages dashboard: yeatru-site
+name = "yeatru-site"
 pages_build_output_dir = "."
 compatibility_date = "2026-08-13"
 compatibility_flags = ["nodejs_compat"]
 
-# Inquiry backup log (optional). Create a KV namespace, then add the binding in
-# the Pages project settings (Settings -> Bindings) or uncomment below with the
-# real namespace id. Without it /api/inquiry still answers, just stored:false.
+# Inquiry backup log. Create a KV namespace named INQUIRIES in the same
+# Cloudflare account as this Pages project, then bind it in
+# Settings -> Bindings (or uncomment below with the real namespace id).
+# Without it /api/inquiry still answers, just stored:false.
 # [[kv_namespaces]]
 # binding = "INQUIRIES"
 # id = "<namespace-id>"
