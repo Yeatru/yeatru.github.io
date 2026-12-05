@@ -143,17 +143,23 @@ export async function onRequest(context) {
         return redirect301(url, `/product-${sku}.html`);
       }
     }
+    // 精确 /products.html (无 product 参数) → 301 到唯一目录页。
+    // 之前该请求会被下方 .html 分支直读文件返回 200, 与 _redirects 的 301 不一致,
+    // 造成 GET/HEAD 行为不同 + 重复内容。
+    if (url.pathname === '/products.html') {
+      return redirect301(url, '/all-products.html');
+    }
     if (isProductsAlias) {
       // 别名/products (无后缀但合法页面) → 直接返回/products.html内容 (200, 不跳转)
       if (env && env.ASSETS && typeof env.ASSETS.fetch === 'function') {
         try {
           const r = new Request(url.origin + '/products.html' + url.search, request);
           const asset = await env.ASSETS.fetch(r);
-          if (asset && asset.status === 200 && asset.body) {
+          if (asset && asset.status === 200) {
             const h = new Headers(asset.headers);
             h.delete('Location'); h.delete('Refresh');
             if (!h.has('Content-Type')) h.set('Content-Type', 'text/html; charset=utf-8');
-            h.set('Link', '<https://www.yeatru.com/products.html>; rel="canonical"');
+            h.set('Link', '<https://www.yeatru.com/all-products.html>; rel="canonical"');
             h.set('X-Robots-Tag', 'index, follow, max-snippet:-1, max-image-preview:large');
             return new Response(isHead ? null : asset.body, { status: 200, headers: h });
           }
@@ -205,7 +211,7 @@ export async function onRequest(context) {
       try {
         const cleanUrl = `${url.origin}${url.pathname}`;
         const localAsset = await env.ASSETS.fetch(new Request(cleanUrl, request));
-        if (localAsset && localAsset.status === 200 && localAsset.body) {
+        if (localAsset && localAsset.status === 200) {
           const headers = new Headers(localAsset.headers);
           if (mime && !headers.has('Content-Type')) headers.set('Content-Type', mime);
           headers.set('Cache-Control', 'public, max-age=2592000, s-maxage=2592000');
@@ -270,7 +276,9 @@ export async function onRequest(context) {
       const r = new Request(url.origin + pathname + url.search, request);
       const asset = await env.ASSETS.fetch(r);
       if (!asset) return null;
-      if (asset.status === 200 && asset.body) return asset;
+      // HEAD 请求的响应 body 恒为 null, 不能据此判定失败, 否则 HEAD 会漏到
+      // Pages 默认处理并返回 308, 与 GET 的 200 不一致 (SEO 工具误报重定向)。
+      if (asset.status === 200) return asset;
       if ((asset.status === 301 || asset.status === 302 || asset.status === 307 || asset.status === 308) && depth < 8) {
         const loc = asset.headers.get('Location');
         if (loc) {

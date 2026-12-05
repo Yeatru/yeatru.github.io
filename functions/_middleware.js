@@ -44,6 +44,13 @@ function addSecurityHeaders(headers, isHtml) {
 export async function onRequest(context) {
   const { request, next, env } = context;
   const url = new URL(request.url);
+
+  // Canonical host: the Pages default domain is a full duplicate of the site.
+  // 301 it to www so crawlers and users never see two copies.
+  if (url.hostname === 'yeatru-github-io.pages.dev') {
+    return Response.redirect('https://www.yeatru.com' + url.pathname + url.search, 301);
+  }
+
   const country = (request.cf && request.cf.country) || (request.headers.get('CF-IPCountry')) || 'US';
   const ccy = country_to_ccy[country] || 'USD';
 
