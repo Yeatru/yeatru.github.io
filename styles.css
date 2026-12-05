@@ -69,3 +69,34 @@ p,li,figcaption{text-wrap:pretty}
 h2,h3,.section-title{letter-spacing:-.008em}
 a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--c-accent-500);outline-offset:2px}
 .form-control:focus,.form-select:focus{border-color:var(--c-accent-400)!important;box-shadow:0 0 0 3px color-mix(in oklch,var(--c-accent-400) 20%,transparent)!important}
+/* ============================================================
+   UI polish pass - additive only (no content / URL / layout changes)
+   ============================================================ */
+/* 1) Navbar: honour .sticky-top (site CSS previously forced position:relative)
+      + scroll-driven elevation; graceful fallback = existing static shadow */
+.navbar.sticky-top{position:sticky;top:0;z-index:1030;will-change:box-shadow}
+@supports(animation-timeline:scroll()){
+  .navbar.sticky-top{animation:navElevate linear both;animation-timeline:scroll();animation-range:0 90px}
+  @keyframes navElevate{
+    from{box-shadow:0 0 0 transparent;border-bottom-color:transparent}
+    to{box-shadow:0 12px 30px color-mix(in oklch,var(--c-brand-800) 14%,transparent),0 2px 6px color-mix(in oklch,var(--c-brand-800) 6%,transparent);border-bottom-color:var(--border)}
+  }
+}
+/* 2) Floating contact FABs: shrink on mobile + safe-area so they stop covering content */
+@media(max-width:575.98px){
+  .contact-float{bottom:calc(12px + env(safe-area-inset-bottom))!important;right:10px!important;gap:7px!important}
+  .contact-float .contact-float-btn,.contact-float .contact-float-btn.whatsapp,.contact-float .contact-float-btn.email,.contact-float .contact-float-btn.telegram{width:38px!important;height:38px!important;font-size:.92rem!important;box-shadow:0 3px 10px rgba(15,23,42,.20)!important}
+  .footer{padding-bottom:calc(1rem + 78px + env(safe-area-inset-bottom))!important}
+}
+.contact-float-btn:focus-visible{outline:2px solid var(--c-accent-400);outline-offset:2px}
+/* 3) Consistent card lift shadow on hover (product / blog) */
+.product-card:hover,.blog-card:hover{box-shadow:0 14px 30px color-mix(in oklch,var(--c-brand-800) 12%,transparent)}
+/* 4) Tighter mobile page-header spacing for better first-paint content density */
+@media(max-width:575.98px){
+  .page-header{padding-top:2rem!important;padding-bottom:2rem!important}
+}
+/* 5) Respect reduced-motion preferences */
+@media(prefers-reduced-motion:reduce){
+  .navbar.sticky-top{animation:none}
+  .product-card:hover,.blog-card:hover,.advantage-card:hover,.stat-card:hover,.step-card:hover,.case-study-card:hover{transform:none!important}
+}
