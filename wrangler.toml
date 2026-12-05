@@ -5,10 +5,9 @@ pages_build_output_dir = "dist"
 compatibility_date = "2026-08-13"
 compatibility_flags = ["nodejs_compat"]
 
-# Inquiry backup log. Create a KV namespace named INQUIRIES in the same
-# Cloudflare account as this Pages project, then bind it in
-# Settings -> Bindings (or uncomment below with the real namespace id).
-# Without it /api/inquiry still answers, just stored:false.
-# [[kv_namespaces]]
-# binding = "INQUIRIES"
-# id = "<namespace-id>"
+# Inquiry backup log. Wrangler config is the source of truth for this Pages
+# project (pages_build_output_dir is set), so the binding MUST live here.
+# /api/inquiry writes here; without it the endpoint still answers but stored:false.
+[[kv_namespaces]]
+binding = "INQUIRIES"
+id = "a313f596e71e4e8ab7aab944a043969e"
