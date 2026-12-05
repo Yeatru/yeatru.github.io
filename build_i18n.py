@@ -11,6 +11,7 @@ from urllib.parse import urlsplit, urlunsplit
 from bs4 import BeautifulSoup, Comment, NavigableString
 
 ROOT = Path(__file__).resolve().parent
+SITE_ROOT = ROOT / "site"
 SITE = "https://www.yeatru.com"
 PAGES = ("index.html", "product-sourcing.html", "about.html", "contact.html")
 LANGS = ("es", "fr", "ru", "ar")
@@ -90,10 +91,10 @@ def flatten(value, prefix="", output=None):
 
 def load_dictionaries():
     dictionaries = {lang: {} for lang in ALL_LANGS}
-    resources = extract_js_object(ROOT / "app.js", "const translationResources=")
+    resources = extract_js_object(SITE_ROOT / "app.js", "const translationResources=")
     for lang in ALL_LANGS:
         dictionaries[lang].update(flatten(resources.get(lang, {}).get("translation", {})))
-    for path in sorted(ROOT.glob("i18n-*.js")):
+    for path in sorted(SITE_ROOT.glob("i18n-*.js")):
         text = path.read_text(encoding="utf-8")
         for match in re.finditer(r"const\s+(I18N_[A-Z0-9_]+)\s*=", text):
             resources = extract_js_object(path, match.group(0))
@@ -382,25 +383,25 @@ def rewrite_urls(soup, page, lang):
 
 
 def build_page(page, lang, dictionaries, reverse_english, supplements):
-    soup = BeautifulSoup((ROOT / page).read_text(encoding="utf-8"), "html.parser")
+    soup = BeautifulSoup((SITE_ROOT / page).read_text(encoding="utf-8"), "html.parser")
     translated = translate_data_i18n(soup, dictionaries[lang])
     stats = translate_hardcoded(
         soup, page, lang, supplements[page], reverse_english, dictionaries[lang]
     )
     rewrite_urls(soup, page, lang)
     update_seo(soup, page, lang, supplements[page]["metadata"])
-    output = ROOT / lang / page
+    output = SITE_ROOT / lang / page
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(str(soup), encoding="utf-8")
     print(
-        f"{output.relative_to(ROOT)}: {translated} dictionary, "
+        f"{output.relative_to(SITE_ROOT)}: {translated} dictionary, "
         f"{stats['supplement']} supplemental, {stats['reused']} reused; "
         f"{len(stats['untranslated'])} unmapped text nodes"
     )
 
 
 def update_english_source(page):
-    path = ROOT / page
+    path = SITE_ROOT / page
     text = path.read_text(encoding="utf-8")
     if page != "index.html":
         canonical_url = page_url(page, "en")
@@ -442,7 +443,7 @@ def sitemap_entry(page, lang, changefreq, priority):
 
 
 def update_sitemap():
-    path = ROOT / "sitemap-static.xml"
+    path = SITE_ROOT / "sitemap-static.xml"
     text = path.read_text(encoding="utf-8")
     if 'xmlns:xhtml=' not in text:
         text = text.replace(
@@ -469,7 +470,7 @@ def update_sitemap():
         entries = [sitemap_entry(page, lang, frequency, priority) for lang in ALL_LANGS]
         text = text[:match.start()] + "\n".join(entries) + text[match.end():]
     path.write_text(text, encoding="utf-8")
-    index_path = ROOT / "sitemap.xml"
+    index_path = SITE_ROOT / "sitemap.xml"
     index_text = index_path.read_text(encoding="utf-8")
     index_text = re.sub(
         r"(<loc>https://www\.yeatru\.com/sitemap-static\.xml</loc>\s*<lastmod>)[^<]+(</lastmod>)",

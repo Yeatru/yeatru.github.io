@@ -7,6 +7,7 @@ each into a full HTML blog post matching the existing site template.
 import os, json, html, re
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE_ROOT = os.path.join(REPO, 'site')
 SITE = 'https://www.yeatru.com'
 AUTHOR = 'Neil Liu'
 PUBLISH = '2026-09-19'
@@ -15,10 +16,10 @@ LINKEDIN = 'https://www.linkedin.com/in/neil-liu-398983257'
 
 from blog_topics import TOPICS
 
-NAV = open(os.path.join(REPO, 'blog.html'), encoding='utf-8').read()
+NAV = open(os.path.join(SITE_ROOT, 'blog.html'), encoding='utf-8').read()
 NAV = NAV[NAV.find('<nav '):NAV.find('</nav>')+6]
 
-FOOTER_RAW = open(os.path.join(REPO, 'blog.html'), encoding='utf-8').read()
+FOOTER_RAW = open(os.path.join(SITE_ROOT, 'blog.html'), encoding='utf-8').read()
 FOOTER = FOOTER_RAW[FOOTER_RAW.find('<footer '):FOOTER_RAW.find('</footer>')+9]
 
 SCRIPTS = ''' <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.4/dist/js/bootstrap.bundle.min.js?v=20260909k" defer></script>
@@ -226,7 +227,7 @@ def main():
     count = 0
     for t in TOPICS:
         out = render_article(t)
-        path = os.path.join(REPO, f"{t['slug']}.html")
+        path = os.path.join(SITE_ROOT, f"{t['slug']}.html")
         with open(path, 'w', encoding='utf-8') as f:
             f.write(out)
         count += 1

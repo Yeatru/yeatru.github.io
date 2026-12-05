@@ -1,7 +1,7 @@
 # Cloudflare Pages configuration for Yeatru
 # Project name on Cloudflare Pages dashboard: yeatru-github-io
 name = "yeatru-github-io"
-pages_build_output_dir = "."
+pages_build_output_dir = "dist"
 compatibility_date = "2026-08-13"
 compatibility_flags = ["nodejs_compat"]
 

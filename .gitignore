@@ -8,3 +8,4 @@ __pycache__/
 # internal working docs (not deployed)
 /_internal/
 /.wrangler/
+/dist/

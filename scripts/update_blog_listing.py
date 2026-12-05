@@ -2,7 +2,8 @@
 """Insert 100 new blog cards into blog.html and update sitemap-static.xml."""
 import os, re
 
-REPO = '/workspace'
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE_ROOT = os.path.join(REPO, 'site')
 from blog_topics import TOPICS
 
 # --- 1. Build blog cards for all new topics ---
@@ -31,7 +32,7 @@ for t in TOPICS:
 '''
 
 # Insert cards right after the opening blog-grid div
-blog_path = os.path.join(REPO, 'blog.html')
+blog_path = os.path.join(SITE_ROOT, 'blog.html')
 with open(blog_path, encoding='utf-8') as f:
     content = f.read()
 
@@ -43,7 +44,7 @@ with open(blog_path, 'w', encoding='utf-8') as f:
 print(f"Inserted {len(TOPICS)} blog cards into blog.html")
 
 # --- 2. Update sitemap-static.xml ---
-sitemap_path = os.path.join(REPO, 'sitemap-static.xml')
+sitemap_path = os.path.join(SITE_ROOT, 'sitemap-static.xml')
 with open(sitemap_path, encoding='utf-8') as f:
     sm = f.read()
 

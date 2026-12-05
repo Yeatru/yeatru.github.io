@@ -14,7 +14,8 @@ import re
 from datetime import datetime
 from collections import OrderedDict
 
-SITE_ROOT = "/workspace/yeatru.github.io"
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE_ROOT = os.path.join(REPO_ROOT, "site")
 SITE_DATA_PATH = os.path.join(SITE_ROOT, "site-data.json")
 PRODUCTS_DIR = SITE_ROOT
 

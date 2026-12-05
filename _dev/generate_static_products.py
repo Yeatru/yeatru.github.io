@@ -33,9 +33,10 @@ TODAY = date.today().isoformat()
 CNY_TO_USD_RATE = 6.7
 PRICE_MARKUP = 1.15  # 15% wholesale markup on top of raw sourcing cost
 
-ROOT = os.path.dirname(os.path.abspath(__file__))
-SITE_DATA = os.path.join(ROOT, "site-data.json")
-APLUS_DATA = os.path.join(ROOT, "site-data-aplus.json")
+REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE_ROOT = os.path.join(REPO_ROOT, "site")
+SITE_DATA = os.path.join(SITE_ROOT, "site-data.json")
+APLUS_DATA = os.path.join(SITE_ROOT, "site-data-aplus.json")
 
 LANGS = ["en", "es", "fr", "ru", "ar"]
 
@@ -1928,7 +1929,7 @@ def main():
         html = build_product_page(p, blocks, products)
 
         # Write the canonical SKU-based page: product-{SKU}.html
-        sku_path = os.path.join(ROOT, "product-%s.html" % slug)
+        sku_path = os.path.join(SITE_ROOT, "product-%s.html" % slug)
         with open(sku_path, "w", encoding="utf-8") as f:
             f.write(html)
 
@@ -1937,7 +1938,7 @@ def main():
     print("Generated %d product pages (skipped %d)" % (generated, skipped))
 
     sitemap_xml = build_sitemap(products)
-    with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
+    with open(os.path.join(SITE_ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write(sitemap_xml)
     print("Wrote sitemap.xml")
 
