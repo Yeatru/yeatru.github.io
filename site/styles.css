@@ -199,3 +199,41 @@ a:hover{text-decoration-color:var(--c-accent-600)}
   .hero-title{animation-delay:.05s}
   @keyframes inkRise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 }
+
+/* ============================================================
+   2026-12-11 Hero contrast fix
+   The ink/amber editorial layer turned .hero-section from a dark
+   navy panel into a warm paper wash, but the old dark-hero text
+   colours (white / --text-inverse-*) were never removed, so the
+   subtitle, feature labels, trust bar and the outline button were
+   white-on-cream. Restore ink-on-paper contrast at every width.
+   ============================================================ */
+.hero-section .hero-tag{
+  background:color-mix(in oklch,var(--c-brand-600) 10%,transparent) !important;
+  color:var(--c-brand-700) !important;
+  border:1px solid color-mix(in oklch,var(--c-accent-500) 38%,transparent) !important;
+}
+.hero-section .hero-title{
+  color:var(--c-brand-900) !important;
+  text-shadow:none !important;
+}
+.hero-section .hero-subtitle{
+  color:var(--c-neutral-700) !important;
+  text-shadow:none !important;
+}
+.hero-section .hero-feature{color:var(--c-neutral-700) !important}
+.hero-section .hero-feature i{color:var(--c-accent-600) !important}
+.hero-section .hero-trust-bar{border-top:1px solid var(--border) !important}
+.hero-section .hero-trust-bar .ts-num{color:var(--c-brand-900) !important}
+.hero-section .hero-trust-bar .ts-lab{color:var(--c-neutral-500) !important}
+.hero-section .hero-trust-bar .trust-sep{background:var(--border) !important}
+.hero-section .hero-cta .btn-outline-light{
+  color:var(--c-brand-800) !important;
+  border-color:color-mix(in oklch,var(--c-brand-800) 32%,transparent) !important;
+  background:transparent !important;
+}
+.hero-section .hero-cta .btn-outline-light:hover{
+  background:var(--c-brand-800) !important;
+  border-color:var(--c-brand-800) !important;
+  color:#fff !important;
+}
